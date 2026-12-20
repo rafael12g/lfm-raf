@@ -1,0 +1,28 @@
+tcp	Pourquoi un flux fiable renvoie-t-il les segments perdus alors qu'un datagramme ne le fait pas automatiquement ?
+tcpdiag	Une application distante ne termine pas l'établissement de connexion sur son port ; comment comparer les paquets aux deux extrémités ?
+vlan	Deux groupes de postes doivent partager la même fibre entre commutateurs sans être dans le même domaine de diffusion.
+ipv4	Je voudrais découper le bloc 10.44.0.0/23 en réseaux de tailles différentes et déterminer la dernière adresse de chacun.
+dhcp	Au démarrage, mon PC ne reçoit jamais les quatre échanges qui lui attribuent automatiquement une configuration IPv4.
+route	Le paquet doit prendre le chemin le plus spécifique parmi plusieurs réseaux qui couvrent sa destination.
+nat	Comment partager une unique adresse publique entre des centaines de machines en distinguant leurs connexions ?
+linux	Le démon web démarre puis s'éteint juste après ; où vérifier ses messages et son état sous Debian ?
+disk	Le volume est présent mais je ne sais pas sur quel système de fichiers mes données sont montées.
+permissions	Un fichier est lisible par son propriétaire et les membres de son groupe, mais pas par les autres ; comment interpréter ces bits ?
+ssh	La clé d'identité du serveur distant a changé depuis la dernière connexion ; comment vérifier sans désactiver la protection ?
+docker	Le processus à l'intérieur de l'image écoute sur 8080 mais je n'arrive pas à accéder au port depuis l'extérieur du conteneur.
+dockerdata	Je dois recréer un conteneur sans perdre les fichiers que l'application écrit sur son stockage.
+proxmox	Sur le nœud de virtualisation, comment lister séparément les machines QEMU et les conteneurs système ?
+dns	Le navigateur ne trouve pas les noms alors que joindre les adresses numériques fonctionne ; distinguer les types d'échec de résolution.
+ad	Le poste ne découvre plus le serveur d'authentification du domaine, les tickets et la synchronisation sont à vérifier.
+gpo	Une configuration centrale censée s'appliquer à l'utilisateur ne s'applique pas ; comment obtenir sa stratégie résultante ?
+ntfs	Un utilisateur du domaine ne peut pas écrire dans un dossier partagé ; distinguer les droits du partage des droits du fichier.
+monitor	Je veux collecter des métriques d'un équipement réseau et des notifications quand un seuil est franchi.
+backup	Si le stockage de production est détruit, mes copies instantanées du même volume peuvent-elles suffire pour restaurer ?
+python	Comment valider la version d'une adresse avec la bibliothèque standard sans confondre les formats à quatre et seize octets ?
+http	Le navigateur peut établir la connexion mais reçoit une erreur 502 provenant du proxy inverse.
+git	Je veux intégrer des modifications dans une branche sans écraser celles déjà publiées sur le dépôt distant.
+llm	Le modèle génératif local charge dans la mémoire vidéo, mais ses premiers mots mettent longtemps à arriver.
+other	Raconte-moi une courte histoire sur un arbre qui pousse au milieu de l'océan.
+other	Donne trois idées de petit déjeuner pour un dimanche de vacances.
+other	Explique en deux phrases le fonctionnement des marées.
+other	Traduis en anglais : je vais prendre le train demain matin.

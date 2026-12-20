@@ -1,0 +1,271 @@
+{
+  "model": "LiquidAI/LFM3-1.7B-GGUF/LFM3-1.7B-QAD-Q4_0.gguf",
+  "sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452",
+  "runtime": "llama.cpp b11960 CPU, context 4096 for IPv4, 2048 for retrieval tests",
+  "settings": {
+    "temperature": 0.1,
+    "top_k": 50,
+    "repeat_penalty": 1.1,
+    "seed": 17,
+    "thinking": false
+  },
+  "ipv4_raw": {
+    "prompt": "Écris une fonction Python is_ipv4(s) utilisant ipaddress qui rejette les IPv6. Code seulement.",
+    "response": "```python\nimport ipaddress\n\ndef is_ipv4(s):\n    try:\n        ipaddress.ip_address(s)\n        return s.startswith('0')\n    except ValueError:\n        return False\n```",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 35,
+      "prompt_ms": 6368.161,
+      "prompt_per_token_ms": 181.94745714285713,
+      "prompt_per_second": 5.496092199930247,
+      "predicted_n": 44,
+      "predicted_ms": 62388.953,
+      "predicted_per_token_ms": 1450.9058837209302,
+      "predicted_per_second": 0.6892245811530128
+    },
+    "checks": [
+      {
+        "name": "IPv4 '192.168.10.45'",
+        "passed": false,
+        "detail": "attendu=True; observé=False"
+      },
+      {
+        "name": "IPv4 '0.0.0.0'",
+        "passed": true,
+        "detail": "attendu=True; observé=True"
+      },
+      {
+        "name": "IPv4 '255.255.255.255'",
+        "passed": false,
+        "detail": "attendu=True; observé=False"
+      },
+      {
+        "name": "IPv4 '::1'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '2001:db8::1'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '::ffff:192.0.2.1'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '256.1.1.1'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '1.2.3'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '1.2.3.4.5'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 ''",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 'abc'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 ' 1.2.3.4'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '01.2.3.4'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '１.２.３.４'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      }
+    ],
+    "passed": false
+  },
+  "ipv4_expert": {
+    "response": "```python\nfrom ipaddress import IPv4Address\n\ndef is_ipv4(s):\n    if not isinstance(s, str):\n        return False\n    try:\n        IPv4Address(s)\n        return True\n    except ValueError:\n        return False\n```",
+    "route": {
+      "route": "expert-ipv4-function",
+      "checks": [],
+      "sources": [],
+      "expert_used": true,
+      "model_calls": 0,
+      "attempts": []
+    },
+    "seconds": 0.00086,
+    "checks": [
+      {
+        "name": "IPv4 '192.168.10.45'",
+        "passed": true,
+        "detail": "attendu=True; observé=True"
+      },
+      {
+        "name": "IPv4 '0.0.0.0'",
+        "passed": true,
+        "detail": "attendu=True; observé=True"
+      },
+      {
+        "name": "IPv4 '255.255.255.255'",
+        "passed": true,
+        "detail": "attendu=True; observé=True"
+      },
+      {
+        "name": "IPv4 '::1'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '2001:db8::1'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '::ffff:192.0.2.1'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '256.1.1.1'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '1.2.3'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '1.2.3.4.5'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 ''",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 'abc'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 ' 1.2.3.4'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '01.2.3.4'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      },
+      {
+        "name": "IPv4 '１.２.３.４'",
+        "passed": true,
+        "detail": "attendu=False; observé=False"
+      }
+    ],
+    "passed": true
+  },
+  "backup_comparison": [
+    {
+      "mode": "raw",
+      "prompt": "Pourquoi un miroir de disques ne protège pas contre une suppression accidentelle ? Réponds en une phrase.",
+      "source_ids": [],
+      "response": "Un miroir de disques réfléchit la lumière et l'image, mais il n'a pas de mécanisme pour bloquer ou empêcher la perte physique des données lors d'une suppression accidentelle.",
+      "finish_reason": "stop",
+      "seconds": 11.967,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 37,
+        "prompt_ms": 1668.113,
+        "prompt_per_token_ms": 45.084135135135135,
+        "prompt_per_second": 22.18075154381028,
+        "predicted_n": 45,
+        "predicted_ms": 10292.928,
+        "predicted_per_token_ms": 233.9301818181818,
+        "predicted_per_second": 4.274779732258887
+      }
+    },
+    {
+      "mode": "learned",
+      "prompt": "Pourquoi un miroir de disques ne protège pas contre une suppression accidentelle ? Réponds en une phrase.",
+      "source_ids": [
+        "backup"
+      ],
+      "response": "Un miroir de disques ne protège pas contre une suppression accidentelle car il ne crée pas de copie indépendante et peut être supprimé ou corrompu simultanément avec les données originales, ce qui compromet la disponibilité et la récupération.",
+      "finish_reason": "stop",
+      "seconds": 19.952,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 226,
+        "prompt_ms": 8025.418,
+        "prompt_per_token_ms": 35.51069911504425,
+        "prompt_per_second": 28.160526965698235,
+        "predicted_n": 55,
+        "predicted_ms": 11897.398,
+        "predicted_per_token_ms": 220.32218518518516,
+        "predicted_per_second": 4.538807561115465
+      }
+    }
+  ],
+  "dhcp_comparison": [
+    {
+      "mode": "raw",
+      "prompt": "Le poste Windows s'est attribué une adresse locale après l'échec de sa configuration automatique. Explique la cause probable en 40 mots.",
+      "source_ids": [],
+      "response": "La configuration automatique échoue, ce qui empêche l'attribution d'une adresse IP locale au poste Windows ; il peut y avoir un problème de réseau (DNS, DHCP) ou une erreur dans le registre/services qui bloque la résolution et l'affectation.",
+      "finish_reason": "stop",
+      "seconds": 12.933,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 42,
+        "prompt_ms": 2119.7,
+        "prompt_per_token_ms": 50.469047619047615,
+        "prompt_per_second": 19.814124640279285,
+        "predicted_n": 59,
+        "predicted_ms": 10808.591,
+        "predicted_per_token_ms": 186.35501724137933,
+        "predicted_per_second": 5.366101835105057
+      }
+    },
+    {
+      "mode": "learned",
+      "prompt": "Le poste Windows s'est attribué une adresse locale après l'échec de sa configuration automatique. Explique la cause probable en 40 mots.",
+      "source_ids": [
+        "dhcp"
+      ],
+      "response": "En Windows, si `ipconfig /all` montre une adresse 169.254.x.x (indice link-local) ou un état DHCP non résolu, cela indique que le client n'a pas réussi à obtenir une adresse IP via DHCPv4 sur le réseau local ; souvent, la configuration",
+      "finish_reason": "length",
+      "seconds": 22.87,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 204,
+        "prompt_ms": 8734.792,
+        "prompt_per_token_ms": 42.81760784313725,
+        "prompt_per_second": 23.35487782651264,
+        "predicted_n": 64,
+        "predicted_ms": 14103.106,
+        "predicted_per_token_ms": 223.85882539682538,
+        "predicted_per_second": 4.467101076883348
+      }
+    }
+  ],
+  "manual_assessment": "Backup: raw confuses disk mirror with a physical mirror; assisted recognizes shared loss and the need for an independent copy (wording is still imprecise). DHCP: raw confuses automatic link-local assignment and DHCP failure; assisted identifies 169.254 and DHCP failure but is truncated at the deliberately small 64-token cap. No global quality score.",
+  "note": "These are specific CPU inference observations, not GTX 1660 Ti throughput or an end-to-end Ollama benchmark. Base weights not fine-tuned."
+}

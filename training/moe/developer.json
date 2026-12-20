@@ -1,0 +1,51 @@
+{
+  "name": "developer",
+  "parameters": 35460121,
+  "changed_parameters": 35459572,
+  "nonzero_grad_parameters": 35460121,
+  "primary_train": 116,
+  "replay_train": 20,
+  "dev_rows": 11,
+  "initial_dev_accuracy": 0.7272727489471436,
+  "initial_dev_loss": 0.5637555718421936,
+  "best_epoch": 4,
+  "dev_accuracy": 0.9090909361839294,
+  "dev_loss": 0.22797025740146637,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.06296940531181403,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.8181818127632141,
+      "dev_loss": 0.33387359976768494,
+      "seconds": 14.601902069000005
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.02374701751473029,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.8181818127632141,
+      "dev_loss": 0.28458669781684875,
+      "seconds": 29.914539144000003
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0488794286023168,
+      "train_accuracy": 0.9926470588235294,
+      "dev_accuracy": 0.9090909361839294,
+      "dev_loss": 0.25301286578178406,
+      "seconds": 10.918658537000056
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.04693011041073238,
+      "train_accuracy": 0.9852941176470589,
+      "dev_accuracy": 0.9090909361839294,
+      "dev_loss": 0.22797025740146637,
+      "seconds": 17.055856573000028
+    }
+  ],
+  "checkpoint_sha256": "4647bc17605e22d1b96be08ab0459db053c0f0c432826951680454b297a7684f",
+  "seconds": 47.71085909799996,
+  "stage2_nonzero_grad_parameters": 35460121
+}

@@ -1,0 +1,729 @@
+{
+  "summary": {
+    "cases": 52,
+    "lexical": 5,
+    "nova": 14,
+    "orion": 34,
+    "median_fallback_ms": 28.368235000016284
+  },
+  "results": [
+    {
+      "prompt": "Pourquoi un flux d'octets assure l'ordre alors qu'un datagramme non",
+      "expected": "tcp",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 27.06527400005143,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Je veux comprendre les accusés de réception et la retransmission en couche transport",
+      "expected": "tcp",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 44.02930300011576,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Le client atteint une machine mais son service réseau expire",
+      "expected": "tcpdiag",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "tcpdiag"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 20.84815799980788,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Le serveur reçoit la tentative de connexion sans répondre au poste",
+      "expected": "tcpdiag",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "tcpdiag"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 33.650287999989814,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Je peux joindre les machines par adresse numérique mais pas par nom",
+      "expected": "dns",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 40.887140999984695,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Les requêtes au serveur de noms expirent malgré la connectivité",
+      "expected": "dns",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 28.763706000063394,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Deux groupes de stations doivent être isolés sur le même commutateur",
+      "expected": "vlan",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "vlan"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 41.88309899973319,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Une liaison entre commutateurs doit transporter plusieurs segments logiques",
+      "expected": "vlan",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "vlan"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 27.259267999852455,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Un bloc /26 contient combien de postes utilisables",
+      "expected": "ipv4",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "ipv4"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 24.281618000259186,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Je dois répartir les adresses d'une plage en morceaux de tailles différentes",
+      "expected": "ipv4",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "ipv4"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 44.15527499986638,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Le poste s'est auto-attribué une adresse locale faute de réponse",
+      "expected": "dhcp",
+      "lexical": [],
+      "nova": [
+        "dhcp"
+      ],
+      "orion": [
+        "dhcp"
+      ],
+      "route": "learned-fallback",
+      "orion_ms": 1.6582560001552338,
+      "lexical_correct": false,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement",
+      "expected": "dhcp",
+      "lexical": [],
+      "nova": [
+        "dhcp"
+      ],
+      "orion": [
+        "dhcp"
+      ],
+      "route": "learned-fallback",
+      "orion_ms": 2.9790520002279663,
+      "lexical_correct": false,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Le trafic part par la mauvaise interface pour atteindre un réseau distant",
+      "expected": "route",
+      "lexical": [],
+      "nova": [
+        "route"
+      ],
+      "orion": [
+        "route"
+      ],
+      "route": "learned-fallback",
+      "orion_ms": 3.920194000329502,
+      "lexical_correct": false,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Comment choisir entre deux itinéraires vers la même destination",
+      "expected": "route",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "route"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 23.786020999978064,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Les adresses privées sont remplacées par une adresse publique à la sortie",
+      "expected": "nat",
+      "lexical": [],
+      "nova": [
+        "nat"
+      ],
+      "orion": [
+        "nat"
+      ],
+      "route": "learned-fallback",
+      "orion_ms": 7.5721050002357515,
+      "lexical_correct": false,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Comment publier un service interne derrière une unique adresse publique",
+      "expected": "nat",
+      "lexical": [],
+      "nova": [
+        "nat"
+      ],
+      "orion": [
+        "nat"
+      ],
+      "route": "learned-fallback",
+      "orion_ms": 4.409087999647454,
+      "lexical_correct": false,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Comment trouver la raison d'un échec du démarrage d'un démon sur Debian",
+      "expected": "linux",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "linux"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 29.2552840001008,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Le processus d'arrière-plan s'arrête dès son lancement sous Linux",
+      "expected": "linux",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "linux"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 24.174258999664744,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Pourquoi un volume refuse les créations malgré des gigaoctets libres",
+      "expected": "disk",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "disk"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 37.42986799989012,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Le second disque n'est plus visible au chemin habituel",
+      "expected": "disk",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "route"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 24.81546699982573,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Un utilisateur peut lire un document mais pas le modifier sur Linux",
+      "expected": "permissions",
+      "lexical": [],
+      "nova": [
+        "permissions"
+      ],
+      "orion": [
+        "permissions"
+      ],
+      "route": "learned-fallback",
+      "orion_ms": 1.5546170002380677,
+      "lexical_correct": false,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Je cherche à comprendre les trois groupes de bits de droits sur les fichiers",
+      "expected": "permissions",
+      "lexical": [],
+      "nova": [
+        "ntfs"
+      ],
+      "orion": [
+        "ntfs"
+      ],
+      "route": "learned-fallback",
+      "orion_ms": 1.5762630000608624,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Le terminal distant demande toujours un mot de passe malgré ma clé",
+      "expected": "ssh",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "ssh"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 19.996462000108295,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Le serveur d'administration distante rejette mon authentification par clé",
+      "expected": "ssh",
+      "lexical": [],
+      "nova": [
+        "ssh"
+      ],
+      "orion": [
+        "ssh"
+      ],
+      "route": "learned-fallback",
+      "orion_ms": 8.129028999974253,
+      "lexical_correct": false,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte",
+      "expected": "docker",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "docker"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 41.16563999969003,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Comment retrouver la correspondance des ports d'une application conteneurisée",
+      "expected": "docker",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "docker"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 27.972763999969175,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Je veux que les fichiers survivent à la reconstruction de mon image",
+      "expected": "dockerdata",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 40.14175699967382,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Quel stockage utiliser pour garder les données d'une application isolée",
+      "expected": "dockerdata",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 44.32987800009869,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Comment lister les invités de mon hyperviseur avec qm",
+      "expected": "proxmox",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 36.01621999996496,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Le conteneur système de mon serveur de virtualisation refuse de démarrer",
+      "expected": "proxmox",
+      "lexical": [
+        "docker"
+      ],
+      "nova": [
+        "docker"
+      ],
+      "orion": [
+        "docker"
+      ],
+      "route": "lexical",
+      "orion_ms": 9.418495999852894,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Une nouvelle machine ne peut pas intégrer l'annuaire de l'entreprise",
+      "expected": "ad",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 41.33235400013291,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Les utilisateurs du domaine n'obtiennent plus leurs tickets d'authentification",
+      "expected": "ad",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 42.48503000007986,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Comment savoir quelle politique du domaine a configuré mon poste",
+      "expected": "gpo",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "gpo"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 29.84896799989656,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle",
+      "expected": "gpo",
+      "lexical": [
+        "gpo"
+      ],
+      "nova": [
+        "gpo"
+      ],
+      "orion": [
+        "gpo"
+      ],
+      "route": "lexical",
+      "orion_ms": 0.8147230000759009,
+      "lexical_correct": true,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document",
+      "expected": "ntfs",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "ntfs"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 25.53666299991164,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage",
+      "expected": "ntfs",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "ntfs"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 31.80954500021471,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Prévenir l'équipe quand un serveur ne répond plus",
+      "expected": "monitor",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 27.127553999889642,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Collecter les valeurs de disponibilité et consommation des ressources en continu",
+      "expected": "monitor",
+      "lexical": [],
+      "nova": [
+        "monitor"
+      ],
+      "orion": [
+        "monitor"
+      ],
+      "route": "learned-fallback",
+      "orion_ms": 2.3053889999573585,
+      "lexical_correct": false,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Pourquoi doubler les disques ne protège pas contre une suppression accidentelle",
+      "expected": "backup",
+      "lexical": [],
+      "nova": [
+        "backup"
+      ],
+      "orion": [
+        "backup"
+      ],
+      "route": "learned-fallback",
+      "orion_ms": 7.1123840002655925,
+      "lexical_correct": false,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Combien de temps peut-on tolérer avant de rétablir les applications",
+      "expected": "backup",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 45.03247699994972,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Mon programme doit traiter les exceptions sur les entrées invalides",
+      "expected": "python",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "python"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 36.13361399993664,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Comment vérifier qu'une fonction renvoie le bon type de résultat",
+      "expected": "python",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "python"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 24.47120900023947,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Le site est accessible mais l'identité présentée au navigateur est invalide",
+      "expected": "http",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 40.03789499984123,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Mon proxy web atteint mal le service derrière lui et retourne Bad Gateway",
+      "expected": "http",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 39.1455189997032,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Mon historique de versions a divergé de celui du serveur",
+      "expected": "git",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 38.169040999946446,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Je veux proposer mes changements sans écraser le travail des autres développeurs",
+      "expected": "git",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "git"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 40.190212999732466,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Je veux accélérer la génération de texte sur ma carte graphique",
+      "expected": "llm",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 27.198605999728898,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": false
+    },
+    {
+      "prompt": "Pourquoi charger un modèle réduit la mémoire graphique disponible",
+      "expected": "llm",
+      "lexical": [],
+      "nova": [],
+      "orion": [
+        "llm"
+      ],
+      "route": "neural-fallback",
+      "orion_ms": 34.196813000107795,
+      "lexical_correct": false,
+      "nova_correct": false,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Raconte une histoire courte sur un dragon",
+      "expected": "other",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 33.50897400014219,
+      "lexical_correct": true,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Traduis bonjour en espagnol",
+      "expected": "other",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 23.385462000078405,
+      "lexical_correct": true,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Aide moi à faire une addition",
+      "expected": "other",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 36.802869999974064,
+      "lexical_correct": true,
+      "nova_correct": true,
+      "orion_correct": true
+    },
+    {
+      "prompt": "Quelle musique écouter",
+      "expected": "other",
+      "lexical": [],
+      "nova": [],
+      "orion": [],
+      "route": "none",
+      "orion_ms": 24.589157999798772,
+      "lexical_correct": true,
+      "nova_correct": true,
+      "orion_correct": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "developer",
+  "parameters": 35460121,
+  "changed_parameters": 35459506,
+  "nonzero_grad_parameters": 35460121,
+  "primary_train": 101,
+  "replay_train": 20,
+  "dev_rows": 11,
+  "initial_dev_accuracy": 0.7272727489471436,
+  "initial_dev_loss": 0.5637555718421936,
+  "best_epoch": 2,
+  "dev_accuracy": 0.8181818127632141,
+  "dev_loss": 0.28458669781684875,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.06296940531181403,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.8181818127632141,
+      "dev_loss": 0.33387359976768494,
+      "seconds": 14.601902069000005
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.02374701751473029,
+      "train_accuracy": 1.0,
+      "dev_accuracy": 0.8181818127632141,
+      "dev_loss": 0.28458669781684875,
+      "seconds": 29.914539144000003
+    }
+  ],
+  "checkpoint_sha256": "835eb7b17d501022a2b1175308864c6de5e9a10fb2cb5144e51f57152060c368",
+  "seconds": 30.392418329999998
+}

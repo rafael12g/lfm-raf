@@ -1,0 +1,69 @@
+{
+  "base": "cmarkea/distilcamembert-base",
+  "base_revision": "82fb7671777bb680416031dcced25c7bfa6e859b",
+  "trainable_parameters": 35460121,
+  "total_parameters": 67524889,
+  "changed_parameters": 35460047,
+  "nonzero_grad_parameters_first_three_batches": 35460121,
+  "train_rows": 464,
+  "dev_rows": 51,
+  "test_rows": 52,
+  "best_epoch": 3,
+  "dev_accuracy": 0.8235294222831726,
+  "max_len": 48,
+  "labels": [
+    "ad",
+    "backup",
+    "dhcp",
+    "disk",
+    "dns",
+    "docker",
+    "dockerdata",
+    "git",
+    "gpo",
+    "http",
+    "ipv4",
+    "linux",
+    "llm",
+    "monitor",
+    "nat",
+    "ntfs",
+    "other",
+    "permissions",
+    "proxmox",
+    "python",
+    "route",
+    "ssh",
+    "tcp",
+    "tcpdiag",
+    "vlan"
+  ],
+  "seed": 18,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 3.192952748002677,
+      "train_accuracy": 0.08836206896551724,
+      "dev_accuracy": 0.3137255012989044,
+      "dev_loss": 2.5409839153289795,
+      "seconds": 164.14472182999998
+    },
+    {
+      "epoch": 2,
+      "loss": 1.6496472302181968,
+      "train_accuracy": 0.5323275862068966,
+      "dev_accuracy": 0.7450980544090271,
+      "dev_loss": 0.8988798260688782,
+      "seconds": 333.67561613199996
+    },
+    {
+      "epoch": 3,
+      "loss": 0.4889693248631625,
+      "train_accuracy": 0.8620689655172413,
+      "dev_accuracy": 0.8235294222831726,
+      "dev_loss": 0.5323436856269836,
+      "seconds": 581.4117761760003
+    }
+  ],
+  "training_seconds": 582.4120633710004
+}

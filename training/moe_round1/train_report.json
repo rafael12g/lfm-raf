@@ -1,0 +1,217 @@
+{
+  "base": "cmarkea/distilcamembert-base",
+  "base_revision": "82fb7671777bb680416031dcced25c7bfa6e859b",
+  "init_sha256": "5212d07abeeb76f7cad139338f77e1f32f13ca6dcdaac1998de4c0437d30a30e",
+  "train_rows": 464,
+  "dev_rows": 51,
+  "test_rows": 52,
+  "labels": [
+    "ad",
+    "backup",
+    "dhcp",
+    "disk",
+    "dns",
+    "docker",
+    "dockerdata",
+    "git",
+    "gpo",
+    "http",
+    "ipv4",
+    "linux",
+    "llm",
+    "monitor",
+    "nat",
+    "ntfs",
+    "other",
+    "permissions",
+    "proxmox",
+    "python",
+    "route",
+    "ssh",
+    "tcp",
+    "tcpdiag",
+    "vlan"
+  ],
+  "groups": {
+    "network": [
+      "tcp",
+      "tcpdiag",
+      "vlan",
+      "ipv4",
+      "dhcp",
+      "route",
+      "nat"
+    ],
+    "systems": [
+      "linux",
+      "disk",
+      "permissions",
+      "ssh",
+      "docker",
+      "dockerdata",
+      "proxmox"
+    ],
+    "enterprise": [
+      "dns",
+      "ad",
+      "gpo",
+      "ntfs",
+      "monitor",
+      "backup"
+    ],
+    "developer": [
+      "python",
+      "http",
+      "git",
+      "llm",
+      "other"
+    ]
+  },
+  "epochs": 2,
+  "max_len": 40,
+  "seed": 20,
+  "learning_rate": 2e-05,
+  "experts": [
+    {
+      "name": "network",
+      "parameters": 35460121,
+      "changed_parameters": 35459476,
+      "nonzero_grad_parameters": 35460121,
+      "primary_train": 126,
+      "replay_train": 18,
+      "dev_rows": 14,
+      "initial_dev_accuracy": 0.7142857313156128,
+      "initial_dev_loss": 0.8174238801002502,
+      "best_epoch": 2,
+      "dev_accuracy": 0.8571428656578064,
+      "dev_loss": 0.5046557188034058,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.13863672812779745,
+          "train_accuracy": 0.9791666666666666,
+          "dev_accuracy": 0.7857142686843872,
+          "dev_loss": 0.5377465486526489,
+          "seconds": 12.587754797000002
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.07905678782198164,
+          "train_accuracy": 1.0,
+          "dev_accuracy": 0.8571428656578064,
+          "dev_loss": 0.5046557188034058,
+          "seconds": 24.09662008799998
+        }
+      ],
+      "checkpoint_sha256": "37c6d1177e5ec8ca21be0c7c6fe6e388ac05bb0debbc01a20ab82e37791a0d57",
+      "seconds": 24.42635962899999
+    },
+    {
+      "name": "systems",
+      "parameters": 35460121,
+      "changed_parameters": 35459589,
+      "nonzero_grad_parameters": 35460121,
+      "primary_train": 127,
+      "replay_train": 18,
+      "dev_rows": 14,
+      "initial_dev_accuracy": 0.8571428656578064,
+      "initial_dev_loss": 0.4286201596260071,
+      "best_epoch": 2,
+      "dev_accuracy": 1.0,
+      "dev_loss": 0.12173313647508621,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.16233258546683296,
+          "train_accuracy": 0.9724137931034482,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.18343588709831238,
+          "seconds": 16.953482373000014
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.059231021242408914,
+          "train_accuracy": 0.993103448275862,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.12173313647508621,
+          "seconds": 29.265937234000006
+        }
+      ],
+      "checkpoint_sha256": "81edb7e4dc430368fc602b9c39c00d4ea8de9d421f51a27a394ea42c9ecb0f65",
+      "seconds": 29.638337215000007
+    },
+    {
+      "name": "enterprise",
+      "parameters": 35460121,
+      "changed_parameters": 35459412,
+      "nonzero_grad_parameters": 35460121,
+      "primary_train": 110,
+      "replay_train": 19,
+      "dev_rows": 12,
+      "initial_dev_accuracy": 1.0,
+      "initial_dev_loss": 0.29196667671203613,
+      "best_epoch": 2,
+      "dev_accuracy": 1.0,
+      "dev_loss": 0.16190572082996368,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.12463620616585132,
+          "train_accuracy": 0.9844961240310077,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.23913432657718658,
+          "seconds": 12.847939588000003
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.06505763900372409,
+          "train_accuracy": 0.9922480620155039,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.16190572082996368,
+          "seconds": 27.58166500499999
+        }
+      ],
+      "checkpoint_sha256": "301a3133ae58c89e7e24e8cdd72c41313470a9719e9a9359c231dbfc5b61a2c9",
+      "seconds": 28.056921047000003
+    },
+    {
+      "name": "developer",
+      "parameters": 35460121,
+      "changed_parameters": 35459506,
+      "nonzero_grad_parameters": 35460121,
+      "primary_train": 101,
+      "replay_train": 20,
+      "dev_rows": 11,
+      "initial_dev_accuracy": 0.7272727489471436,
+      "initial_dev_loss": 0.5637555718421936,
+      "best_epoch": 2,
+      "dev_accuracy": 0.8181818127632141,
+      "dev_loss": 0.28458669781684875,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.06296940531181403,
+          "train_accuracy": 1.0,
+          "dev_accuracy": 0.8181818127632141,
+          "dev_loss": 0.33387359976768494,
+          "seconds": 14.601902069000005
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.02374701751473029,
+          "train_accuracy": 1.0,
+          "dev_accuracy": 0.8181818127632141,
+          "dev_loss": 0.28458669781684875,
+          "seconds": 29.914539144000003
+        }
+      ],
+      "checkpoint_sha256": "835eb7b17d501022a2b1175308864c6de5e9a10fb2cb5144e51f57152060c368",
+      "seconds": 30.392418329999998
+    }
+  ],
+  "trained_parameters": 141840484,
+  "changed_parameters": 141837983,
+  "nonzero_grad_parameters": 141840484,
+  "active_expert_trainable": 35460121,
+  "training_seconds": 117.44827288800002
+}

@@ -1,0 +1,2674 @@
+{
+  "test": {
+    "summary": {
+      "orion": {
+        "correct": 34,
+        "wrong": 3,
+        "count": 52,
+        "median_fallback_ms": 13.478834000011375,
+        "expert_branches": 0
+      },
+      "helios": {
+        "correct": 42,
+        "wrong": 4,
+        "count": 52,
+        "median_fallback_ms": 14.227918500012038,
+        "expert_branches": 30
+      }
+    },
+    "rows": [
+      {
+        "prompt": "Pourquoi un flux d'octets assure l'ordre alors qu'un datagramme non",
+        "expected": "tcp",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 40.01157600009719,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 15.146737000009125,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je veux comprendre les accusés de réception et la retransmission en couche transport",
+        "expected": "tcp",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 12.619459000006827,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 17.876850999982707,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le client atteint une machine mais son service réseau expire",
+        "expected": "tcpdiag",
+        "orion": {
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "neural-fallback",
+          "ms": 7.841160999987551,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "ms": 99.14876999994249,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le serveur reçoit la tentative de connexion sans répondre au poste",
+        "expected": "tcpdiag",
+        "orion": {
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "neural-fallback",
+          "ms": 12.135143000023163,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "ms": 16.23599300000933,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je peux joindre les machines par adresse numérique mais pas par nom",
+        "expected": "dns",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 13.354003000017656,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "ms": 14.017495000075542,
+          "correct": false,
+          "wrong": true
+        }
+      },
+      {
+        "prompt": "Les requêtes au serveur de noms expirent malgré la connectivité",
+        "expected": "dns",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 13.238066999974762,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "dns"
+          ],
+          "source": "moe-enterprise",
+          "ms": 12.151552999966952,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Deux groupes de stations doivent être isolés sur le même commutateur",
+        "expected": "vlan",
+        "orion": {
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "ms": 10.947215999976834,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "ms": 15.554095999959827,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Une liaison entre commutateurs doit transporter plusieurs segments logiques",
+        "expected": "vlan",
+        "orion": {
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "ms": 9.576629000093817,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "ms": 18.700759000012113,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Un bloc /26 contient combien de postes utilisables",
+        "expected": "ipv4",
+        "orion": {
+          "selected": [
+            "ipv4"
+          ],
+          "source": "neural-fallback",
+          "ms": 10.151829000051293,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-network",
+          "ms": 18.205451999961042,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je dois répartir les adresses d'une plage en morceaux de tailles différentes",
+        "expected": "ipv4",
+        "orion": {
+          "selected": [
+            "ipv4"
+          ],
+          "source": "neural-fallback",
+          "ms": 15.326964999985648,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ipv4"
+          ],
+          "source": "neural-fallback",
+          "ms": 20.65774200002579,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le poste s'est auto-attribué une adresse locale faute de réponse",
+        "expected": "dhcp",
+        "orion": {
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "ms": 3.6805729999969117,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.7674969999698078,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement",
+        "expected": "dhcp",
+        "orion": {
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.8479960000613573,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.5933959999993021,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le trafic part par la mauvaise interface pour atteindre un réseau distant",
+        "expected": "route",
+        "orion": {
+          "selected": [
+            "route"
+          ],
+          "source": "learned-fallback",
+          "ms": 3.859025999986443,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "route"
+          ],
+          "source": "learned-fallback",
+          "ms": 2.639098000031481,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Comment choisir entre deux itinéraires vers la même destination",
+        "expected": "route",
+        "orion": {
+          "selected": [
+            "route"
+          ],
+          "source": "neural-fallback",
+          "ms": 10.665815000038492,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "route"
+          ],
+          "source": "moe-network",
+          "ms": 19.191781000017727,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Les adresses privées sont remplacées par une adresse publique à la sortie",
+        "expected": "nat",
+        "orion": {
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "ms": 2.0631940000157556,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "ms": 2.0587950000390265,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Comment publier un service interne derrière une unique adresse publique",
+        "expected": "nat",
+        "orion": {
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "ms": 1.8979159999616968,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.5501200000708195,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Comment trouver la raison d'un échec du démarrage d'un démon sur Debian",
+        "expected": "linux",
+        "orion": {
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "ms": 20.873390000019754,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "ms": 22.43023500000163,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le processus d'arrière-plan s'arrête dès son lancement sous Linux",
+        "expected": "linux",
+        "orion": {
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "ms": 15.728136000006998,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "ms": 23.539836000054493,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Pourquoi un volume refuse les créations malgré des gigaoctets libres",
+        "expected": "disk",
+        "orion": {
+          "selected": [
+            "disk"
+          ],
+          "source": "neural-fallback",
+          "ms": 13.603665000005094,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "ms": 18.27418800007763,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le second disque n'est plus visible au chemin habituel",
+        "expected": "disk",
+        "orion": {
+          "selected": [
+            "route"
+          ],
+          "source": "neural-fallback",
+          "ms": 15.2689049999708,
+          "correct": false,
+          "wrong": true
+        },
+        "helios": {
+          "selected": [
+            "route"
+          ],
+          "source": "moe-systems",
+          "ms": 12.059185999987676,
+          "correct": false,
+          "wrong": true
+        }
+      },
+      {
+        "prompt": "Un utilisateur peut lire un document mais pas le modifier sur Linux",
+        "expected": "permissions",
+        "orion": {
+          "selected": [
+            "permissions"
+          ],
+          "source": "learned-fallback",
+          "ms": 4.921877000015229,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "permissions"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.6752589999905467,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je cherche à comprendre les trois groupes de bits de droits sur les fichiers",
+        "expected": "permissions",
+        "orion": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.7651810000197656,
+          "correct": false,
+          "wrong": true
+        },
+        "helios": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.5744709999362385,
+          "correct": false,
+          "wrong": true
+        }
+      },
+      {
+        "prompt": "Le terminal distant demande toujours un mot de passe malgré ma clé",
+        "expected": "ssh",
+        "orion": {
+          "selected": [
+            "ssh"
+          ],
+          "source": "neural-fallback",
+          "ms": 12.153668999985712,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ssh"
+          ],
+          "source": "neural-fallback",
+          "ms": 18.535824999958095,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le serveur d'administration distante rejette mon authentification par clé",
+        "expected": "ssh",
+        "orion": {
+          "selected": [
+            "ssh"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.8891359999552151,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ssh"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.5881460000409788,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte",
+        "expected": "docker",
+        "orion": {
+          "selected": [
+            "docker"
+          ],
+          "source": "neural-fallback",
+          "ms": 15.489265000041996,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "docker"
+          ],
+          "source": "moe-systems",
+          "ms": 21.819241000002876,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Comment retrouver la correspondance des ports d'une application conteneurisée",
+        "expected": "docker",
+        "orion": {
+          "selected": [
+            "docker"
+          ],
+          "source": "neural-fallback",
+          "ms": 15.464522000002034,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "docker"
+          ],
+          "source": "moe-systems",
+          "ms": 14.716612000029272,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je veux que les fichiers survivent à la reconstruction de mon image",
+        "expected": "dockerdata",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 19.084287000055156,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "dockerdata"
+          ],
+          "source": "moe-systems",
+          "ms": 14.438341999948534,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Quel stockage utiliser pour garder les données d'une application isolée",
+        "expected": "dockerdata",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 16.144206999911148,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 11.968785000021853,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Comment lister les invités de mon hyperviseur avec qm",
+        "expected": "proxmox",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 14.23269600002186,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "proxmox"
+          ],
+          "source": "moe-systems",
+          "ms": 11.88240399994811,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le conteneur système de mon serveur de virtualisation refuse de démarrer",
+        "expected": "proxmox",
+        "orion": {
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "ms": 0.5253399999674002,
+          "correct": false,
+          "wrong": true
+        },
+        "helios": {
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "ms": 0.36093000005621434,
+          "correct": false,
+          "wrong": true
+        }
+      },
+      {
+        "prompt": "Une nouvelle machine ne peut pas intégrer l'annuaire de l'entreprise",
+        "expected": "ad",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 19.32843099996262,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 16.022087000010288,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Les utilisateurs du domaine n'obtiennent plus leurs tickets d'authentification",
+        "expected": "ad",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 11.709366999980375,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ad"
+          ],
+          "source": "moe-enterprise",
+          "ms": 23.49899600005756,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Comment savoir quelle politique du domaine a configuré mon poste",
+        "expected": "gpo",
+        "orion": {
+          "selected": [
+            "gpo"
+          ],
+          "source": "neural-fallback",
+          "ms": 9.75049900000613,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "gpo"
+          ],
+          "source": "moe-enterprise",
+          "ms": 12.792498000067098,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle",
+        "expected": "gpo",
+        "orion": {
+          "selected": [
+            "gpo"
+          ],
+          "source": "lexical",
+          "ms": 0.4782340000701879,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "gpo"
+          ],
+          "source": "lexical",
+          "ms": 0.3603960000191364,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document",
+        "expected": "ntfs",
+        "orion": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "neural-fallback",
+          "ms": 10.405308000031255,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "neural-fallback",
+          "ms": 13.50836899996466,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage",
+        "expected": "ntfs",
+        "orion": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "neural-fallback",
+          "ms": 8.27182700004414,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "neural-fallback",
+          "ms": 13.101481000035164,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Prévenir l'équipe quand un serveur ne répond plus",
+        "expected": "monitor",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 14.073620999965897,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 13.639813999930084,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Collecter les valeurs de disponibilité et consommation des ressources en continu",
+        "expected": "monitor",
+        "orion": {
+          "selected": [
+            "monitor"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.9149519999027689,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "monitor"
+          ],
+          "source": "learned-fallback",
+          "ms": 2.1066709999786326,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Pourquoi doubler les disques ne protège pas contre une suppression accidentelle",
+        "expected": "backup",
+        "orion": {
+          "selected": [
+            "backup"
+          ],
+          "source": "learned-fallback",
+          "ms": 2.637369000012768,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "backup"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.7037959999252053,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Combien de temps peut-on tolérer avant de rétablir les applications",
+        "expected": "backup",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 14.488981999988937,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 11.481089999961114,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Mon programme doit traiter les exceptions sur les entrées invalides",
+        "expected": "python",
+        "orion": {
+          "selected": [
+            "python"
+          ],
+          "source": "neural-fallback",
+          "ms": 17.734087000008003,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "python"
+          ],
+          "source": "moe-developer",
+          "ms": 15.375414999994064,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Comment vérifier qu'une fonction renvoie le bon type de résultat",
+        "expected": "python",
+        "orion": {
+          "selected": [
+            "python"
+          ],
+          "source": "neural-fallback",
+          "ms": 13.080872000045929,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "python"
+          ],
+          "source": "moe-developer",
+          "ms": 12.53329799999392,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le site est accessible mais l'identité présentée au navigateur est invalide",
+        "expected": "http",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 16.82390000007672,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "http"
+          ],
+          "source": "moe-systems",
+          "ms": 17.37715899992054,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Mon proxy web atteint mal le service derrière lui et retourne Bad Gateway",
+        "expected": "http",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 19.35527400007686,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "http"
+          ],
+          "source": "moe-developer",
+          "ms": 13.58250299995234,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Mon historique de versions a divergé de celui du serveur",
+        "expected": "git",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 14.028494999934082,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "git"
+          ],
+          "source": "moe-developer",
+          "ms": 8.762920999970447,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je veux proposer mes changements sans écraser le travail des autres développeurs",
+        "expected": "git",
+        "orion": {
+          "selected": [
+            "git"
+          ],
+          "source": "neural-fallback",
+          "ms": 20.611922999933086,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "git"
+          ],
+          "source": "moe-developer",
+          "ms": 13.319883000008303,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je veux accélérer la génération de texte sur ma carte graphique",
+        "expected": "llm",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 23.093578999919373,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "ms": 11.643734000017503,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Pourquoi charger un modèle réduit la mémoire graphique disponible",
+        "expected": "llm",
+        "orion": {
+          "selected": [
+            "llm"
+          ],
+          "source": "neural-fallback",
+          "ms": 10.849733999975797,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "ms": 10.571982999977081,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Raconte une histoire courte sur un dragon",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 12.839097999972182,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 12.84181100004389,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Traduis bonjour en espagnol",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 8.735038000054374,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 8.493940999983352,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Aide moi à faire une addition",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 13.348335000046063,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 7.538651000004393,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Quelle musique écouter",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 13.038706000088496,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 10.525118999908045,
+          "correct": true,
+          "wrong": false
+        }
+      }
+    ]
+  },
+  "field": {
+    "summary": {
+      "orion": {
+        "correct": 10,
+        "wrong": 1,
+        "count": 16,
+        "median_fallback_ms": 20.860978999962754,
+        "expert_branches": 0
+      },
+      "helios": {
+        "correct": 11,
+        "wrong": 1,
+        "count": 16,
+        "median_fallback_ms": 20.607265000080588,
+        "expert_branches": 6
+      }
+    },
+    "rows": [
+      {
+        "prompt": "Au démarrage, mon poste ne récupère pas ses paramètres d'adressage alors que le voisin fonctionne. Quels contrôles effectuer avant toute modification ?",
+        "expected": "dhcp",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 26.203842000086297,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 21.627457000022332,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Les documents se retrouvent effacés sur chacun des deux disques du miroir. Quelle architecture aurait permis de les récupérer ?",
+        "expected": "backup",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 21.312415000011242,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 23.86488799993458,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le portable d'un salarié ne parvient pas à localiser l'annuaire de son entreprise alors que sa connexion Internet fonctionne. Explique comment contrôler la découverte.",
+        "expected": "ad",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 27.1624189999784,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 28.133733000004213,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Sous Windows, Julie a accès au répertoire partagé mais l'enregistrement d'un fichier est refusé. Que faut-il comparer ?",
+        "expected": "ntfs",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 20.860978999962754,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "moe-enterprise",
+          "ms": 24.014427999986765,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je souhaite que les PC d'administration et les terminaux invités utilisent le même switch physique sans communiquer directement.",
+        "expected": "vlan",
+        "orion": {
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "ms": 22.13814399999592,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "ms": 18.764840000017102,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Un poste atteint un serveur avec ICMP mais son port TCP 8443 expire. Quels tests effectuer sur les deux machines ?",
+        "expected": "tcpdiag",
+        "orion": {
+          "selected": [
+            "tcpdiag",
+            "tcp"
+          ],
+          "source": "lexical",
+          "ms": 0.681417999999212,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "tcpdiag",
+            "tcp"
+          ],
+          "source": "lexical",
+          "ms": 0.4050259999530681,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Les noms internes ne sont plus résolus par le serveur DNS alors que le ping vers ce serveur fonctionne.",
+        "expected": "dns",
+        "orion": {
+          "selected": [
+            "dns"
+          ],
+          "source": "lexical",
+          "ms": 0.47631100005673943,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "dns"
+          ],
+          "source": "lexical",
+          "ms": 0.355601000023853,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Mes données ne survivent pas au renouvellement du conteneur. Je veux conserver la base sur le stockage local.",
+        "expected": "dockerdata",
+        "orion": {
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "ms": 5.147924999960196,
+          "correct": false,
+          "wrong": true
+        },
+        "helios": {
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "ms": 3.3333809999476216,
+          "correct": false,
+          "wrong": true
+        }
+      },
+      {
+        "prompt": "Sur Linux je veux donner à un groupe la lecture d'un fichier, mais interdire l'écriture. Explique comment lire les droits.",
+        "expected": "permissions",
+        "orion": {
+          "selected": [
+            "permissions"
+          ],
+          "source": "neural-fallback",
+          "ms": 25.916987999949015,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "permissions"
+          ],
+          "source": "moe-systems",
+          "ms": 35.01430500000424,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Mon dépôt local et la branche distante ont divergé. Comment inspecter les modifications avant d'intégrer ?",
+        "expected": "git",
+        "orion": {
+          "selected": [
+            "git"
+          ],
+          "source": "learned-fallback",
+          "ms": 1.1036739999781275,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "git"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.7512910000286865,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je veux être informé si la mémoire ou le stockage de mes machines dépasse un seuil pendant cinq minutes.",
+        "expected": "monitor",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 19.32638699997824,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 20.607265000080588,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Mon modèle Ollama local génère 110 tokens/s; comment vérifier si ma carte graphique travaille ?",
+        "expected": "llm",
+        "orion": {
+          "selected": [
+            "llm"
+          ],
+          "source": "lexical",
+          "ms": 0.49832700005936204,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "llm"
+          ],
+          "source": "lexical",
+          "ms": 0.36037500001384615,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Écris un quatrain sur la campagne aveyronnaise.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 15.042913000002045,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 13.220874000012373,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Donne trois idées de repas pour samedi.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 13.902179999945474,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 9.183684000049652,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Calcule 3 fois 14 euros puis retire vingt pour cent.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 17.34399199995096,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 14.863250000075823,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Rédige un message court pour remercier un recruteur.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 16.73983200009843,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 18.67401799995605,
+          "correct": true,
+          "wrong": false
+        }
+      }
+    ]
+  },
+  "fresh": {
+    "summary": {
+      "orion": {
+        "correct": 23,
+        "wrong": 1,
+        "count": 28,
+        "median_fallback_ms": 25.61287349999475,
+        "expert_branches": 0
+      },
+      "helios": {
+        "correct": 26,
+        "wrong": 1,
+        "count": 28,
+        "median_fallback_ms": 26.660276499967495,
+        "expert_branches": 14
+      }
+    },
+    "rows": [
+      {
+        "prompt": "Pourquoi un flux fiable renvoie-t-il les segments perdus alors qu'un datagramme ne le fait pas automatiquement ?",
+        "expected": "tcp",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 21.14735399993606,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "tcp"
+          ],
+          "source": "moe-network",
+          "ms": 30.945719999976973,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Une application distante ne termine pas l'établissement de connexion sur son port ; comment comparer les paquets aux deux extrémités ?",
+        "expected": "tcpdiag",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 44.64114500001415,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "ms": 59.94381200002863,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Deux groupes de postes doivent partager la même fibre entre commutateurs sans être dans le même domaine de diffusion.",
+        "expected": "vlan",
+        "orion": {
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "ms": 24.52296799992837,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "ms": 33.8923069999737,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je voudrais découper le bloc 10.44.0.0/23 en réseaux de tailles différentes et déterminer la dernière adresse de chacun.",
+        "expected": "ipv4",
+        "orion": {
+          "selected": [
+            "ipv4"
+          ],
+          "source": "neural-fallback",
+          "ms": 27.01153400005296,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-network",
+          "ms": 37.59392699998898,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Au démarrage, mon PC ne reçoit jamais les quatre échanges qui lui attribuent automatiquement une configuration IPv4.",
+        "expected": "dhcp",
+        "orion": {
+          "selected": [
+            "dhcp"
+          ],
+          "source": "neural-fallback",
+          "ms": 26.836564999939583,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "dhcp"
+          ],
+          "source": "neural-fallback",
+          "ms": 40.58929100006026,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le paquet doit prendre le chemin le plus spécifique parmi plusieurs réseaux qui couvrent sa destination.",
+        "expected": "route",
+        "orion": {
+          "selected": [
+            "route"
+          ],
+          "source": "neural-fallback",
+          "ms": 25.817220000021734,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "route"
+          ],
+          "source": "moe-network",
+          "ms": 38.90485900001295,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Comment partager une unique adresse publique entre des centaines de machines en distinguant leurs connexions ?",
+        "expected": "nat",
+        "orion": {
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "ms": 4.372760000023845,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.7784430000583598,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le démon web démarre puis s'éteint juste après ; où vérifier ses messages et son état sous Debian ?",
+        "expected": "linux",
+        "orion": {
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "ms": 21.29278899997189,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "ms": 36.039412000036464,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le volume est présent mais je ne sais pas sur quel système de fichiers mes données sont montées.",
+        "expected": "disk",
+        "orion": {
+          "selected": [
+            "disk"
+          ],
+          "source": "neural-fallback",
+          "ms": 26.286238000011508,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "ms": 63.28653800005668,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Un fichier est lisible par son propriétaire et les membres de son groupe, mais pas par les autres ; comment interpréter ces bits ?",
+        "expected": "permissions",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 33.25223600006666,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "permissions"
+          ],
+          "source": "moe-systems",
+          "ms": 25.261182000008375,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "La clé d'identité du serveur distant a changé depuis la dernière connexion ; comment vérifier sans désactiver la protection ?",
+        "expected": "ssh",
+        "orion": {
+          "selected": [
+            "ssh"
+          ],
+          "source": "learned-fallback",
+          "ms": 1.9705859999703534,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ssh"
+          ],
+          "source": "learned-fallback",
+          "ms": 2.880935000007412,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le processus à l'intérieur de l'image écoute sur 8080 mais je n'arrive pas à accéder au port depuis l'extérieur du conteneur.",
+        "expected": "docker",
+        "orion": {
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "ms": 0.3972219999468507,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "ms": 0.3760429999601911,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je dois recréer un conteneur sans perdre les fichiers que l'application écrit sur son stockage.",
+        "expected": "dockerdata",
+        "orion": {
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "ms": 0.36618100000396225,
+          "correct": false,
+          "wrong": true
+        },
+        "helios": {
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "ms": 0.3493189999517199,
+          "correct": false,
+          "wrong": true
+        }
+      },
+      {
+        "prompt": "Sur le nœud de virtualisation, comment lister séparément les machines QEMU et les conteneurs système ?",
+        "expected": "proxmox",
+        "orion": {
+          "selected": [
+            "proxmox"
+          ],
+          "source": "neural-fallback",
+          "ms": 19.930508000015834,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "proxmox"
+          ],
+          "source": "moe-systems",
+          "ms": 26.922476999970968,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le navigateur ne trouve pas les noms alors que joindre les adresses numériques fonctionne ; distinguer les types d'échec de résolution.",
+        "expected": "dns",
+        "orion": {
+          "selected": [
+            "dns"
+          ],
+          "source": "neural-fallback",
+          "ms": 22.59862500000054,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "dns"
+          ],
+          "source": "moe-enterprise",
+          "ms": 21.826088000011623,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le poste ne découvre plus le serveur d'authentification du domaine, les tickets et la synchronisation sont à vérifier.",
+        "expected": "ad",
+        "orion": {
+          "selected": [
+            "ad"
+          ],
+          "source": "learned-fallback",
+          "ms": 2.5448119999964547,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ad"
+          ],
+          "source": "learned-fallback",
+          "ms": 1.473053000040636,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Une configuration centrale censée s'appliquer à l'utilisateur ne s'applique pas ; comment obtenir sa stratégie résultante ?",
+        "expected": "gpo",
+        "orion": {
+          "selected": [
+            "gpo"
+          ],
+          "source": "learned-fallback",
+          "ms": 2.5281009999389426,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "gpo"
+          ],
+          "source": "learned-fallback",
+          "ms": 1.3943070000550506,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Un utilisateur du domaine ne peut pas écrire dans un dossier partagé ; distinguer les droits du partage des droits du fichier.",
+        "expected": "ntfs",
+        "orion": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.9270150000020294,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.8032580000190137,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je veux collecter des métriques d'un équipement réseau et des notifications quand un seuil est franchi.",
+        "expected": "monitor",
+        "orion": {
+          "selected": [
+            "monitor"
+          ],
+          "source": "neural-fallback",
+          "ms": 29.010366000079557,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "monitor"
+          ],
+          "source": "moe-enterprise",
+          "ms": 22.813542999983838,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Si le stockage de production est détruit, mes copies instantanées du même volume peuvent-elles suffire pour restaurer ?",
+        "expected": "backup",
+        "orion": {
+          "selected": [
+            "backup"
+          ],
+          "source": "neural-fallback",
+          "ms": 25.35638699998799,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "backup"
+          ],
+          "source": "moe-systems",
+          "ms": 26.39807599996402,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Comment valider la version d'une adresse avec la bibliothèque standard sans confondre les formats à quatre et seize octets ?",
+        "expected": "python",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 35.079966000012064,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 38.55534000001626,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le navigateur peut établir la connexion mais reçoit une erreur 502 provenant du proxy inverse.",
+        "expected": "http",
+        "orion": {
+          "selected": [
+            "http"
+          ],
+          "source": "lexical",
+          "ms": 0.5488699999887103,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "http"
+          ],
+          "source": "lexical",
+          "ms": 0.34384700006739877,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je veux intégrer des modifications dans une branche sans écraser celles déjà publiées sur le dépôt distant.",
+        "expected": "git",
+        "orion": {
+          "selected": [
+            "git"
+          ],
+          "source": "neural-fallback",
+          "ms": 31.67550500006655,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "git"
+          ],
+          "source": "moe-developer",
+          "ms": 22.131140000055893,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le modèle génératif local charge dans la mémoire vidéo, mais ses premiers mots mettent longtemps à arriver.",
+        "expected": "llm",
+        "orion": {
+          "selected": [
+            "llm"
+          ],
+          "source": "neural-fallback",
+          "ms": 25.408526999967762,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "ms": 17.281821999972635,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Raconte-moi une courte histoire sur un arbre qui pousse au milieu de l'océan.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 27.116202000001977,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 23.485634000053324,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Donne trois idées de petit déjeuner pour un dimanche de vacances.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 15.856587000030231,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 16.30202899991673,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Explique en deux phrases le fonctionnement des marées.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 14.077805999932025,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 12.063575999945897,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Traduis en anglais : je vais prendre le train demain matin.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 18.131691000007777,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 17.80447299995558,
+          "correct": true,
+          "wrong": false
+        }
+      }
+    ]
+  },
+  "blind": {
+    "summary": {
+      "orion": {
+        "correct": 17,
+        "wrong": 1,
+        "count": 30,
+        "median_fallback_ms": 23.10884400003488,
+        "expert_branches": 0
+      },
+      "helios": {
+        "correct": 20,
+        "wrong": 1,
+        "count": 30,
+        "median_fallback_ms": 22.160681999991994,
+        "expert_branches": 19
+      }
+    },
+    "rows": [
+      {
+        "prompt": "Un échange de données peut-il rester ordonné lorsque des segments arrivent en désordre ?",
+        "expected": "tcp",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 17.024754999965808,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 16.03868200004399,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Un poste parvient à joindre une machine mais aucune session ne s'établit ; quels signaux distinguent absence de réponse et rejet actif ?",
+        "expected": "tcpdiag",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 35.36908700004915,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 20.56050699991374,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Chaque groupe de travail doit conserver son propre réseau logique quand plusieurs commutateurs sont reliés entre eux.",
+        "expected": "vlan",
+        "orion": {
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "ms": 26.65633800006617,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "ms": 28.3309910000753,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "À partir d'une adresse accompagnée d'un slash, déterminer à quel bloc elle appartient et sa capacité en postes.",
+        "expected": "ipv4",
+        "orion": {
+          "selected": [
+            "ipv4"
+          ],
+          "source": "neural-fallback",
+          "ms": 23.23109899998599,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-network",
+          "ms": 28.190426999913143,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Les machines ont toutes une adresse de secours non routable parce que le service d'attribution automatique ne leur répond pas.",
+        "expected": "dhcp",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 22.401899999977104,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "dhcp"
+          ],
+          "source": "moe-network",
+          "ms": 30.433646000005865,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Une machine dispose de deux chemins possibles vers le serveur ; expliquer la sélection par longueur de préfixe et métrique.",
+        "expected": "route",
+        "orion": {
+          "selected": [
+            "route"
+          ],
+          "source": "neural-fallback",
+          "ms": 18.451864999974532,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "route"
+          ],
+          "source": "moe-network",
+          "ms": 21.07944099998349,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le serveur privé doit être accessible par une adresse différente depuis l'extérieur, mais l'adresse interne ne change pas.",
+        "expected": "nat",
+        "orion": {
+          "selected": [
+            "nat"
+          ],
+          "source": "neural-fallback",
+          "ms": 20.15664700002162,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "ms": 24.880421000034403,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Une tâche système échoue à chaque lancement automatique ; retrouver son état et ses événements plutôt que la réinstaller.",
+        "expected": "linux",
+        "orion": {
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "ms": 22.594707999928687,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "ms": 18.85813799992775,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je ne sais pas si la saturation provient du nombre de fichiers ou du nombre d'octets disponibles sur le volume.",
+        "expected": "disk",
+        "orion": {
+          "selected": [
+            "disk"
+          ],
+          "source": "neural-fallback",
+          "ms": 22.986589000083768,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "ms": 28.805524999938825,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Pour permettre la traversée d'un dossier sans autoriser la modification de son contenu, quels droits faut-il comprendre ?",
+        "expected": "permissions",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 28.48811100000148,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "moe-enterprise",
+          "ms": 22.853814999962196,
+          "correct": false,
+          "wrong": true
+        }
+      },
+      {
+        "prompt": "Avant d'accepter un changement d'empreinte lors d'une connexion distante, quelles vérifications effectuer auprès de l'administrateur ?",
+        "expected": "ssh",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 26.621383000019705,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ssh"
+          ],
+          "source": "moe-systems",
+          "ms": 26.008735999994315,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Une application écoute dans son environnement isolé, mais l'adresse du serveur hôte n'expose aucun port correspondant.",
+        "expected": "docker",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 32.49702499999785,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 34.076981999987765,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Après remplacement d'une instance d'application isolée, comment éviter que son répertoire de données disparaisse ?",
+        "expected": "dockerdata",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 25.22658499992758,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 21.323805999941214,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Sur le serveur de virtualisation, distinguer un invité doté de son propre noyau et celui qui partage le noyau de l'hôte.",
+        "expected": "proxmox",
+        "orion": {
+          "selected": [
+            "proxmox"
+          ],
+          "source": "neural-fallback",
+          "ms": 27.811990000031983,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "proxmox"
+          ],
+          "source": "moe-systems",
+          "ms": 22.778847000040514,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "La demande de nom reçoit une réponse négative immédiate plutôt qu'une absence de réponse ; comment interpréter cela ?",
+        "expected": "dns",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 28.312911000057284,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 20.80962099989847,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Une station professionnelle ne localise plus le service d'annuaire pour l'authentification ; vérifier les cibles de service et l'heure.",
+        "expected": "ad",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 23.236091000057968,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ad"
+          ],
+          "source": "moe-systems",
+          "ms": 28.51887799999986,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Une consigne paramétrée dans la console centrale n'arrive jamais sur l'ordinateur ciblé ; afficher la configuration résultante.",
+        "expected": "gpo",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 30.427686000052745,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 21.542516999943473,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le compte appartient au groupe autorisé sur le dossier mais le partage accessible à distance refuse l'accès.",
+        "expected": "ntfs",
+        "orion": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "ms": 3.055250999977943,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "ms": 0.998747000039657,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je veux être informé quand l'interface d'un routeur tombe, et suivre le trafic historique par série temporelle.",
+        "expected": "monitor",
+        "orion": {
+          "selected": [
+            "nat"
+          ],
+          "source": "neural-fallback",
+          "ms": 26.930805999995755,
+          "correct": false,
+          "wrong": true
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 42.25877399994715,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Deux disques contiennent exactement les mêmes données, mais une effacement accidentel est reproduit sur les deux.",
+        "expected": "backup",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 26.026462999993782,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 29.800908999959574,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Quelle méthode permet de tester un programme de validation des adresses en couvrant les cas limites sans dépendance externe ?",
+        "expected": "python",
+        "orion": {
+          "selected": [
+            "python"
+          ],
+          "source": "neural-fallback",
+          "ms": 17.696842000077595,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "python"
+          ],
+          "source": "moe-developer",
+          "ms": 38.70898800005307,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le certificat est accepté mais le proxy retourne une réponse de passerelle invalide après avoir contacté son amont.",
+        "expected": "http",
+        "orion": {
+          "selected": [
+            "http",
+            "route"
+          ],
+          "source": "lexical",
+          "ms": 2.500261000022874,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "http",
+            "route"
+          ],
+          "source": "lexical",
+          "ms": 0.5619039999373854,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Je dois intégrer les travaux d'un collègue dans mon historique tout en préservant ses modifications distantes.",
+        "expected": "git",
+        "orion": {
+          "selected": [
+            "git"
+          ],
+          "source": "neural-fallback",
+          "ms": 19.803547000037725,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [
+            "git"
+          ],
+          "source": "moe-systems",
+          "ms": 26.977444999943145,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Le traitement initial du texte est lent mais les mots suivants apparaissent très vite dans mon assistant local.",
+        "expected": "llm",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 34.39536799999132,
+          "correct": false,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 16.33558000003177,
+          "correct": false,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Donne le nom de cinq instruments de musique à cordes.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 17.809487000022273,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 20.84994500000903,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Comment préparer une valise pour un séjour de trois jours ?",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 12.42057100000693,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 12.527752999972108,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Écris une courte description d'une montagne sous la neige.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 19.711676000042644,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 13.958497999965402,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Quelle est la différence entre une comète et un astéroïde ?",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 17.835741999988386,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 14.656971000022168,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Traduis en espagnol : je voudrais un verre d'eau.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 11.953834999985702,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "none",
+          "ms": 19.541319999916595,
+          "correct": true,
+          "wrong": false
+        }
+      },
+      {
+        "prompt": "Propose une idée de jeu de société coopératif pour quatre personnes.",
+        "expected": "other",
+        "orion": {
+          "selected": [],
+          "source": "none",
+          "ms": 16.920546000051218,
+          "correct": true,
+          "wrong": false
+        },
+        "helios": {
+          "selected": [],
+          "source": "moe-abstain",
+          "ms": 15.548581999951239,
+          "correct": true,
+          "wrong": false
+        }
+      }
+    ]
+  }
+}

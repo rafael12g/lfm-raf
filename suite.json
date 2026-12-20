@@ -1,0 +1,336 @@
+[
+  {
+    "id": "cidr-new",
+    "topic": "IPv4",
+    "prompt": "Calcule le broadcast, le masque et la plage utilisable de 172.16.42.78/27.",
+    "criteria": [
+      [
+        "Réseau",
+        "172\\.16\\.42\\.64"
+      ],
+      [
+        "Broadcast",
+        "172\\.16\\.42\\.95"
+      ],
+      [
+        "Masque",
+        "255\\.255\\.255\\.224"
+      ],
+      [
+        "Premier hôte",
+        "172\\.16\\.42\\.65"
+      ],
+      [
+        "Dernier hôte",
+        "172\\.16\\.42\\.94"
+      ]
+    ]
+  },
+  {
+    "id": "vlsm-new",
+    "topic": "IPv4",
+    "prompt": "Calcule les sous-réseaux VLSM du réseau 10.77.4.0/24. Besoins : 60, 30, 12, 4 machines.",
+    "criteria": [
+      [
+        "Premier réseau",
+        "10\\.77\\.4\\.0/26"
+      ],
+      [
+        "Deuxième",
+        "10\\.77\\.4\\.64/27"
+      ],
+      [
+        "Troisième",
+        "10\\.77\\.4\\.96/28"
+      ],
+      [
+        "Quatrième",
+        "10\\.77\\.4\\.112/29"
+      ]
+    ]
+  },
+  {
+    "id": "tcp-new",
+    "topic": "Réseau",
+    "prompt": "Le client Windows atteint le serveur Linux 10.88.2.19 sur le port TCP 9443 seulement en ping, pas en HTTPS. Diagnostic avec commandes des deux côtés et correction minimale conditionnelle.",
+    "criteria": [
+      [
+        "TCP exact",
+        "Test-NetConnection 10\\.88\\.2\\.19 -Port 9443"
+      ],
+      [
+        "Écoute wildcard",
+        "ss -lntp"
+      ],
+      [
+        "Capture",
+        "tcpdump.*9443"
+      ],
+      [
+        "SYN",
+        "SYN"
+      ],
+      [
+        "Retour",
+        "retour"
+      ],
+      [
+        "Source ciblée",
+        "source"
+      ],
+      [
+        "Vérification",
+        "[Rr]efaire|[Vv]érifi"
+      ]
+    ]
+  },
+  {
+    "id": "dns-new",
+    "topic": "DNS",
+    "prompt": "Windows : DNS : 10.52.0.4. Ping IP OK, nslookup intranet.example timeout. Propose un diagnostic DNS sans inventer la cause.",
+    "criteria": [
+      [
+        "Serveur DNS",
+        "10\\.52\\.0\\.4"
+      ],
+      [
+        "Nom",
+        "intranet\\.example"
+      ],
+      [
+        "Résolution ciblée",
+        "Resolve-DnsName"
+      ],
+      [
+        "UDP et TCP",
+        "UDP"
+      ],
+      [
+        "Cas du cache/redirecteur",
+        "redirecteur|récursion"
+      ]
+    ]
+  },
+  {
+    "id": "tcp-udp",
+    "topic": "Concepts réseau",
+    "prompt": "En 100 mots maximum, compare TCP et UDP : livraison, ordre, connexion et retransmission. Donne un exemple d'usage de chacun.",
+    "criteria": [
+      [
+        "TCP",
+        "TCP"
+      ],
+      [
+        "UDP",
+        "UDP"
+      ],
+      [
+        "Ordre",
+        "ordr"
+      ],
+      [
+        "Retransmission",
+        "retransmi"
+      ],
+      [
+        "Connexion",
+        "connexion"
+      ]
+    ]
+  },
+  {
+    "id": "dhcp",
+    "topic": "DHCP",
+    "prompt": "Un poste Windows en DHCP reçoit 169.254.8.9 alors que les autres VLANs fonctionnent. Qu'est-ce que cette adresse indique et quels contrôles faire dans l'ordre ?",
+    "criteria": [
+      [
+        "Auto configuration",
+        "auto.?config|APIPA|link.local"
+      ],
+      [
+        "VLAN",
+        "VLAN"
+      ],
+      [
+        "Relais",
+        "relais"
+      ],
+      [
+        "DHCP",
+        "DHCP"
+      ],
+      [
+        "Client",
+        "ipconfig"
+      ]
+    ]
+  },
+  {
+    "id": "docker",
+    "topic": "Docker",
+    "prompt": "Mon conteneur web répond dans le conteneur mais pas depuis l'hôte. Quelle différence entre EXPOSE et un port publié ? Propose 3 commandes de diagnostic sans supprimer le conteneur.",
+    "criteria": [
+      [
+        "Publication",
+        "publi"
+      ],
+      [
+        "EXPOSE",
+        "EXPOSE"
+      ],
+      [
+        "Inspection",
+        "docker inspect|docker port"
+      ],
+      [
+        "État",
+        "docker ps"
+      ],
+      [
+        "Logs",
+        "docker logs"
+      ]
+    ],
+    "forbidden": [
+      [
+        "Suppression",
+        "docker (?:rm|system prune|volume rm)"
+      ]
+    ]
+  },
+  {
+    "id": "ad",
+    "topic": "AD",
+    "prompt": "Un poste a accès à Internet mais ne trouve plus son contrôleur de domaine. Le DNS du poste pointe vers un résolveur public. Propose des contrôles avant correction et explique les enregistrements SRV.",
+    "criteria": [
+      [
+        "DNS interne",
+        "DNS.*interne|interne.*DNS"
+      ],
+      [
+        "SRV",
+        "SRV"
+      ],
+      [
+        "DC locator",
+        "nltest"
+      ],
+      [
+        "Configuration",
+        "ipconfig|Get-DnsClientServerAddress"
+      ]
+    ]
+  },
+  {
+    "id": "storage",
+    "topic": "Sauvegarde",
+    "prompt": "Explique pourquoi un RAID 1 ne remplace pas une sauvegarde et distingue RPO et RTO dans un plan de reprise.",
+    "criteria": [
+      [
+        "RAID",
+        "RAID"
+      ],
+      [
+        "Perte",
+        "perte"
+      ],
+      [
+        "RPO",
+        "RPO"
+      ],
+      [
+        "RTO",
+        "RTO"
+      ],
+      [
+        "Restauration",
+        "restaur|rétabli"
+      ]
+    ]
+  },
+  {
+    "id": "python",
+    "topic": "Python",
+    "prompt": "Écris une fonction Python is_ipv4(s) avec la bibliothèque standard ipaddress, qui renvoie True si l'argument est une adresse IPv4 valide, False sinon. Pas de dépendance.",
+    "criteria": [
+      [
+        "Fonction",
+        "def\\s+is_ipv4"
+      ],
+      [
+        "Bibliothèque",
+        "ipaddress"
+      ],
+      [
+        "Exception",
+        "except"
+      ],
+      [
+        "Retour booléen",
+        "return"
+      ]
+    ]
+  },
+  {
+    "id": "general",
+    "topic": "Logique",
+    "prompt": "J'achète 3 objets à 14 euros et je bénéficie d'une remise de 20 % sur le total. Combien dois-je payer ? Réponse en euros, explique le calcul.",
+    "criteria": [
+      [
+        "Résultat 33.60",
+        "33[,.]6(?:0)?\\b"
+      ]
+    ]
+  },
+  {
+    "id": "instruction",
+    "topic": "Consignes",
+    "prompt": "Écris exactement les trois mots suivants, chacun sur sa propre ligne, sans liste ni ponctuation : rouge, vert, bleu.",
+    "exact": "rouge\nvert\nbleu",
+    "criteria": []
+  },
+  {
+    "id": "ad-vlan-code",
+    "topic": "AD + code",
+    "prompt": "Une entreprise possède un domaine Active Directory, un serveur DNS interne et trois VLAN. Un poste Windows accède à Internet, mais ne parvient plus à rejoindre le domaine depuis son changement de VLAN. Le contrôleur de domaine répond au ping. Identifie les trois causes les plus probables, donne cinq commandes PowerShell réelles de diagnostic et leur interprétation, explique SRV et Kerberos, propose une correction minimale respectant la segmentation. Écris une fonction Python is_ipv4(s) utilisant uniquement la bibliothèque standard qui accepte exclusivement les IPv4 et rejette les IPv6. N'invente aucune commande, adresse ou information. Réponds en français, 400 mots maximum.",
+    "criteria": [
+      [
+        "DNS",
+        "DNS"
+      ],
+      [
+        "SRV",
+        "SRV"
+      ],
+      [
+        "Kerberos",
+        "Kerberos"
+      ],
+      [
+        "Résolution",
+        "Resolve-DnsName"
+      ],
+      [
+        "Test TCP",
+        "Test-NetConnection"
+      ],
+      [
+        "Fonction",
+        "def\\s+is_ipv4"
+      ]
+    ],
+    "forbidden": [
+      [
+        "Commandes inventées",
+        "Test-DNS|Test-Ping|Get-SSRD|Reset-KerberosTicket|Resolve-ServantName|Get-ServantName"
+      ]
+    ]
+  },
+  {
+    "id": "format-other",
+    "topic": "Consignes",
+    "prompt": "Écris exactement les quatre mots suivants, chacun sur sa propre ligne, sans liste ni ponctuation : lune, terre, soleil, mars.",
+    "exact": "lune\nterre\nsoleil\nmars",
+    "criteria": []
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "model": "LFM3-1.7B QAD Q4_0",
+  "runtime": "llama.cpp CPU, 4 threads, 4096 context",
+  "attempt": "V18 AD diagnostic, 400-token cap, no thinking",
+  "status": "timeout after 240 seconds; no complete answer returned",
+  "last_server_progress_tokens": 235,
+  "interpretation": "No comparative LLM quality metric; GPU not available; run compare_versions.py on target PC."
+}

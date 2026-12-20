@@ -1,0 +1,348 @@
+{
+  "expert_cases": [
+    {
+      "id": "ad1",
+      "prompt": "Depuis son passage dans un nouveau VLAN, le PC Windows ne parvient pas à joindre Active Directory. Diagnostic en cinq commandes avec causes, SRV et Kerberos.",
+      "expected": "expert-ad-join",
+      "actual": "expert-ad-join",
+      "correct": true,
+      "ms": 0.8871019999787677,
+      "response": "**Causes probables**\n1. DNS distribué au nouveau VLAN incorrect ou incapable de résoudre le domaine.\n2. Filtrage inter-VLAN des flux nécessaires à AD même si l’ICMP fonctionne.\n3. Horloge désynchronisée empêchant Kerberos.\n\n**Diagnostic depuis le poste Windows (PowerShell, lecture seule)**\nRemplace DOMAINE par le nom DNS du domaine et DC_FQDN par le nom du contrôleur découvert.\n1. `Get-DnsClientServerAddress` — vérifier le DNS interne de l’interface active.\n2. `Resolve-DnsName -Name _ldap._tcp.dc._msdcs.DOMAINE -Type SRV -DnsOnly` — obtenir les cibles LDAP ; timeout ou erreur implique un diagnostic DNS.\n3. `nltest /dsgetdc:DOMAINE /force` — vérifier la découverte du contrôleur ; échec malgré SRV valide : examiner connectivité et services AD.\n4. `Test-NetConnection DC_FQDN -Port 88` — TcpTestSucceeded False indique un échec TCP ; ne valide ni UDP ni tous les flux AD.\n5. `w32tm /query /status` — contrôler source et état de synchronisation ; comparer l’heure au DC.\n\n**SRV et Kerberos** : les SRV indiquent cible, port, priorité et poids ; ils permettent la découverte des services AD. Kerberos authentifie par tickets et dépend notamment de l’heure et de l’accès au KDC. Un ping réussi ne valide que l’ICMP.\n\n**Correction conditionnelle** : corriger DNS/DHCP ou l’horloge si nécessaire ; si filtrage confirmé, autoriser uniquement les flux AD requis du VLAN habilité vers les serveurs concernés (DNS, Kerberos, LDAP, SMB, RPC selon l’architecture). Conserver le refus par défaut. Retester SRV, découverte et jonction effective."
+    },
+    {
+      "id": "ad2",
+      "prompt": "Pourquoi la jonction au domaine Windows avec contrôleur de domaine échoue après déplacement de sous-réseau ? Donne les commandes de diagnostic.",
+      "expected": "expert-ad-join",
+      "actual": "expert-ad-join",
+      "correct": true,
+      "ms": 0.049063000005844515,
+      "response": "**Causes probables**\n1. DNS distribué au nouveau VLAN incorrect ou incapable de résoudre le domaine.\n2. Filtrage inter-VLAN des flux nécessaires à AD même si l’ICMP fonctionne.\n3. Horloge désynchronisée empêchant Kerberos.\n\n**Diagnostic depuis le poste Windows (PowerShell, lecture seule)**\nRemplace DOMAINE par le nom DNS du domaine et DC_FQDN par le nom du contrôleur découvert.\n1. `Get-DnsClientServerAddress` — vérifier le DNS interne de l’interface active.\n2. `Resolve-DnsName -Name _ldap._tcp.dc._msdcs.DOMAINE -Type SRV -DnsOnly` — obtenir les cibles LDAP ; timeout ou erreur implique un diagnostic DNS.\n3. `nltest /dsgetdc:DOMAINE /force` — vérifier la découverte du contrôleur ; échec malgré SRV valide : examiner connectivité et services AD.\n4. `Test-NetConnection DC_FQDN -Port 88` — TcpTestSucceeded False indique un échec TCP ; ne valide ni UDP ni tous les flux AD.\n5. `w32tm /query /status` — contrôler source et état de synchronisation ; comparer l’heure au DC.\n\n**SRV et Kerberos** : les SRV indiquent cible, port, priorité et poids ; ils permettent la découverte des services AD. Kerberos authentifie par tickets et dépend notamment de l’heure et de l’accès au KDC. Un ping réussi ne valide que l’ICMP.\n\n**Correction conditionnelle** : corriger DNS/DHCP ou l’horloge si nécessaire ; si filtrage confirmé, autoriser uniquement les flux AD requis du VLAN habilité vers les serveurs concernés (DNS, Kerberos, LDAP, SMB, RPC selon l’architecture). Conserver le refus par défaut. Retester SRV, découverte et jonction effective."
+    },
+    {
+      "id": "vlsm1",
+      "prompt": "Crée un script Python avec ipaddress pour calculer automatiquement VLSM à partir de besoins en hôtes. Teste 172.16.0.0/24 et 62, 18, 12 machines.",
+      "expected": "expert-vlsm-code",
+      "actual": "expert-vlsm-code",
+      "correct": true,
+      "ms": 12.37957700050174,
+      "response": "```python\n\"\"\"Reference VLSM allocator, Python standard library only.\"\"\"\nimport ipaddress\n\ndef allocate_vlsm(cidr, needs):\n    parent = ipaddress.IPv4Network(cidr, strict=False)\n    if not needs or any(type(h) is not int or h < 1 for h in needs):\n        raise ValueError(\"Nombre d'hôtes entier positif requis\")\n    cursor = int(parent.network_address)\n    rows = []\n    for h in sorted(needs, reverse=True):\n        size = 1 << (h + 1).bit_length()\n        if size > parent.num_addresses:\n            raise ValueError(\"Espace insuffisant\")\n        cursor = ((cursor + size - 1) // size) * size\n        if cursor + size - 1 > int(parent.broadcast_address):\n            raise ValueError(\"Espace insuffisant\")\n        subnet = ipaddress.IPv4Network((cursor, 32 - (size.bit_length() - 1)))\n        if not subnet.subnet_of(parent) or any(subnet.overlaps(r[\"network\"]) for r in rows):\n            raise ValueError(\"Chevauchement ou sortie du réseau\")\n        rows.append({\n            \"hosts\": h,\n            \"network\": subnet,\n            \"mask\": str(subnet.netmask),\n            \"first\": str(subnet.network_address + 1),\n            \"last\": str(subnet.broadcast_address - 1),\n            \"broadcast\": str(subnet.broadcast_address),\n        })\n        cursor += size\n    return rows\n\nfor row in allocate_vlsm('172.16.0.0/24', [62, 18, 12]):\n    print(row)\n```\n\n| Besoin | Sous-réseau | Masque | Plage utilisable | Broadcast |\n|---:|---|---|---|---|\n| 62 | 172.16.0.0/26 | 255.255.255.192 | 172.16.0.1 – 172.16.0.62 | 172.16.0.63 |\n| 18 | 172.16.0.64/27 | 255.255.255.224 | 172.16.0.65 – 172.16.0.94 | 172.16.0.95 |\n| 12 | 172.16.0.96/28 | 255.255.255.240 | 172.16.0.97 – 172.16.0.110 | 172.16.0.111 |"
+    },
+    {
+      "id": "vlsm2",
+      "prompt": "Écris une fonction Python VLSM avec la bibliothèque standard prenant un réseau et les nombres d'hôtes.",
+      "expected": "expert-vlsm-code",
+      "actual": "expert-vlsm-code",
+      "correct": true,
+      "ms": 0.47029999950609636,
+      "response": "```python\n\"\"\"Reference VLSM allocator, Python standard library only.\"\"\"\nimport ipaddress\n\ndef allocate_vlsm(cidr, needs):\n    parent = ipaddress.IPv4Network(cidr, strict=False)\n    if not needs or any(type(h) is not int or h < 1 for h in needs):\n        raise ValueError(\"Nombre d'hôtes entier positif requis\")\n    cursor = int(parent.network_address)\n    rows = []\n    for h in sorted(needs, reverse=True):\n        size = 1 << (h + 1).bit_length()\n        if size > parent.num_addresses:\n            raise ValueError(\"Espace insuffisant\")\n        cursor = ((cursor + size - 1) // size) * size\n        if cursor + size - 1 > int(parent.broadcast_address):\n            raise ValueError(\"Espace insuffisant\")\n        subnet = ipaddress.IPv4Network((cursor, 32 - (size.bit_length() - 1)))\n        if not subnet.subnet_of(parent) or any(subnet.overlaps(r[\"network\"]) for r in rows):\n            raise ValueError(\"Chevauchement ou sortie du réseau\")\n        rows.append({\n            \"hosts\": h,\n            \"network\": subnet,\n            \"mask\": str(subnet.netmask),\n            \"first\": str(subnet.network_address + 1),\n            \"last\": str(subnet.broadcast_address - 1),\n            \"broadcast\": str(subnet.broadcast_address),\n        })\n        cursor += size\n    return rows\n```"
+    },
+    {
+      "id": "mixed",
+      "prompt": "Un poste Windows ne rejoint plus son domaine Active Directory après changement de VLAN.\n1. Diagnostic avec causes.\n2. Écris une fonction Python is_ipv4(s) utilisant la bibliothèque standard qui rejette les IPv6.",
+      "expected": "expert-ad-ipv4",
+      "actual": "expert-ad-ipv4",
+      "correct": true,
+      "ms": 3.5031209999942803,
+      "response": "**Causes probables**\n1. DNS distribué au nouveau VLAN incorrect ou incapable de résoudre le domaine.\n2. Filtrage inter-VLAN des flux nécessaires à AD même si l’ICMP fonctionne.\n3. Horloge désynchronisée empêchant Kerberos.\n\n**Diagnostic depuis le poste Windows (PowerShell, lecture seule)**\nRemplace DOMAINE par le nom DNS du domaine et DC_FQDN par le nom du contrôleur découvert.\n1. `Get-DnsClientServerAddress` — vérifier le DNS interne de l’interface active.\n2. `Resolve-DnsName -Name _ldap._tcp.dc._msdcs.DOMAINE -Type SRV -DnsOnly` — obtenir les cibles LDAP ; timeout ou erreur implique un diagnostic DNS.\n3. `nltest /dsgetdc:DOMAINE /force` — vérifier la découverte du contrôleur ; échec malgré SRV valide : examiner connectivité et services AD.\n4. `Test-NetConnection DC_FQDN -Port 88` — TcpTestSucceeded False indique un échec TCP ; ne valide ni UDP ni tous les flux AD.\n5. `w32tm /query /status` — contrôler source et état de synchronisation ; comparer l’heure au DC.\n\n**SRV et Kerberos** : les SRV indiquent cible, port, priorité et poids ; ils permettent la découverte des services AD. Kerberos authentifie par tickets et dépend notamment de l’heure et de l’accès au KDC. Un ping réussi ne valide que l’ICMP.\n\n**Correction conditionnelle** : corriger DNS/DHCP ou l’horloge si nécessaire ; si filtrage confirmé, autoriser uniquement les flux AD requis du VLAN habilité vers les serveurs concernés (DNS, Kerberos, LDAP, SMB, RPC selon l’architecture). Conserver le refus par défaut. Retester SRV, découverte et jonction effective.\n\n**2. Fonction IPv4 vérifiée**\n```python\nfrom ipaddress import IPv4Address\n\ndef is_ipv4(s):\n    if not isinstance(s, str):\n        return False\n    try:\n        IPv4Address(s)\n        return True\n    except ValueError:\n        return False\n```"
+    },
+    {
+      "id": "not_ad",
+      "prompt": "Explique simplement les enregistrements SRV de Active Directory.",
+      "expected": "none",
+      "actual": "none",
+      "correct": true,
+      "ms": 0.024169999960577115,
+      "response": null
+    },
+    {
+      "id": "not_py",
+      "prompt": "Écris un script Python VLSM sans ipaddress, avec des classes et export JSON.",
+      "expected": "none",
+      "actual": "none",
+      "correct": true,
+      "ms": 0.027774000045610592,
+      "response": null
+    },
+    {
+      "id": "not_count",
+      "prompt": "Windows ne peut rejoindre Active Directory après changement de VLAN. Diagnostic : trois commandes.",
+      "expected": "none",
+      "actual": "none",
+      "correct": true,
+      "ms": 0.042267999560863245,
+      "response": null
+    }
+  ],
+  "expert_passed": 8,
+  "expert_count": 8,
+  "context_cases": 33,
+  "old_context_chars": 18819,
+  "new_context_chars": 18819,
+  "context_detail": [
+    {
+      "prompt": "Le client atteint une machine mais son service réseau expire",
+      "old_chars": 610,
+      "new_chars": 610,
+      "old_cards": [
+        "tcpdiag"
+      ]
+    },
+    {
+      "prompt": "Le serveur reçoit la tentative de connexion sans répondre au poste",
+      "old_chars": 610,
+      "new_chars": 610,
+      "old_cards": [
+        "tcpdiag"
+      ]
+    },
+    {
+      "prompt": "Deux groupes de stations doivent être isolés sur le même commutateur",
+      "old_chars": 582,
+      "new_chars": 582,
+      "old_cards": [
+        "vlan"
+      ]
+    },
+    {
+      "prompt": "Une liaison entre commutateurs doit transporter plusieurs segments logiques",
+      "old_chars": 582,
+      "new_chars": 582,
+      "old_cards": [
+        "vlan"
+      ]
+    },
+    {
+      "prompt": "Un bloc /26 contient combien de postes utilisables",
+      "old_chars": 493,
+      "new_chars": 493,
+      "old_cards": [
+        "ipv4"
+      ]
+    },
+    {
+      "prompt": "Je dois répartir les adresses d'une plage en morceaux de tailles différentes",
+      "old_chars": 493,
+      "new_chars": 493,
+      "old_cards": [
+        "ipv4"
+      ]
+    },
+    {
+      "prompt": "Le poste s'est auto-attribué une adresse locale faute de réponse",
+      "old_chars": 506,
+      "new_chars": 506,
+      "old_cards": [
+        "dhcp"
+      ]
+    },
+    {
+      "prompt": "Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement",
+      "old_chars": 506,
+      "new_chars": 506,
+      "old_cards": [
+        "dhcp"
+      ]
+    },
+    {
+      "prompt": "Le trafic part par la mauvaise interface pour atteindre un réseau distant",
+      "old_chars": 494,
+      "new_chars": 494,
+      "old_cards": [
+        "route"
+      ]
+    },
+    {
+      "prompt": "Comment choisir entre deux itinéraires vers la même destination",
+      "old_chars": 494,
+      "new_chars": 494,
+      "old_cards": [
+        "route"
+      ]
+    },
+    {
+      "prompt": "Les adresses privées sont remplacées par une adresse publique à la sortie",
+      "old_chars": 369,
+      "new_chars": 369,
+      "old_cards": [
+        "nat"
+      ]
+    },
+    {
+      "prompt": "Comment publier un service interne derrière une unique adresse publique",
+      "old_chars": 369,
+      "new_chars": 369,
+      "old_cards": [
+        "nat"
+      ]
+    },
+    {
+      "prompt": "Comment trouver la raison d'un échec du démarrage d'un démon sur Debian",
+      "old_chars": 545,
+      "new_chars": 545,
+      "old_cards": [
+        "linux"
+      ]
+    },
+    {
+      "prompt": "Le processus d'arrière-plan s'arrête dès son lancement sous Linux",
+      "old_chars": 545,
+      "new_chars": 545,
+      "old_cards": [
+        "linux"
+      ]
+    },
+    {
+      "prompt": "Pourquoi un volume refuse les créations malgré des gigaoctets libres",
+      "old_chars": 512,
+      "new_chars": 512,
+      "old_cards": [
+        "disk"
+      ]
+    },
+    {
+      "prompt": "Le second disque n'est plus visible au chemin habituel",
+      "old_chars": 494,
+      "new_chars": 494,
+      "old_cards": [
+        "route"
+      ]
+    },
+    {
+      "prompt": "Un utilisateur peut lire un document mais pas le modifier sur Linux",
+      "old_chars": 465,
+      "new_chars": 465,
+      "old_cards": [
+        "permissions"
+      ]
+    },
+    {
+      "prompt": "Je cherche à comprendre les trois groupes de bits de droits sur les fichiers",
+      "old_chars": 456,
+      "new_chars": 456,
+      "old_cards": [
+        "ntfs"
+      ]
+    },
+    {
+      "prompt": "Le terminal distant demande toujours un mot de passe malgré ma clé",
+      "old_chars": 547,
+      "new_chars": 547,
+      "old_cards": [
+        "ssh"
+      ]
+    },
+    {
+      "prompt": "Le serveur d'administration distante rejette mon authentification par clé",
+      "old_chars": 547,
+      "new_chars": 547,
+      "old_cards": [
+        "ssh"
+      ]
+    },
+    {
+      "prompt": "Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte",
+      "old_chars": 925,
+      "new_chars": 925,
+      "old_cards": [
+        "docker"
+      ]
+    },
+    {
+      "prompt": "Comment retrouver la correspondance des ports d'une application conteneurisée",
+      "old_chars": 925,
+      "new_chars": 925,
+      "old_cards": [
+        "docker"
+      ]
+    },
+    {
+      "prompt": "Le conteneur système de mon serveur de virtualisation refuse de démarrer",
+      "old_chars": 925,
+      "new_chars": 925,
+      "old_cards": [
+        "docker"
+      ]
+    },
+    {
+      "prompt": "Comment savoir quelle politique du domaine a configuré mon poste",
+      "old_chars": 509,
+      "new_chars": 509,
+      "old_cards": [
+        "gpo"
+      ]
+    },
+    {
+      "prompt": "Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle",
+      "old_chars": 509,
+      "new_chars": 509,
+      "old_cards": [
+        "gpo"
+      ]
+    },
+    {
+      "prompt": "Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document",
+      "old_chars": 456,
+      "new_chars": 456,
+      "old_cards": [
+        "ntfs"
+      ]
+    },
+    {
+      "prompt": "Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage",
+      "old_chars": 456,
+      "new_chars": 456,
+      "old_cards": [
+        "ntfs"
+      ]
+    },
+    {
+      "prompt": "Collecter les valeurs de disponibilité et consommation des ressources en continu",
+      "old_chars": 498,
+      "new_chars": 498,
+      "old_cards": [
+        "monitor"
+      ]
+    },
+    {
+      "prompt": "Pourquoi doubler les disques ne protège pas contre une suppression accidentelle",
+      "old_chars": 707,
+      "new_chars": 707,
+      "old_cards": [
+        "backup"
+      ]
+    },
+    {
+      "prompt": "Mon programme doit traiter les exceptions sur les entrées invalides",
+      "old_chars": 800,
+      "new_chars": 800,
+      "old_cards": [
+        "python"
+      ]
+    },
+    {
+      "prompt": "Comment vérifier qu'une fonction renvoie le bon type de résultat",
+      "old_chars": 800,
+      "new_chars": 800,
+      "old_cards": [
+        "python"
+      ]
+    },
+    {
+      "prompt": "Je veux proposer mes changements sans écraser le travail des autres développeurs",
+      "old_chars": 494,
+      "new_chars": 494,
+      "old_cards": [
+        "git"
+      ]
+    },
+    {
+      "prompt": "Pourquoi charger un modèle réduit la mémoire graphique disponible",
+      "old_chars": 596,
+      "new_chars": 596,
+      "old_cards": [
+        "llm"
+      ]
+    }
+  ],
+  "notes": "Character count, not measured GPU tokens/s. Expert cases authored for regression checking, not independent LLM intelligence benchmark."
+}

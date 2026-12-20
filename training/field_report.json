@@ -1,0 +1,179 @@
+{
+  "count": 16,
+  "lexical_correct": 7,
+  "hybrid_correct": 8,
+  "rows": [
+    {
+      "expected": [
+        "dhcp"
+      ],
+      "prompt": "Au démarrage, mon poste ne récupère pas ses paramètres d'adressage alors que le voisin fonctionne. Quels contrôles effectuer avant toute modification ?",
+      "lexical": [],
+      "hybrid": [],
+      "lexical_ok": false,
+      "hybrid_ok": false
+    },
+    {
+      "expected": [
+        "backup"
+      ],
+      "prompt": "Les documents se retrouvent effacés sur chacun des deux disques du miroir. Quelle architecture aurait permis de les récupérer ?",
+      "lexical": [],
+      "hybrid": [],
+      "lexical_ok": false,
+      "hybrid_ok": false
+    },
+    {
+      "expected": [
+        "ad"
+      ],
+      "prompt": "Le portable d'un salarié ne parvient pas à localiser l'annuaire de son entreprise alors que sa connexion Internet fonctionne. Explique comment contrôler la découverte.",
+      "lexical": [],
+      "hybrid": [],
+      "lexical_ok": false,
+      "hybrid_ok": false
+    },
+    {
+      "expected": [
+        "ntfs"
+      ],
+      "prompt": "Sous Windows, Julie a accès au répertoire partagé mais l'enregistrement d'un fichier est refusé. Que faut-il comparer ?",
+      "lexical": [],
+      "hybrid": [],
+      "lexical_ok": false,
+      "hybrid_ok": false
+    },
+    {
+      "expected": [
+        "vlan"
+      ],
+      "prompt": "Je souhaite que les PC d'administration et les terminaux invités utilisent le même switch physique sans communiquer directement.",
+      "lexical": [],
+      "hybrid": [],
+      "lexical_ok": false,
+      "hybrid_ok": false
+    },
+    {
+      "expected": [
+        "tcpdiag"
+      ],
+      "prompt": "Un poste atteint un serveur avec ICMP mais son port TCP 8443 expire. Quels tests effectuer sur les deux machines ?",
+      "lexical": [
+        "tcpdiag",
+        "tcp"
+      ],
+      "hybrid": [
+        "tcpdiag",
+        "tcp"
+      ],
+      "lexical_ok": true,
+      "hybrid_ok": true
+    },
+    {
+      "expected": [
+        "dns"
+      ],
+      "prompt": "Les noms internes ne sont plus résolus par le serveur DNS alors que le ping vers ce serveur fonctionne.",
+      "lexical": [
+        "dns"
+      ],
+      "hybrid": [
+        "dns"
+      ],
+      "lexical_ok": true,
+      "hybrid_ok": true
+    },
+    {
+      "expected": [
+        "dockerdata"
+      ],
+      "prompt": "Mes données ne survivent pas au renouvellement du conteneur. Je veux conserver la base sur le stockage local.",
+      "lexical": [
+        "docker"
+      ],
+      "hybrid": [
+        "docker"
+      ],
+      "lexical_ok": false,
+      "hybrid_ok": false
+    },
+    {
+      "expected": [
+        "permissions"
+      ],
+      "prompt": "Sur Linux je veux donner à un groupe la lecture d'un fichier, mais interdire l'écriture. Explique comment lire les droits.",
+      "lexical": [],
+      "hybrid": [],
+      "lexical_ok": false,
+      "hybrid_ok": false
+    },
+    {
+      "expected": [
+        "git"
+      ],
+      "prompt": "Mon dépôt local et la branche distante ont divergé. Comment inspecter les modifications avant d'intégrer ?",
+      "lexical": [],
+      "hybrid": [
+        "git"
+      ],
+      "lexical_ok": false,
+      "hybrid_ok": true
+    },
+    {
+      "expected": [
+        "monitor"
+      ],
+      "prompt": "Je veux être informé si la mémoire ou le stockage de mes machines dépasse un seuil pendant cinq minutes.",
+      "lexical": [],
+      "hybrid": [],
+      "lexical_ok": false,
+      "hybrid_ok": false
+    },
+    {
+      "expected": [
+        "llm"
+      ],
+      "prompt": "Mon modèle Ollama local génère 110 tokens/s; comment vérifier si ma carte graphique travaille ?",
+      "lexical": [
+        "llm"
+      ],
+      "hybrid": [
+        "llm"
+      ],
+      "lexical_ok": true,
+      "hybrid_ok": true
+    },
+    {
+      "expected": [],
+      "prompt": "Écris un quatrain sur la campagne aveyronnaise.",
+      "lexical": [],
+      "hybrid": [],
+      "lexical_ok": true,
+      "hybrid_ok": true
+    },
+    {
+      "expected": [],
+      "prompt": "Donne trois idées de repas pour samedi.",
+      "lexical": [],
+      "hybrid": [],
+      "lexical_ok": true,
+      "hybrid_ok": true
+    },
+    {
+      "expected": [],
+      "prompt": "Calcule 3 fois 14 euros puis retire vingt pour cent.",
+      "lexical": [],
+      "hybrid": [],
+      "lexical_ok": true,
+      "hybrid_ok": true
+    },
+    {
+      "expected": [],
+      "prompt": "Rédige un message court pour remercier un recruteur.",
+      "lexical": [],
+      "hybrid": [],
+      "lexical_ok": true,
+      "hybrid_ok": true
+    }
+  ]
+}

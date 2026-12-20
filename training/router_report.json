@@ -1,0 +1,1357 @@
+{
+  "train_rows": 260,
+  "dev_rows": 51,
+  "test_rows": 52,
+  "classes": 25,
+  "parameters": 102425,
+  "threshold": 0.28,
+  "margin": 0.12,
+  "training_seconds": 2.02,
+  "classifier_top1": 38,
+  "dev_baseline": {
+    "correct": 8,
+    "total": 51,
+    "accuracy": 0.1569,
+    "wrong_retrievals": 1,
+    "missed_relevant": 42,
+    "abstentions": 45,
+    "examples": [
+      {
+        "prompt": "Pourquoi les datagrammes ne sont pas retransmis automatiquement",
+        "expected": "tcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le protocole de transport fiable maintient-il un état",
+        "expected": "tcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le port de destination est inaccessible alors que la machine répond",
+        "expected": "tcpdiag",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi un paquet SYN n'arrive pas au serveur",
+        "expected": "tcpdiag",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le navigateur ne transforme plus le nom du site en adresse",
+        "expected": "dns",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le résolveur renvoie un délai dépassé pour les noms externes",
+        "expected": "dns",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux séparer les machines au niveau du switch",
+        "expected": "vlan",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi les trames marquées et non marquées diffèrent",
+        "expected": "vlan",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je dois répartir 100 et 30 machines dans un bloc",
+        "expected": "ipv4",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Quelle adresse de début et de fin pour un préfixe",
+        "expected": "ipv4",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le client ne reçoit aucune adresse dynamique",
+        "expected": "dhcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "La réservation d'adresse automatique n'est plus honorée",
+        "expected": "dhcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment un paquet choisit le prochain équipement",
+        "expected": "route",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le chemin retour manque malgré le chemin aller",
+        "expected": "route",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment des centaines de postes partagent une IP Internet",
+        "expected": "nat",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Transformer l'adresse de destination à l'entrée du pare-feu",
+        "expected": "nat",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Un processus géré par le système tombe immédiatement",
+        "expected": "linux",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "L'unité ne parvient pas à démarrer au boot",
+        "expected": "linux",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon serveur n'a plus de place pour écrire",
+        "expected": "disk",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le volume de données n'apparaît plus dans le système de fichiers",
+        "expected": "disk",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Donner un accès en lecture sans autoriser la modification sous Linux",
+        "expected": "permissions",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le propriétaire d'un fichier n'est pas le bon utilisateur",
+        "expected": "permissions",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon accès shell distant échoue après changement de clé",
+        "expected": "ssh",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le client refuse l'empreinte du serveur distant",
+        "expected": "ssh",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon application isolée ne répond pas sur le port de la machine hôte",
+        "expected": "docker",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le service fonctionne dans le conteneur mais pas depuis le navigateur",
+        "expected": "docker",
+        "retrieved": [
+          "docker"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Les documents de mon application disparaissent après redéploiement",
+        "expected": "dockerdata",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment conserver la base lorsque je remplace un conteneur",
+        "expected": "dockerdata",
+        "retrieved": [
+          "docker"
+        ],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux inspecter un hyperviseur PVE",
+        "expected": "proxmox",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Une machine virtuelle ne démarre plus sur mon hôte Proxmox",
+        "expected": "proxmox",
+        "retrieved": [
+          "proxmox"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Mon ordinateur Windows ne parvient plus à rejoindre le domaine",
+        "expected": "ad",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Les postes ne parviennent plus à trouver le serveur d'annuaire",
+        "expected": "ad",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Un réglage centralisé de l'entreprise ne s'applique plus aux PC",
+        "expected": "gpo",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "L'héritage des politiques Windows est bloqué",
+        "expected": "gpo",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le lecteur réseau de Windows refuse la modification des fichiers",
+        "expected": "ntfs",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je dois comparer deux niveaux d'autorisation sur un dossier partagé",
+        "expected": "ntfs",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux être alerté si un équipement devient indisponible",
+        "expected": "monitor",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment suivre la charge des machines avec des graphiques",
+        "expected": "monitor",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "L'entreprise doit pouvoir revenir à un état avant suppression",
+        "expected": "backup",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Définir combien de données on accepte de perdre après incident",
+        "expected": "backup",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Une fonction doit retourner un booléen valide",
+        "expected": "python",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment éviter les erreurs dans un script de validation écrit en Python",
+        "expected": "python",
+        "retrieved": [
+          "python"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Une page web retourne une erreur 502 via le proxy",
+        "expected": "http",
+        "retrieved": [
+          "http"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Le navigateur affiche une erreur de confiance du certificat",
+        "expected": "http",
+        "retrieved": [
+          "http"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Deux développeurs modifient le même fichier dans le dépôt",
+        "expected": "git",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment intégrer mes modifications dans la branche principale",
+        "expected": "git",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon assistant local reste longtemps à réfléchir",
+        "expected": "llm",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment réduire la mémoire vidéo prise par mon modèle",
+        "expected": "llm",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je cherche une recette de pâtes",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      },
+      {
+        "prompt": "Donne un nom à mon chat",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      },
+      {
+        "prompt": "Écris une introduction pour mon rapport",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      }
+    ]
+  },
+  "dev_hybrid": {
+    "correct": 16,
+    "total": 51,
+    "accuracy": 0.3137,
+    "wrong_retrievals": 2,
+    "missed_relevant": 33,
+    "abstentions": 36,
+    "examples": [
+      {
+        "prompt": "Pourquoi les datagrammes ne sont pas retransmis automatiquement",
+        "expected": "tcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le protocole de transport fiable maintient-il un état",
+        "expected": "tcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le port de destination est inaccessible alors que la machine répond",
+        "expected": "tcpdiag",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi un paquet SYN n'arrive pas au serveur",
+        "expected": "tcpdiag",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le navigateur ne transforme plus le nom du site en adresse",
+        "expected": "dns",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le résolveur renvoie un délai dépassé pour les noms externes",
+        "expected": "dns",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux séparer les machines au niveau du switch",
+        "expected": "vlan",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi les trames marquées et non marquées diffèrent",
+        "expected": "vlan",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je dois répartir 100 et 30 machines dans un bloc",
+        "expected": "ipv4",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Quelle adresse de début et de fin pour un préfixe",
+        "expected": "ipv4",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le client ne reçoit aucune adresse dynamique",
+        "expected": "dhcp",
+        "retrieved": [
+          "dhcp"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "La réservation d'adresse automatique n'est plus honorée",
+        "expected": "dhcp",
+        "retrieved": [
+          "dhcp"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Comment un paquet choisit le prochain équipement",
+        "expected": "route",
+        "retrieved": [
+          "route"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Le chemin retour manque malgré le chemin aller",
+        "expected": "route",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment des centaines de postes partagent une IP Internet",
+        "expected": "nat",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Transformer l'adresse de destination à l'entrée du pare-feu",
+        "expected": "nat",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Un processus géré par le système tombe immédiatement",
+        "expected": "linux",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "L'unité ne parvient pas à démarrer au boot",
+        "expected": "linux",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon serveur n'a plus de place pour écrire",
+        "expected": "disk",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le volume de données n'apparaît plus dans le système de fichiers",
+        "expected": "disk",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Donner un accès en lecture sans autoriser la modification sous Linux",
+        "expected": "permissions",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le propriétaire d'un fichier n'est pas le bon utilisateur",
+        "expected": "permissions",
+        "retrieved": [
+          "permissions"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Mon accès shell distant échoue après changement de clé",
+        "expected": "ssh",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le client refuse l'empreinte du serveur distant",
+        "expected": "ssh",
+        "retrieved": [
+          "tcpdiag"
+        ],
+        "correct": false
+      },
+      {
+        "prompt": "Mon application isolée ne répond pas sur le port de la machine hôte",
+        "expected": "docker",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le service fonctionne dans le conteneur mais pas depuis le navigateur",
+        "expected": "docker",
+        "retrieved": [
+          "docker"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Les documents de mon application disparaissent après redéploiement",
+        "expected": "dockerdata",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment conserver la base lorsque je remplace un conteneur",
+        "expected": "dockerdata",
+        "retrieved": [
+          "docker"
+        ],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux inspecter un hyperviseur PVE",
+        "expected": "proxmox",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Une machine virtuelle ne démarre plus sur mon hôte Proxmox",
+        "expected": "proxmox",
+        "retrieved": [
+          "proxmox"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Mon ordinateur Windows ne parvient plus à rejoindre le domaine",
+        "expected": "ad",
+        "retrieved": [
+          "ad"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Les postes ne parviennent plus à trouver le serveur d'annuaire",
+        "expected": "ad",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Un réglage centralisé de l'entreprise ne s'applique plus aux PC",
+        "expected": "gpo",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "L'héritage des politiques Windows est bloqué",
+        "expected": "gpo",
+        "retrieved": [
+          "gpo"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Le lecteur réseau de Windows refuse la modification des fichiers",
+        "expected": "ntfs",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je dois comparer deux niveaux d'autorisation sur un dossier partagé",
+        "expected": "ntfs",
+        "retrieved": [
+          "ntfs"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Je veux être alerté si un équipement devient indisponible",
+        "expected": "monitor",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment suivre la charge des machines avec des graphiques",
+        "expected": "monitor",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "L'entreprise doit pouvoir revenir à un état avant suppression",
+        "expected": "backup",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Définir combien de données on accepte de perdre après incident",
+        "expected": "backup",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Une fonction doit retourner un booléen valide",
+        "expected": "python",
+        "retrieved": [
+          "python"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Comment éviter les erreurs dans un script de validation écrit en Python",
+        "expected": "python",
+        "retrieved": [
+          "python"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Une page web retourne une erreur 502 via le proxy",
+        "expected": "http",
+        "retrieved": [
+          "http"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Le navigateur affiche une erreur de confiance du certificat",
+        "expected": "http",
+        "retrieved": [
+          "http"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Deux développeurs modifient le même fichier dans le dépôt",
+        "expected": "git",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment intégrer mes modifications dans la branche principale",
+        "expected": "git",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon assistant local reste longtemps à réfléchir",
+        "expected": "llm",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment réduire la mémoire vidéo prise par mon modèle",
+        "expected": "llm",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je cherche une recette de pâtes",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      },
+      {
+        "prompt": "Donne un nom à mon chat",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      },
+      {
+        "prompt": "Écris une introduction pour mon rapport",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      }
+    ]
+  },
+  "test_baseline": {
+    "correct": 5,
+    "total": 52,
+    "accuracy": 0.0962,
+    "wrong_retrievals": 1,
+    "missed_relevant": 46,
+    "abstentions": 50,
+    "examples": [
+      {
+        "prompt": "Pourquoi un flux d'octets assure l'ordre alors qu'un datagramme non",
+        "expected": "tcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux comprendre les accusés de réception et la retransmission en couche transport",
+        "expected": "tcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le client atteint une machine mais son service réseau expire",
+        "expected": "tcpdiag",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le serveur reçoit la tentative de connexion sans répondre au poste",
+        "expected": "tcpdiag",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je peux joindre les machines par adresse numérique mais pas par nom",
+        "expected": "dns",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Les requêtes au serveur de noms expirent malgré la connectivité",
+        "expected": "dns",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Deux groupes de stations doivent être isolés sur le même commutateur",
+        "expected": "vlan",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Une liaison entre commutateurs doit transporter plusieurs segments logiques",
+        "expected": "vlan",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Un bloc /26 contient combien de postes utilisables",
+        "expected": "ipv4",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je dois répartir les adresses d'une plage en morceaux de tailles différentes",
+        "expected": "ipv4",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le poste s'est auto-attribué une adresse locale faute de réponse",
+        "expected": "dhcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement",
+        "expected": "dhcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le trafic part par la mauvaise interface pour atteindre un réseau distant",
+        "expected": "route",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment choisir entre deux itinéraires vers la même destination",
+        "expected": "route",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Les adresses privées sont remplacées par une adresse publique à la sortie",
+        "expected": "nat",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment publier un service interne derrière une unique adresse publique",
+        "expected": "nat",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment trouver la raison d'un échec du démarrage d'un démon sur Debian",
+        "expected": "linux",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le processus d'arrière-plan s'arrête dès son lancement sous Linux",
+        "expected": "linux",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi un volume refuse les créations malgré des gigaoctets libres",
+        "expected": "disk",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le second disque n'est plus visible au chemin habituel",
+        "expected": "disk",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Un utilisateur peut lire un document mais pas le modifier sur Linux",
+        "expected": "permissions",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je cherche à comprendre les trois groupes de bits de droits sur les fichiers",
+        "expected": "permissions",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le terminal distant demande toujours un mot de passe malgré ma clé",
+        "expected": "ssh",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le serveur d'administration distante rejette mon authentification par clé",
+        "expected": "ssh",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte",
+        "expected": "docker",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment retrouver la correspondance des ports d'une application conteneurisée",
+        "expected": "docker",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux que les fichiers survivent à la reconstruction de mon image",
+        "expected": "dockerdata",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Quel stockage utiliser pour garder les données d'une application isolée",
+        "expected": "dockerdata",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment lister les invités de mon hyperviseur avec qm",
+        "expected": "proxmox",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le conteneur système de mon serveur de virtualisation refuse de démarrer",
+        "expected": "proxmox",
+        "retrieved": [
+          "docker"
+        ],
+        "correct": false
+      },
+      {
+        "prompt": "Une nouvelle machine ne peut pas intégrer l'annuaire de l'entreprise",
+        "expected": "ad",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Les utilisateurs du domaine n'obtiennent plus leurs tickets d'authentification",
+        "expected": "ad",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment savoir quelle politique du domaine a configuré mon poste",
+        "expected": "gpo",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle",
+        "expected": "gpo",
+        "retrieved": [
+          "gpo"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document",
+        "expected": "ntfs",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage",
+        "expected": "ntfs",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Prévenir l'équipe quand un serveur ne répond plus",
+        "expected": "monitor",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Collecter les valeurs de disponibilité et consommation des ressources en continu",
+        "expected": "monitor",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi doubler les disques ne protège pas contre une suppression accidentelle",
+        "expected": "backup",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Combien de temps peut-on tolérer avant de rétablir les applications",
+        "expected": "backup",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon programme doit traiter les exceptions sur les entrées invalides",
+        "expected": "python",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment vérifier qu'une fonction renvoie le bon type de résultat",
+        "expected": "python",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le site est accessible mais l'identité présentée au navigateur est invalide",
+        "expected": "http",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon proxy web atteint mal le service derrière lui et retourne Bad Gateway",
+        "expected": "http",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon historique de versions a divergé de celui du serveur",
+        "expected": "git",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux proposer mes changements sans écraser le travail des autres développeurs",
+        "expected": "git",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux accélérer la génération de texte sur ma carte graphique",
+        "expected": "llm",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi charger un modèle réduit la mémoire graphique disponible",
+        "expected": "llm",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Raconte une histoire courte sur un dragon",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      },
+      {
+        "prompt": "Traduis bonjour en espagnol",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      },
+      {
+        "prompt": "Aide moi à faire une addition",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      },
+      {
+        "prompt": "Quelle musique écouter",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      }
+    ]
+  },
+  "test_hybrid": {
+    "correct": 14,
+    "total": 52,
+    "accuracy": 0.2692,
+    "wrong_retrievals": 2,
+    "missed_relevant": 36,
+    "abstentions": 40,
+    "examples": [
+      {
+        "prompt": "Pourquoi un flux d'octets assure l'ordre alors qu'un datagramme non",
+        "expected": "tcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux comprendre les accusés de réception et la retransmission en couche transport",
+        "expected": "tcp",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le client atteint une machine mais son service réseau expire",
+        "expected": "tcpdiag",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le serveur reçoit la tentative de connexion sans répondre au poste",
+        "expected": "tcpdiag",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je peux joindre les machines par adresse numérique mais pas par nom",
+        "expected": "dns",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Les requêtes au serveur de noms expirent malgré la connectivité",
+        "expected": "dns",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Deux groupes de stations doivent être isolés sur le même commutateur",
+        "expected": "vlan",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Une liaison entre commutateurs doit transporter plusieurs segments logiques",
+        "expected": "vlan",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Un bloc /26 contient combien de postes utilisables",
+        "expected": "ipv4",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je dois répartir les adresses d'une plage en morceaux de tailles différentes",
+        "expected": "ipv4",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le poste s'est auto-attribué une adresse locale faute de réponse",
+        "expected": "dhcp",
+        "retrieved": [
+          "dhcp"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement",
+        "expected": "dhcp",
+        "retrieved": [
+          "dhcp"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Le trafic part par la mauvaise interface pour atteindre un réseau distant",
+        "expected": "route",
+        "retrieved": [
+          "route"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Comment choisir entre deux itinéraires vers la même destination",
+        "expected": "route",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Les adresses privées sont remplacées par une adresse publique à la sortie",
+        "expected": "nat",
+        "retrieved": [
+          "nat"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Comment publier un service interne derrière une unique adresse publique",
+        "expected": "nat",
+        "retrieved": [
+          "nat"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Comment trouver la raison d'un échec du démarrage d'un démon sur Debian",
+        "expected": "linux",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le processus d'arrière-plan s'arrête dès son lancement sous Linux",
+        "expected": "linux",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi un volume refuse les créations malgré des gigaoctets libres",
+        "expected": "disk",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le second disque n'est plus visible au chemin habituel",
+        "expected": "disk",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Un utilisateur peut lire un document mais pas le modifier sur Linux",
+        "expected": "permissions",
+        "retrieved": [
+          "permissions"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Je cherche à comprendre les trois groupes de bits de droits sur les fichiers",
+        "expected": "permissions",
+        "retrieved": [
+          "ntfs"
+        ],
+        "correct": false
+      },
+      {
+        "prompt": "Le terminal distant demande toujours un mot de passe malgré ma clé",
+        "expected": "ssh",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le serveur d'administration distante rejette mon authentification par clé",
+        "expected": "ssh",
+        "retrieved": [
+          "ssh"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte",
+        "expected": "docker",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment retrouver la correspondance des ports d'une application conteneurisée",
+        "expected": "docker",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux que les fichiers survivent à la reconstruction de mon image",
+        "expected": "dockerdata",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Quel stockage utiliser pour garder les données d'une application isolée",
+        "expected": "dockerdata",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment lister les invités de mon hyperviseur avec qm",
+        "expected": "proxmox",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le conteneur système de mon serveur de virtualisation refuse de démarrer",
+        "expected": "proxmox",
+        "retrieved": [
+          "docker"
+        ],
+        "correct": false
+      },
+      {
+        "prompt": "Une nouvelle machine ne peut pas intégrer l'annuaire de l'entreprise",
+        "expected": "ad",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Les utilisateurs du domaine n'obtiennent plus leurs tickets d'authentification",
+        "expected": "ad",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment savoir quelle politique du domaine a configuré mon poste",
+        "expected": "gpo",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle",
+        "expected": "gpo",
+        "retrieved": [
+          "gpo"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document",
+        "expected": "ntfs",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage",
+        "expected": "ntfs",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Prévenir l'équipe quand un serveur ne répond plus",
+        "expected": "monitor",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Collecter les valeurs de disponibilité et consommation des ressources en continu",
+        "expected": "monitor",
+        "retrieved": [
+          "monitor"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Pourquoi doubler les disques ne protège pas contre une suppression accidentelle",
+        "expected": "backup",
+        "retrieved": [
+          "backup"
+        ],
+        "correct": true
+      },
+      {
+        "prompt": "Combien de temps peut-on tolérer avant de rétablir les applications",
+        "expected": "backup",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon programme doit traiter les exceptions sur les entrées invalides",
+        "expected": "python",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Comment vérifier qu'une fonction renvoie le bon type de résultat",
+        "expected": "python",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Le site est accessible mais l'identité présentée au navigateur est invalide",
+        "expected": "http",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon proxy web atteint mal le service derrière lui et retourne Bad Gateway",
+        "expected": "http",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Mon historique de versions a divergé de celui du serveur",
+        "expected": "git",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux proposer mes changements sans écraser le travail des autres développeurs",
+        "expected": "git",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Je veux accélérer la génération de texte sur ma carte graphique",
+        "expected": "llm",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Pourquoi charger un modèle réduit la mémoire graphique disponible",
+        "expected": "llm",
+        "retrieved": [],
+        "correct": false
+      },
+      {
+        "prompt": "Raconte une histoire courte sur un dragon",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      },
+      {
+        "prompt": "Traduis bonjour en espagnol",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      },
+      {
+        "prompt": "Aide moi à faire une addition",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      },
+      {
+        "prompt": "Quelle musique écouter",
+        "expected": "other",
+        "retrieved": [],
+        "correct": true
+      }
+    ]
+  }
+}

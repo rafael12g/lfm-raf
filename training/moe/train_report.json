@@ -1,0 +1,286 @@
+{
+  "base": "cmarkea/distilcamembert-base",
+  "base_revision": "82fb7671777bb680416031dcced25c7bfa6e859b",
+  "init_sha256": "5212d07abeeb76f7cad139338f77e1f32f13ca6dcdaac1998de4c0437d30a30e",
+  "train_rows": 539,
+  "dev_rows": 51,
+  "test_rows": 52,
+  "labels": [
+    "ad",
+    "backup",
+    "dhcp",
+    "disk",
+    "dns",
+    "docker",
+    "dockerdata",
+    "git",
+    "gpo",
+    "http",
+    "ipv4",
+    "linux",
+    "llm",
+    "monitor",
+    "nat",
+    "ntfs",
+    "other",
+    "permissions",
+    "proxmox",
+    "python",
+    "route",
+    "ssh",
+    "tcp",
+    "tcpdiag",
+    "vlan"
+  ],
+  "groups": {
+    "network": [
+      "tcp",
+      "tcpdiag",
+      "vlan",
+      "ipv4",
+      "dhcp",
+      "route",
+      "nat"
+    ],
+    "systems": [
+      "linux",
+      "disk",
+      "permissions",
+      "ssh",
+      "docker",
+      "dockerdata",
+      "proxmox"
+    ],
+    "enterprise": [
+      "dns",
+      "ad",
+      "gpo",
+      "ntfs",
+      "monitor",
+      "backup"
+    ],
+    "developer": [
+      "python",
+      "http",
+      "git",
+      "llm",
+      "other"
+    ]
+  },
+  "epochs": 2,
+  "resumed_from_prior": true,
+  "max_len": 40,
+  "seed": 20,
+  "learning_rate": 1.5e-05,
+  "experts": [
+    {
+      "name": "network",
+      "parameters": 35460121,
+      "changed_parameters": 35459662,
+      "nonzero_grad_parameters": 35460121,
+      "primary_train": 147,
+      "replay_train": 18,
+      "dev_rows": 14,
+      "initial_dev_accuracy": 0.7142857313156128,
+      "initial_dev_loss": 0.8174238801002502,
+      "best_epoch": 4,
+      "dev_accuracy": 0.8571428656578064,
+      "dev_loss": 0.41940972208976746,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.13863672812779745,
+          "train_accuracy": 0.9791666666666666,
+          "dev_accuracy": 0.7857142686843872,
+          "dev_loss": 0.5377465486526489,
+          "seconds": 12.587754797000002
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.07905678782198164,
+          "train_accuracy": 1.0,
+          "dev_accuracy": 0.8571428656578064,
+          "dev_loss": 0.5046557188034058,
+          "seconds": 24.09662008799998
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.10992176566611636,
+          "train_accuracy": 0.9818181818181818,
+          "dev_accuracy": 0.8571428656578064,
+          "dev_loss": 0.45510879158973694,
+          "seconds": 16.797765887000025
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.05777684303395676,
+          "train_accuracy": 0.9939393939393939,
+          "dev_accuracy": 0.8571428656578064,
+          "dev_loss": 0.41940972208976746,
+          "seconds": 29.44313022900002
+        }
+      ],
+      "checkpoint_sha256": "00e28594192780f4b32c24bb876b22eccf00e5da21be15a96ecd2e33d90c5a8a",
+      "seconds": 54.104264043,
+      "stage2_nonzero_grad_parameters": 35460121
+    },
+    {
+      "name": "systems",
+      "parameters": 35460121,
+      "changed_parameters": 35459655,
+      "nonzero_grad_parameters": 35460121,
+      "primary_train": 148,
+      "replay_train": 18,
+      "dev_rows": 14,
+      "initial_dev_accuracy": 0.8571428656578064,
+      "initial_dev_loss": 0.4286201596260071,
+      "best_epoch": 4,
+      "dev_accuracy": 1.0,
+      "dev_loss": 0.11602660268545151,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.16233258546683296,
+          "train_accuracy": 0.9724137931034482,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.18343588709831238,
+          "seconds": 16.953482373000014
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.059231021242408914,
+          "train_accuracy": 0.993103448275862,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.12173313647508621,
+          "seconds": 29.265937234000006
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.09278061411466944,
+          "train_accuracy": 0.9759036144578314,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.13223548233509064,
+          "seconds": 12.373008235999976
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.04018071355545018,
+          "train_accuracy": 0.9939759036144579,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.11602660268545151,
+          "seconds": 24.109744924999973
+        }
+      ],
+      "checkpoint_sha256": "745c4bc4e4715469b38e72f29c9b4cdab435a547345190922dcc11c39a4203b0",
+      "seconds": 54.180188077999986,
+      "stage2_nonzero_grad_parameters": 35460121
+    },
+    {
+      "name": "enterprise",
+      "parameters": 35460121,
+      "changed_parameters": 35459517,
+      "nonzero_grad_parameters": 35460121,
+      "primary_train": 128,
+      "replay_train": 19,
+      "dev_rows": 12,
+      "initial_dev_accuracy": 1.0,
+      "initial_dev_loss": 0.29196667671203613,
+      "best_epoch": 3,
+      "dev_accuracy": 1.0,
+      "dev_loss": 0.14522084593772888,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.12463620616585132,
+          "train_accuracy": 0.9844961240310077,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.23913432657718658,
+          "seconds": 12.847939588000003
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.06505763900372409,
+          "train_accuracy": 0.9922480620155039,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.16190572082996368,
+          "seconds": 27.58166500499999
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.11536369242128872,
+          "train_accuracy": 0.9659863945578231,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.14522084593772888,
+          "seconds": 11.424402952000037
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.050492330885105796,
+          "train_accuracy": 1.0,
+          "dev_accuracy": 1.0,
+          "dev_loss": 0.16112568974494934,
+          "seconds": 20.94082896200007
+        }
+      ],
+      "checkpoint_sha256": "06180c51479237bc758ff73e04e99f80ab19015de542420179701ccd1d275d8e",
+      "seconds": 48.99835294400003,
+      "stage2_nonzero_grad_parameters": 35460121
+    },
+    {
+      "name": "developer",
+      "parameters": 35460121,
+      "changed_parameters": 35459572,
+      "nonzero_grad_parameters": 35460121,
+      "primary_train": 116,
+      "replay_train": 20,
+      "dev_rows": 11,
+      "initial_dev_accuracy": 0.7272727489471436,
+      "initial_dev_loss": 0.5637555718421936,
+      "best_epoch": 4,
+      "dev_accuracy": 0.9090909361839294,
+      "dev_loss": 0.22797025740146637,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.06296940531181403,
+          "train_accuracy": 1.0,
+          "dev_accuracy": 0.8181818127632141,
+          "dev_loss": 0.33387359976768494,
+          "seconds": 14.601902069000005
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.02374701751473029,
+          "train_accuracy": 1.0,
+          "dev_accuracy": 0.8181818127632141,
+          "dev_loss": 0.28458669781684875,
+          "seconds": 29.914539144000003
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.0488794286023168,
+          "train_accuracy": 0.9926470588235294,
+          "dev_accuracy": 0.9090909361839294,
+          "dev_loss": 0.25301286578178406,
+          "seconds": 10.918658537000056
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.04693011041073238,
+          "train_accuracy": 0.9852941176470589,
+          "dev_accuracy": 0.9090909361839294,
+          "dev_loss": 0.22797025740146637,
+          "seconds": 17.055856573000028
+        }
+      ],
+      "checkpoint_sha256": "4647bc17605e22d1b96be08ab0459db053c0f0c432826951680454b297a7684f",
+      "seconds": 47.71085909799996,
+      "stage2_nonzero_grad_parameters": 35460121
+    }
+  ],
+  "trained_parameters": 141840484,
+  "changed_parameters": 141838406,
+  "nonzero_grad_parameters": 141840484,
+  "active_expert_trainable": 35460121,
+  "training_seconds": 96.663240309
+}

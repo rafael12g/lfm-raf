@@ -1,0 +1,5224 @@
+{
+  "configuration": {
+    "labels": [
+      "ad",
+      "backup",
+      "dhcp",
+      "disk",
+      "dns",
+      "docker",
+      "dockerdata",
+      "git",
+      "gpo",
+      "http",
+      "ipv4",
+      "linux",
+      "llm",
+      "monitor",
+      "nat",
+      "ntfs",
+      "other",
+      "permissions",
+      "proxmox",
+      "python",
+      "route",
+      "ssh",
+      "tcp",
+      "tcpdiag",
+      "vlan"
+    ],
+    "groups": [
+      "network",
+      "systems",
+      "enterprise",
+      "developer"
+    ],
+    "max_len": 40,
+    "head_weight": 1.0,
+    "prototype_scale": 20.0,
+    "threshold": 0.35,
+    "margin": 0.2,
+    "gate_threshold": 0.55,
+    "active_experts": 1,
+    "enabled": true,
+    "trainable_parameters": 141840484,
+    "active_trainable_parameters": 35460121,
+    "policy": "lexical + NOVA; then top-1 expert if gate confident, otherwise ORION"
+  },
+  "gate": {
+    "dev": {
+      "correct": 41,
+      "count": 51
+    },
+    "test": {
+      "correct": 46,
+      "count": 52
+    },
+    "field": {
+      "correct": 11,
+      "count": 16
+    },
+    "fresh": {
+      "correct": 26,
+      "count": 28
+    },
+    "blind": {
+      "correct": 18,
+      "count": 30
+    }
+  },
+  "onnx": {
+    "network": {
+      "bytes": 68138074,
+      "sha256": "ac5dc905106eb3116285591130e1fdeb3598bb5702aca85bd4b7df9d4beb4801"
+    },
+    "systems": {
+      "bytes": 68138074,
+      "sha256": "b57fac082924a0bad1b1fab3b0a1c5b665dbca8fa2619996f99eec2f75e4806d"
+    },
+    "enterprise": {
+      "bytes": 68138074,
+      "sha256": "e0d8d10b46fe6db56db0968fa4d999add564fbe81f25df5817e59eb3533deb0c"
+    },
+    "developer": {
+      "bytes": 68138074,
+      "sha256": "9ec8a6160f9510d8bbf10c73fecebb554083d3f12475484770f5567ab92e3655"
+    }
+  },
+  "median_cpu_inference_ms": {
+    "network": 6.338617499977772,
+    "systems": 6.779713500009166,
+    "enterprise": 5.86528650001128,
+    "developer": 6.677738999997018
+  },
+  "trainable": 141840484,
+  "changed": 141838406,
+  "nonzero_gradient": 141840484,
+  "dev": {
+    "orion": {
+      "correct": 30,
+      "wrong": 2,
+      "missed": 19,
+      "count": 51,
+      "cases": [
+        {
+          "prompt": "Pourquoi les datagrammes ne sont pas retransmis automatiquement",
+          "expected": "tcp",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le protocole de transport fiable maintient-il un état",
+          "expected": "tcp",
+          "selected": [
+            "tcp"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le port de destination est inaccessible alors que la machine répond",
+          "expected": "tcpdiag",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi un paquet SYN n'arrive pas au serveur",
+          "expected": "tcpdiag",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur ne transforme plus le nom du site en adresse",
+          "expected": "dns",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le résolveur renvoie un délai dépassé pour les noms externes",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux séparer les machines au niveau du switch",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi les trames marquées et non marquées diffèrent",
+          "expected": "vlan",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir 100 et 30 machines dans un bloc",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle adresse de début et de fin pour un préfixe",
+          "expected": "ipv4",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client ne reçoit aucune adresse dynamique",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "La réservation d'adresse automatique n'est plus honorée",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment un paquet choisit le prochain équipement",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le chemin retour manque malgré le chemin aller",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment des centaines de postes partagent une IP Internet",
+          "expected": "nat",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Transformer l'adresse de destination à l'entrée du pare-feu",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un processus géré par le système tombe immédiatement",
+          "expected": "linux",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "L'unité ne parvient pas à démarrer au boot",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon serveur n'a plus de place pour écrire",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le volume de données n'apparaît plus dans le système de fichiers",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donner un accès en lecture sans autoriser la modification sous Linux",
+          "expected": "permissions",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le propriétaire d'un fichier n'est pas le bon utilisateur",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon accès shell distant échoue après changement de clé",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client refuse l'empreinte du serveur distant",
+          "expected": "ssh",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "learned-fallback",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Mon application isolée ne répond pas sur le port de la machine hôte",
+          "expected": "docker",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le service fonctionne dans le conteneur mais pas depuis le navigateur",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents de mon application disparaissent après redéploiement",
+          "expected": "dockerdata",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment conserver la base lorsque je remplace un conteneur",
+          "expected": "dockerdata",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Je veux inspecter un hyperviseur PVE",
+          "expected": "proxmox",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une machine virtuelle ne démarre plus sur mon hôte Proxmox",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon ordinateur Windows ne parvient plus à rejoindre le domaine",
+          "expected": "ad",
+          "selected": [
+            "ad"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les postes ne parviennent plus à trouver le serveur d'annuaire",
+          "expected": "ad",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un réglage centralisé de l'entreprise ne s'applique plus aux PC",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "L'héritage des politiques Windows est bloqué",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le lecteur réseau de Windows refuse la modification des fichiers",
+          "expected": "ntfs",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois comparer deux niveaux d'autorisation sur un dossier partagé",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être alerté si un équipement devient indisponible",
+          "expected": "monitor",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment suivre la charge des machines avec des graphiques",
+          "expected": "monitor",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "L'entreprise doit pouvoir revenir à un état avant suppression",
+          "expected": "backup",
+          "selected": [
+            "backup"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Définir combien de données on accepte de perdre après incident",
+          "expected": "backup",
+          "selected": [
+            "backup"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une fonction doit retourner un booléen valide",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment éviter les erreurs dans un script de validation écrit en Python",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une page web retourne une erreur 502 via le proxy",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur affiche une erreur de confiance du certificat",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux développeurs modifient le même fichier dans le dépôt",
+          "expected": "git",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment intégrer mes modifications dans la branche principale",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon assistant local reste longtemps à réfléchir",
+          "expected": "llm",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment réduire la mémoire vidéo prise par mon modèle",
+          "expected": "llm",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche une recette de pâtes",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne un nom à mon chat",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris une introduction pour mon rapport",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "helios": {
+      "correct": 38,
+      "wrong": 3,
+      "missed": 10,
+      "count": 51,
+      "cases": [
+        {
+          "prompt": "Pourquoi les datagrammes ne sont pas retransmis automatiquement",
+          "expected": "tcp",
+          "selected": [
+            "tcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le protocole de transport fiable maintient-il un état",
+          "expected": "tcp",
+          "selected": [
+            "tcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le port de destination est inaccessible alors que la machine répond",
+          "expected": "tcpdiag",
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Pourquoi un paquet SYN n'arrive pas au serveur",
+          "expected": "tcpdiag",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur ne transforme plus le nom du site en adresse",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le résolveur renvoie un délai dépassé pour les noms externes",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux séparer les machines au niveau du switch",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi les trames marquées et non marquées diffèrent",
+          "expected": "vlan",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir 100 et 30 machines dans un bloc",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle adresse de début et de fin pour un préfixe",
+          "expected": "ipv4",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client ne reçoit aucune adresse dynamique",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "La réservation d'adresse automatique n'est plus honorée",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment un paquet choisit le prochain équipement",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le chemin retour manque malgré le chemin aller",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment des centaines de postes partagent une IP Internet",
+          "expected": "nat",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Transformer l'adresse de destination à l'entrée du pare-feu",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un processus géré par le système tombe immédiatement",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "L'unité ne parvient pas à démarrer au boot",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon serveur n'a plus de place pour écrire",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le volume de données n'apparaît plus dans le système de fichiers",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donner un accès en lecture sans autoriser la modification sous Linux",
+          "expected": "permissions",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le propriétaire d'un fichier n'est pas le bon utilisateur",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon accès shell distant échoue après changement de clé",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client refuse l'empreinte du serveur distant",
+          "expected": "ssh",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "learned-fallback",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Mon application isolée ne répond pas sur le port de la machine hôte",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le service fonctionne dans le conteneur mais pas depuis le navigateur",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents de mon application disparaissent après redéploiement",
+          "expected": "dockerdata",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment conserver la base lorsque je remplace un conteneur",
+          "expected": "dockerdata",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Je veux inspecter un hyperviseur PVE",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une machine virtuelle ne démarre plus sur mon hôte Proxmox",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon ordinateur Windows ne parvient plus à rejoindre le domaine",
+          "expected": "ad",
+          "selected": [
+            "ad"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les postes ne parviennent plus à trouver le serveur d'annuaire",
+          "expected": "ad",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un réglage centralisé de l'entreprise ne s'applique plus aux PC",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "L'héritage des politiques Windows est bloqué",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le lecteur réseau de Windows refuse la modification des fichiers",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois comparer deux niveaux d'autorisation sur un dossier partagé",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être alerté si un équipement devient indisponible",
+          "expected": "monitor",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment suivre la charge des machines avec des graphiques",
+          "expected": "monitor",
+          "selected": [
+            "monitor"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "L'entreprise doit pouvoir revenir à un état avant suppression",
+          "expected": "backup",
+          "selected": [
+            "backup"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Définir combien de données on accepte de perdre après incident",
+          "expected": "backup",
+          "selected": [
+            "backup"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une fonction doit retourner un booléen valide",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment éviter les erreurs dans un script de validation écrit en Python",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une page web retourne une erreur 502 via le proxy",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur affiche une erreur de confiance du certificat",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux développeurs modifient le même fichier dans le dépôt",
+          "expected": "git",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment intégrer mes modifications dans la branche principale",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon assistant local reste longtemps à réfléchir",
+          "expected": "llm",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment réduire la mémoire vidéo prise par mon modèle",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche une recette de pâtes",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne un nom à mon chat",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris une introduction pour mon rapport",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "moe_always": {
+      "correct": 41,
+      "wrong": 4,
+      "missed": 6,
+      "count": 51,
+      "cases": [
+        {
+          "prompt": "Pourquoi les datagrammes ne sont pas retransmis automatiquement",
+          "expected": "tcp",
+          "selected": [
+            "tcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le protocole de transport fiable maintient-il un état",
+          "expected": "tcp",
+          "selected": [
+            "tcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le port de destination est inaccessible alors que la machine répond",
+          "expected": "tcpdiag",
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Pourquoi un paquet SYN n'arrive pas au serveur",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur ne transforme plus le nom du site en adresse",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le résolveur renvoie un délai dépassé pour les noms externes",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux séparer les machines au niveau du switch",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi les trames marquées et non marquées diffèrent",
+          "expected": "vlan",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir 100 et 30 machines dans un bloc",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle adresse de début et de fin pour un préfixe",
+          "expected": "ipv4",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client ne reçoit aucune adresse dynamique",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "La réservation d'adresse automatique n'est plus honorée",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment un paquet choisit le prochain équipement",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le chemin retour manque malgré le chemin aller",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment des centaines de postes partagent une IP Internet",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Transformer l'adresse de destination à l'entrée du pare-feu",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un processus géré par le système tombe immédiatement",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "L'unité ne parvient pas à démarrer au boot",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon serveur n'a plus de place pour écrire",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le volume de données n'apparaît plus dans le système de fichiers",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donner un accès en lecture sans autoriser la modification sous Linux",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le propriétaire d'un fichier n'est pas le bon utilisateur",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon accès shell distant échoue après changement de clé",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client refuse l'empreinte du serveur distant",
+          "expected": "ssh",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "learned-fallback",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Mon application isolée ne répond pas sur le port de la machine hôte",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le service fonctionne dans le conteneur mais pas depuis le navigateur",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents de mon application disparaissent après redéploiement",
+          "expected": "dockerdata",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment conserver la base lorsque je remplace un conteneur",
+          "expected": "dockerdata",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Je veux inspecter un hyperviseur PVE",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une machine virtuelle ne démarre plus sur mon hôte Proxmox",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon ordinateur Windows ne parvient plus à rejoindre le domaine",
+          "expected": "ad",
+          "selected": [
+            "ad"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les postes ne parviennent plus à trouver le serveur d'annuaire",
+          "expected": "ad",
+          "selected": [
+            "ad"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un réglage centralisé de l'entreprise ne s'applique plus aux PC",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "L'héritage des politiques Windows est bloqué",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le lecteur réseau de Windows refuse la modification des fichiers",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois comparer deux niveaux d'autorisation sur un dossier partagé",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être alerté si un équipement devient indisponible",
+          "expected": "monitor",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment suivre la charge des machines avec des graphiques",
+          "expected": "monitor",
+          "selected": [
+            "monitor"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "L'entreprise doit pouvoir revenir à un état avant suppression",
+          "expected": "backup",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Définir combien de données on accepte de perdre après incident",
+          "expected": "backup",
+          "selected": [
+            "backup"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une fonction doit retourner un booléen valide",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment éviter les erreurs dans un script de validation écrit en Python",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une page web retourne une erreur 502 via le proxy",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur affiche une erreur de confiance du certificat",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux développeurs modifient le même fichier dans le dépôt",
+          "expected": "git",
+          "selected": [
+            "permissions"
+          ],
+          "source": "moe-network",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Comment intégrer mes modifications dans la branche principale",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon assistant local reste longtemps à réfléchir",
+          "expected": "llm",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment réduire la mémoire vidéo prise par mon modèle",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche une recette de pâtes",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne un nom à mon chat",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris une introduction pour mon rapport",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "gate_top1": 44,
+    "oracle_top1": 46,
+    "count": 51
+  },
+  "test": {
+    "orion": {
+      "correct": 34,
+      "wrong": 3,
+      "missed": 15,
+      "count": 52,
+      "cases": [
+        {
+          "prompt": "Pourquoi un flux d'octets assure l'ordre alors qu'un datagramme non",
+          "expected": "tcp",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux comprendre les accusés de réception et la retransmission en couche transport",
+          "expected": "tcp",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client atteint une machine mais son service réseau expire",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur reçoit la tentative de connexion sans répondre au poste",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je peux joindre les machines par adresse numérique mais pas par nom",
+          "expected": "dns",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les requêtes au serveur de noms expirent malgré la connectivité",
+          "expected": "dns",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux groupes de stations doivent être isolés sur le même commutateur",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une liaison entre commutateurs doit transporter plusieurs segments logiques",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un bloc /26 contient combien de postes utilisables",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir les adresses d'une plage en morceaux de tailles différentes",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le poste s'est auto-attribué une adresse locale faute de réponse",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le trafic part par la mauvaise interface pour atteindre un réseau distant",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment choisir entre deux itinéraires vers la même destination",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les adresses privées sont remplacées par une adresse publique à la sortie",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment publier un service interne derrière une unique adresse publique",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment trouver la raison d'un échec du démarrage d'un démon sur Debian",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le processus d'arrière-plan s'arrête dès son lancement sous Linux",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi un volume refuse les créations malgré des gigaoctets libres",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le second disque n'est plus visible au chemin habituel",
+          "expected": "disk",
+          "selected": [
+            "route"
+          ],
+          "source": "neural-fallback",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Un utilisateur peut lire un document mais pas le modifier sur Linux",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche à comprendre les trois groupes de bits de droits sur les fichiers",
+          "expected": "permissions",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Le terminal distant demande toujours un mot de passe malgré ma clé",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur d'administration distante rejette mon authentification par clé",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment retrouver la correspondance des ports d'une application conteneurisée",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux que les fichiers survivent à la reconstruction de mon image",
+          "expected": "dockerdata",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Quel stockage utiliser pour garder les données d'une application isolée",
+          "expected": "dockerdata",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment lister les invités de mon hyperviseur avec qm",
+          "expected": "proxmox",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le conteneur système de mon serveur de virtualisation refuse de démarrer",
+          "expected": "proxmox",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Une nouvelle machine ne peut pas intégrer l'annuaire de l'entreprise",
+          "expected": "ad",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les utilisateurs du domaine n'obtiennent plus leurs tickets d'authentification",
+          "expected": "ad",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment savoir quelle politique du domaine a configuré mon poste",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Prévenir l'équipe quand un serveur ne répond plus",
+          "expected": "monitor",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Collecter les valeurs de disponibilité et consommation des ressources en continu",
+          "expected": "monitor",
+          "selected": [
+            "monitor"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi doubler les disques ne protège pas contre une suppression accidentelle",
+          "expected": "backup",
+          "selected": [
+            "backup"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Combien de temps peut-on tolérer avant de rétablir les applications",
+          "expected": "backup",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon programme doit traiter les exceptions sur les entrées invalides",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment vérifier qu'une fonction renvoie le bon type de résultat",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le site est accessible mais l'identité présentée au navigateur est invalide",
+          "expected": "http",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon proxy web atteint mal le service derrière lui et retourne Bad Gateway",
+          "expected": "http",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon historique de versions a divergé de celui du serveur",
+          "expected": "git",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux proposer mes changements sans écraser le travail des autres développeurs",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux accélérer la génération de texte sur ma carte graphique",
+          "expected": "llm",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi charger un modèle réduit la mémoire graphique disponible",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Raconte une histoire courte sur un dragon",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis bonjour en espagnol",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Aide moi à faire une addition",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle musique écouter",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "helios": {
+      "correct": 42,
+      "wrong": 4,
+      "missed": 6,
+      "count": 52,
+      "cases": [
+        {
+          "prompt": "Pourquoi un flux d'octets assure l'ordre alors qu'un datagramme non",
+          "expected": "tcp",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux comprendre les accusés de réception et la retransmission en couche transport",
+          "expected": "tcp",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client atteint une machine mais son service réseau expire",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur reçoit la tentative de connexion sans répondre au poste",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je peux joindre les machines par adresse numérique mais pas par nom",
+          "expected": "dns",
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Les requêtes au serveur de noms expirent malgré la connectivité",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux groupes de stations doivent être isolés sur le même commutateur",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une liaison entre commutateurs doit transporter plusieurs segments logiques",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un bloc /26 contient combien de postes utilisables",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir les adresses d'une plage en morceaux de tailles différentes",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le poste s'est auto-attribué une adresse locale faute de réponse",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le trafic part par la mauvaise interface pour atteindre un réseau distant",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment choisir entre deux itinéraires vers la même destination",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les adresses privées sont remplacées par une adresse publique à la sortie",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment publier un service interne derrière une unique adresse publique",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment trouver la raison d'un échec du démarrage d'un démon sur Debian",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le processus d'arrière-plan s'arrête dès son lancement sous Linux",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi un volume refuse les créations malgré des gigaoctets libres",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le second disque n'est plus visible au chemin habituel",
+          "expected": "disk",
+          "selected": [
+            "route"
+          ],
+          "source": "moe-systems",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Un utilisateur peut lire un document mais pas le modifier sur Linux",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche à comprendre les trois groupes de bits de droits sur les fichiers",
+          "expected": "permissions",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Le terminal distant demande toujours un mot de passe malgré ma clé",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur d'administration distante rejette mon authentification par clé",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment retrouver la correspondance des ports d'une application conteneurisée",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux que les fichiers survivent à la reconstruction de mon image",
+          "expected": "dockerdata",
+          "selected": [
+            "dockerdata"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quel stockage utiliser pour garder les données d'une application isolée",
+          "expected": "dockerdata",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment lister les invités de mon hyperviseur avec qm",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le conteneur système de mon serveur de virtualisation refuse de démarrer",
+          "expected": "proxmox",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Une nouvelle machine ne peut pas intégrer l'annuaire de l'entreprise",
+          "expected": "ad",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les utilisateurs du domaine n'obtiennent plus leurs tickets d'authentification",
+          "expected": "ad",
+          "selected": [
+            "ad"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment savoir quelle politique du domaine a configuré mon poste",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Prévenir l'équipe quand un serveur ne répond plus",
+          "expected": "monitor",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Collecter les valeurs de disponibilité et consommation des ressources en continu",
+          "expected": "monitor",
+          "selected": [
+            "monitor"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi doubler les disques ne protège pas contre une suppression accidentelle",
+          "expected": "backup",
+          "selected": [
+            "backup"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Combien de temps peut-on tolérer avant de rétablir les applications",
+          "expected": "backup",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon programme doit traiter les exceptions sur les entrées invalides",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment vérifier qu'une fonction renvoie le bon type de résultat",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le site est accessible mais l'identité présentée au navigateur est invalide",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon proxy web atteint mal le service derrière lui et retourne Bad Gateway",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon historique de versions a divergé de celui du serveur",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux proposer mes changements sans écraser le travail des autres développeurs",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux accélérer la génération de texte sur ma carte graphique",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi charger un modèle réduit la mémoire graphique disponible",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Raconte une histoire courte sur un dragon",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis bonjour en espagnol",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Aide moi à faire une addition",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle musique écouter",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "moe_always": {
+      "correct": 43,
+      "wrong": 6,
+      "missed": 3,
+      "count": 52,
+      "cases": [
+        {
+          "prompt": "Pourquoi un flux d'octets assure l'ordre alors qu'un datagramme non",
+          "expected": "tcp",
+          "selected": [
+            "tcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux comprendre les accusés de réception et la retransmission en couche transport",
+          "expected": "tcp",
+          "selected": [
+            "tcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client atteint une machine mais son service réseau expire",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur reçoit la tentative de connexion sans répondre au poste",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je peux joindre les machines par adresse numérique mais pas par nom",
+          "expected": "dns",
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Les requêtes au serveur de noms expirent malgré la connectivité",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux groupes de stations doivent être isolés sur le même commutateur",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une liaison entre commutateurs doit transporter plusieurs segments logiques",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un bloc /26 contient combien de postes utilisables",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir les adresses d'une plage en morceaux de tailles différentes",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le poste s'est auto-attribué une adresse locale faute de réponse",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le trafic part par la mauvaise interface pour atteindre un réseau distant",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment choisir entre deux itinéraires vers la même destination",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les adresses privées sont remplacées par une adresse publique à la sortie",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment publier un service interne derrière une unique adresse publique",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment trouver la raison d'un échec du démarrage d'un démon sur Debian",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le processus d'arrière-plan s'arrête dès son lancement sous Linux",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi un volume refuse les créations malgré des gigaoctets libres",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le second disque n'est plus visible au chemin habituel",
+          "expected": "disk",
+          "selected": [
+            "route"
+          ],
+          "source": "moe-systems",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Un utilisateur peut lire un document mais pas le modifier sur Linux",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche à comprendre les trois groupes de bits de droits sur les fichiers",
+          "expected": "permissions",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Le terminal distant demande toujours un mot de passe malgré ma clé",
+          "expected": "ssh",
+          "selected": [
+            "http"
+          ],
+          "source": "moe-developer",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Le serveur d'administration distante rejette mon authentification par clé",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment retrouver la correspondance des ports d'une application conteneurisée",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux que les fichiers survivent à la reconstruction de mon image",
+          "expected": "dockerdata",
+          "selected": [
+            "dockerdata"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quel stockage utiliser pour garder les données d'une application isolée",
+          "expected": "dockerdata",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment lister les invités de mon hyperviseur avec qm",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le conteneur système de mon serveur de virtualisation refuse de démarrer",
+          "expected": "proxmox",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Une nouvelle machine ne peut pas intégrer l'annuaire de l'entreprise",
+          "expected": "ad",
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Les utilisateurs du domaine n'obtiennent plus leurs tickets d'authentification",
+          "expected": "ad",
+          "selected": [
+            "ad"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment savoir quelle politique du domaine a configuré mon poste",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Prévenir l'équipe quand un serveur ne répond plus",
+          "expected": "monitor",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Collecter les valeurs de disponibilité et consommation des ressources en continu",
+          "expected": "monitor",
+          "selected": [
+            "monitor"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi doubler les disques ne protège pas contre une suppression accidentelle",
+          "expected": "backup",
+          "selected": [
+            "backup"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Combien de temps peut-on tolérer avant de rétablir les applications",
+          "expected": "backup",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon programme doit traiter les exceptions sur les entrées invalides",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment vérifier qu'une fonction renvoie le bon type de résultat",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le site est accessible mais l'identité présentée au navigateur est invalide",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon proxy web atteint mal le service derrière lui et retourne Bad Gateway",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon historique de versions a divergé de celui du serveur",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux proposer mes changements sans écraser le travail des autres développeurs",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux accélérer la génération de texte sur ma carte graphique",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi charger un modèle réduit la mémoire graphique disponible",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Raconte une histoire courte sur un dragon",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis bonjour en espagnol",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Aide moi à faire une addition",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle musique écouter",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "gate_top1": 47,
+    "oracle_top1": 51,
+    "count": 52
+  },
+  "field": {
+    "orion": {
+      "correct": 10,
+      "wrong": 1,
+      "missed": 5,
+      "count": 16,
+      "cases": [
+        {
+          "prompt": "Au démarrage, mon poste ne récupère pas ses paramètres d'adressage alors que le voisin fonctionne. Quels contrôles effectuer avant toute modification ?",
+          "expected": "dhcp",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents se retrouvent effacés sur chacun des deux disques du miroir. Quelle architecture aurait permis de les récupérer ?",
+          "expected": "backup",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le portable d'un salarié ne parvient pas à localiser l'annuaire de son entreprise alors que sa connexion Internet fonctionne. Explique comment contrôler la découverte.",
+          "expected": "ad",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Sous Windows, Julie a accès au répertoire partagé mais l'enregistrement d'un fichier est refusé. Que faut-il comparer ?",
+          "expected": "ntfs",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je souhaite que les PC d'administration et les terminaux invités utilisent le même switch physique sans communiquer directement.",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un poste atteint un serveur avec ICMP mais son port TCP 8443 expire. Quels tests effectuer sur les deux machines ?",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag",
+            "tcp"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les noms internes ne sont plus résolus par le serveur DNS alors que le ping vers ce serveur fonctionne.",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mes données ne survivent pas au renouvellement du conteneur. Je veux conserver la base sur le stockage local.",
+          "expected": "dockerdata",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Sur Linux je veux donner à un groupe la lecture d'un fichier, mais interdire l'écriture. Explique comment lire les droits.",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon dépôt local et la branche distante ont divergé. Comment inspecter les modifications avant d'intégrer ?",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être informé si la mémoire ou le stockage de mes machines dépasse un seuil pendant cinq minutes.",
+          "expected": "monitor",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon modèle Ollama local génère 110 tokens/s; comment vérifier si ma carte graphique travaille ?",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris un quatrain sur la campagne aveyronnaise.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne trois idées de repas pour samedi.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Calcule 3 fois 14 euros puis retire vingt pour cent.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Rédige un message court pour remercier un recruteur.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "helios": {
+      "correct": 11,
+      "wrong": 1,
+      "missed": 4,
+      "count": 16,
+      "cases": [
+        {
+          "prompt": "Au démarrage, mon poste ne récupère pas ses paramètres d'adressage alors que le voisin fonctionne. Quels contrôles effectuer avant toute modification ?",
+          "expected": "dhcp",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents se retrouvent effacés sur chacun des deux disques du miroir. Quelle architecture aurait permis de les récupérer ?",
+          "expected": "backup",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le portable d'un salarié ne parvient pas à localiser l'annuaire de son entreprise alors que sa connexion Internet fonctionne. Explique comment contrôler la découverte.",
+          "expected": "ad",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Sous Windows, Julie a accès au répertoire partagé mais l'enregistrement d'un fichier est refusé. Que faut-il comparer ?",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je souhaite que les PC d'administration et les terminaux invités utilisent le même switch physique sans communiquer directement.",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un poste atteint un serveur avec ICMP mais son port TCP 8443 expire. Quels tests effectuer sur les deux machines ?",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag",
+            "tcp"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les noms internes ne sont plus résolus par le serveur DNS alors que le ping vers ce serveur fonctionne.",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mes données ne survivent pas au renouvellement du conteneur. Je veux conserver la base sur le stockage local.",
+          "expected": "dockerdata",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Sur Linux je veux donner à un groupe la lecture d'un fichier, mais interdire l'écriture. Explique comment lire les droits.",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon dépôt local et la branche distante ont divergé. Comment inspecter les modifications avant d'intégrer ?",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être informé si la mémoire ou le stockage de mes machines dépasse un seuil pendant cinq minutes.",
+          "expected": "monitor",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon modèle Ollama local génère 110 tokens/s; comment vérifier si ma carte graphique travaille ?",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris un quatrain sur la campagne aveyronnaise.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne trois idées de repas pour samedi.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Calcule 3 fois 14 euros puis retire vingt pour cent.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Rédige un message court pour remercier un recruteur.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "moe_always": {
+      "correct": 11,
+      "wrong": 3,
+      "missed": 2,
+      "count": 16,
+      "cases": [
+        {
+          "prompt": "Au démarrage, mon poste ne récupère pas ses paramètres d'adressage alors que le voisin fonctionne. Quels contrôles effectuer avant toute modification ?",
+          "expected": "dhcp",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents se retrouvent effacés sur chacun des deux disques du miroir. Quelle architecture aurait permis de les récupérer ?",
+          "expected": "backup",
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Le portable d'un salarié ne parvient pas à localiser l'annuaire de son entreprise alors que sa connexion Internet fonctionne. Explique comment contrôler la découverte.",
+          "expected": "ad",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Sous Windows, Julie a accès au répertoire partagé mais l'enregistrement d'un fichier est refusé. Que faut-il comparer ?",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je souhaite que les PC d'administration et les terminaux invités utilisent le même switch physique sans communiquer directement.",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un poste atteint un serveur avec ICMP mais son port TCP 8443 expire. Quels tests effectuer sur les deux machines ?",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag",
+            "tcp"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les noms internes ne sont plus résolus par le serveur DNS alors que le ping vers ce serveur fonctionne.",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mes données ne survivent pas au renouvellement du conteneur. Je veux conserver la base sur le stockage local.",
+          "expected": "dockerdata",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Sur Linux je veux donner à un groupe la lecture d'un fichier, mais interdire l'écriture. Explique comment lire les droits.",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon dépôt local et la branche distante ont divergé. Comment inspecter les modifications avant d'intégrer ?",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être informé si la mémoire ou le stockage de mes machines dépasse un seuil pendant cinq minutes.",
+          "expected": "monitor",
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Mon modèle Ollama local génère 110 tokens/s; comment vérifier si ma carte graphique travaille ?",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris un quatrain sur la campagne aveyronnaise.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne trois idées de repas pour samedi.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Calcule 3 fois 14 euros puis retire vingt pour cent.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Rédige un message court pour remercier un recruteur.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "gate_top1": 12,
+    "oracle_top1": 14,
+    "count": 16
+  },
+  "fresh": {
+    "orion": {
+      "correct": 23,
+      "wrong": 1,
+      "missed": 4,
+      "count": 28,
+      "cases": [
+        {
+          "prompt": "Pourquoi un flux fiable renvoie-t-il les segments perdus alors qu'un datagramme ne le fait pas automatiquement ?",
+          "expected": "tcp",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une application distante ne termine pas l'établissement de connexion sur son port ; comment comparer les paquets aux deux extrémités ?",
+          "expected": "tcpdiag",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux groupes de postes doivent partager la même fibre entre commutateurs sans être dans le même domaine de diffusion.",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je voudrais découper le bloc 10.44.0.0/23 en réseaux de tailles différentes et déterminer la dernière adresse de chacun.",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Au démarrage, mon PC ne reçoit jamais les quatre échanges qui lui attribuent automatiquement une configuration IPv4.",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le paquet doit prendre le chemin le plus spécifique parmi plusieurs réseaux qui couvrent sa destination.",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment partager une unique adresse publique entre des centaines de machines en distinguant leurs connexions ?",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le démon web démarre puis s'éteint juste après ; où vérifier ses messages et son état sous Debian ?",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le volume est présent mais je ne sais pas sur quel système de fichiers mes données sont montées.",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un fichier est lisible par son propriétaire et les membres de son groupe, mais pas par les autres ; comment interpréter ces bits ?",
+          "expected": "permissions",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "La clé d'identité du serveur distant a changé depuis la dernière connexion ; comment vérifier sans désactiver la protection ?",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le processus à l'intérieur de l'image écoute sur 8080 mais je n'arrive pas à accéder au port depuis l'extérieur du conteneur.",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois recréer un conteneur sans perdre les fichiers que l'application écrit sur son stockage.",
+          "expected": "dockerdata",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Sur le nœud de virtualisation, comment lister séparément les machines QEMU et les conteneurs système ?",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur ne trouve pas les noms alors que joindre les adresses numériques fonctionne ; distinguer les types d'échec de résolution.",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le poste ne découvre plus le serveur d'authentification du domaine, les tickets et la synchronisation sont à vérifier.",
+          "expected": "ad",
+          "selected": [
+            "ad"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une configuration centrale censée s'appliquer à l'utilisateur ne s'applique pas ; comment obtenir sa stratégie résultante ?",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un utilisateur du domaine ne peut pas écrire dans un dossier partagé ; distinguer les droits du partage des droits du fichier.",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux collecter des métriques d'un équipement réseau et des notifications quand un seuil est franchi.",
+          "expected": "monitor",
+          "selected": [
+            "monitor"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Si le stockage de production est détruit, mes copies instantanées du même volume peuvent-elles suffire pour restaurer ?",
+          "expected": "backup",
+          "selected": [
+            "backup"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment valider la version d'une adresse avec la bibliothèque standard sans confondre les formats à quatre et seize octets ?",
+          "expected": "python",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur peut établir la connexion mais reçoit une erreur 502 provenant du proxy inverse.",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux intégrer des modifications dans une branche sans écraser celles déjà publiées sur le dépôt distant.",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le modèle génératif local charge dans la mémoire vidéo, mais ses premiers mots mettent longtemps à arriver.",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Raconte-moi une courte histoire sur un arbre qui pousse au milieu de l'océan.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne trois idées de petit déjeuner pour un dimanche de vacances.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Explique en deux phrases le fonctionnement des marées.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis en anglais : je vais prendre le train demain matin.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "helios": {
+      "correct": 25,
+      "wrong": 1,
+      "missed": 2,
+      "count": 28,
+      "cases": [
+        {
+          "prompt": "Pourquoi un flux fiable renvoie-t-il les segments perdus alors qu'un datagramme ne le fait pas automatiquement ?",
+          "expected": "tcp",
+          "selected": [
+            "tcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une application distante ne termine pas l'établissement de connexion sur son port ; comment comparer les paquets aux deux extrémités ?",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux groupes de postes doivent partager la même fibre entre commutateurs sans être dans le même domaine de diffusion.",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je voudrais découper le bloc 10.44.0.0/23 en réseaux de tailles différentes et déterminer la dernière adresse de chacun.",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Au démarrage, mon PC ne reçoit jamais les quatre échanges qui lui attribuent automatiquement une configuration IPv4.",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le paquet doit prendre le chemin le plus spécifique parmi plusieurs réseaux qui couvrent sa destination.",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment partager une unique adresse publique entre des centaines de machines en distinguant leurs connexions ?",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le démon web démarre puis s'éteint juste après ; où vérifier ses messages et son état sous Debian ?",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le volume est présent mais je ne sais pas sur quel système de fichiers mes données sont montées.",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un fichier est lisible par son propriétaire et les membres de son groupe, mais pas par les autres ; comment interpréter ces bits ?",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "La clé d'identité du serveur distant a changé depuis la dernière connexion ; comment vérifier sans désactiver la protection ?",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le processus à l'intérieur de l'image écoute sur 8080 mais je n'arrive pas à accéder au port depuis l'extérieur du conteneur.",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois recréer un conteneur sans perdre les fichiers que l'application écrit sur son stockage.",
+          "expected": "dockerdata",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Sur le nœud de virtualisation, comment lister séparément les machines QEMU et les conteneurs système ?",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur ne trouve pas les noms alors que joindre les adresses numériques fonctionne ; distinguer les types d'échec de résolution.",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le poste ne découvre plus le serveur d'authentification du domaine, les tickets et la synchronisation sont à vérifier.",
+          "expected": "ad",
+          "selected": [
+            "ad"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une configuration centrale censée s'appliquer à l'utilisateur ne s'applique pas ; comment obtenir sa stratégie résultante ?",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un utilisateur du domaine ne peut pas écrire dans un dossier partagé ; distinguer les droits du partage des droits du fichier.",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux collecter des métriques d'un équipement réseau et des notifications quand un seuil est franchi.",
+          "expected": "monitor",
+          "selected": [
+            "monitor"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Si le stockage de production est détruit, mes copies instantanées du même volume peuvent-elles suffire pour restaurer ?",
+          "expected": "backup",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment valider la version d'une adresse avec la bibliothèque standard sans confondre les formats à quatre et seize octets ?",
+          "expected": "python",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur peut établir la connexion mais reçoit une erreur 502 provenant du proxy inverse.",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux intégrer des modifications dans une branche sans écraser celles déjà publiées sur le dépôt distant.",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le modèle génératif local charge dans la mémoire vidéo, mais ses premiers mots mettent longtemps à arriver.",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Raconte-moi une courte histoire sur un arbre qui pousse au milieu de l'océan.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne trois idées de petit déjeuner pour un dimanche de vacances.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Explique en deux phrases le fonctionnement des marées.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis en anglais : je vais prendre le train demain matin.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "moe_always": {
+      "correct": 25,
+      "wrong": 1,
+      "missed": 2,
+      "count": 28,
+      "cases": [
+        {
+          "prompt": "Pourquoi un flux fiable renvoie-t-il les segments perdus alors qu'un datagramme ne le fait pas automatiquement ?",
+          "expected": "tcp",
+          "selected": [
+            "tcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une application distante ne termine pas l'établissement de connexion sur son port ; comment comparer les paquets aux deux extrémités ?",
+          "expected": "tcpdiag",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux groupes de postes doivent partager la même fibre entre commutateurs sans être dans le même domaine de diffusion.",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je voudrais découper le bloc 10.44.0.0/23 en réseaux de tailles différentes et déterminer la dernière adresse de chacun.",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Au démarrage, mon PC ne reçoit jamais les quatre échanges qui lui attribuent automatiquement une configuration IPv4.",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le paquet doit prendre le chemin le plus spécifique parmi plusieurs réseaux qui couvrent sa destination.",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment partager une unique adresse publique entre des centaines de machines en distinguant leurs connexions ?",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le démon web démarre puis s'éteint juste après ; où vérifier ses messages et son état sous Debian ?",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le volume est présent mais je ne sais pas sur quel système de fichiers mes données sont montées.",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un fichier est lisible par son propriétaire et les membres de son groupe, mais pas par les autres ; comment interpréter ces bits ?",
+          "expected": "permissions",
+          "selected": [
+            "permissions"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "La clé d'identité du serveur distant a changé depuis la dernière connexion ; comment vérifier sans désactiver la protection ?",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le processus à l'intérieur de l'image écoute sur 8080 mais je n'arrive pas à accéder au port depuis l'extérieur du conteneur.",
+          "expected": "docker",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois recréer un conteneur sans perdre les fichiers que l'application écrit sur son stockage.",
+          "expected": "dockerdata",
+          "selected": [
+            "docker"
+          ],
+          "source": "lexical",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Sur le nœud de virtualisation, comment lister séparément les machines QEMU et les conteneurs système ?",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur ne trouve pas les noms alors que joindre les adresses numériques fonctionne ; distinguer les types d'échec de résolution.",
+          "expected": "dns",
+          "selected": [
+            "dns"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le poste ne découvre plus le serveur d'authentification du domaine, les tickets et la synchronisation sont à vérifier.",
+          "expected": "ad",
+          "selected": [
+            "ad"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une configuration centrale censée s'appliquer à l'utilisateur ne s'applique pas ; comment obtenir sa stratégie résultante ?",
+          "expected": "gpo",
+          "selected": [
+            "gpo"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un utilisateur du domaine ne peut pas écrire dans un dossier partagé ; distinguer les droits du partage des droits du fichier.",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux collecter des métriques d'un équipement réseau et des notifications quand un seuil est franchi.",
+          "expected": "monitor",
+          "selected": [
+            "monitor"
+          ],
+          "source": "moe-enterprise",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Si le stockage de production est détruit, mes copies instantanées du même volume peuvent-elles suffire pour restaurer ?",
+          "expected": "backup",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment valider la version d'une adresse avec la bibliothèque standard sans confondre les formats à quatre et seize octets ?",
+          "expected": "python",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur peut établir la connexion mais reçoit une erreur 502 provenant du proxy inverse.",
+          "expected": "http",
+          "selected": [
+            "http"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux intégrer des modifications dans une branche sans écraser celles déjà publiées sur le dépôt distant.",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le modèle génératif local charge dans la mémoire vidéo, mais ses premiers mots mettent longtemps à arriver.",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Raconte-moi une courte histoire sur un arbre qui pousse au milieu de l'océan.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne trois idées de petit déjeuner pour un dimanche de vacances.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Explique en deux phrases le fonctionnement des marées.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis en anglais : je vais prendre le train demain matin.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "gate_top1": 26,
+    "oracle_top1": 28,
+    "count": 28
+  },
+  "blind": {
+    "orion": {
+      "correct": 17,
+      "wrong": 1,
+      "missed": 12,
+      "count": 30,
+      "cases": [
+        {
+          "prompt": "Un échange de données peut-il rester ordonné lorsque des segments arrivent en désordre ?",
+          "expected": "tcp",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un poste parvient à joindre une machine mais aucune session ne s'établit ; quels signaux distinguent absence de réponse et rejet actif ?",
+          "expected": "tcpdiag",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Chaque groupe de travail doit conserver son propre réseau logique quand plusieurs commutateurs sont reliés entre eux.",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "À partir d'une adresse accompagnée d'un slash, déterminer à quel bloc elle appartient et sa capacité en postes.",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les machines ont toutes une adresse de secours non routable parce que le service d'attribution automatique ne leur répond pas.",
+          "expected": "dhcp",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une machine dispose de deux chemins possibles vers le serveur ; expliquer la sélection par longueur de préfixe et métrique.",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur privé doit être accessible par une adresse différente depuis l'extérieur, mais l'adresse interne ne change pas.",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une tâche système échoue à chaque lancement automatique ; retrouver son état et ses événements plutôt que la réinstaller.",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je ne sais pas si la saturation provient du nombre de fichiers ou du nombre d'octets disponibles sur le volume.",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pour permettre la traversée d'un dossier sans autoriser la modification de son contenu, quels droits faut-il comprendre ?",
+          "expected": "permissions",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Avant d'accepter un changement d'empreinte lors d'une connexion distante, quelles vérifications effectuer auprès de l'administrateur ?",
+          "expected": "ssh",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une application écoute dans son environnement isolé, mais l'adresse du serveur hôte n'expose aucun port correspondant.",
+          "expected": "docker",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Après remplacement d'une instance d'application isolée, comment éviter que son répertoire de données disparaisse ?",
+          "expected": "dockerdata",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Sur le serveur de virtualisation, distinguer un invité doté de son propre noyau et celui qui partage le noyau de l'hôte.",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "La demande de nom reçoit une réponse négative immédiate plutôt qu'une absence de réponse ; comment interpréter cela ?",
+          "expected": "dns",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une station professionnelle ne localise plus le service d'annuaire pour l'authentification ; vérifier les cibles de service et l'heure.",
+          "expected": "ad",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une consigne paramétrée dans la console centrale n'arrive jamais sur l'ordinateur ciblé ; afficher la configuration résultante.",
+          "expected": "gpo",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le compte appartient au groupe autorisé sur le dossier mais le partage accessible à distance refuse l'accès.",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être informé quand l'interface d'un routeur tombe, et suivre le trafic historique par série temporelle.",
+          "expected": "monitor",
+          "selected": [
+            "nat"
+          ],
+          "source": "neural-fallback",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Deux disques contiennent exactement les mêmes données, mais une effacement accidentel est reproduit sur les deux.",
+          "expected": "backup",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle méthode permet de tester un programme de validation des adresses en couvrant les cas limites sans dépendance externe ?",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le certificat est accepté mais le proxy retourne une réponse de passerelle invalide après avoir contacté son amont.",
+          "expected": "http",
+          "selected": [
+            "http",
+            "route"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois intégrer les travaux d'un collègue dans mon historique tout en préservant ses modifications distantes.",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le traitement initial du texte est lent mais les mots suivants apparaissent très vite dans mon assistant local.",
+          "expected": "llm",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne le nom de cinq instruments de musique à cordes.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment préparer une valise pour un séjour de trois jours ?",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris une courte description d'une montagne sous la neige.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle est la différence entre une comète et un astéroïde ?",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis en espagnol : je voudrais un verre d'eau.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Propose une idée de jeu de société coopératif pour quatre personnes.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "helios": {
+      "correct": 19,
+      "wrong": 3,
+      "missed": 8,
+      "count": 30,
+      "cases": [
+        {
+          "prompt": "Un échange de données peut-il rester ordonné lorsque des segments arrivent en désordre ?",
+          "expected": "tcp",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un poste parvient à joindre une machine mais aucune session ne s'établit ; quels signaux distinguent absence de réponse et rejet actif ?",
+          "expected": "tcpdiag",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Chaque groupe de travail doit conserver son propre réseau logique quand plusieurs commutateurs sont reliés entre eux.",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "À partir d'une adresse accompagnée d'un slash, déterminer à quel bloc elle appartient et sa capacité en postes.",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les machines ont toutes une adresse de secours non routable parce que le service d'attribution automatique ne leur répond pas.",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une machine dispose de deux chemins possibles vers le serveur ; expliquer la sélection par longueur de préfixe et métrique.",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur privé doit être accessible par une adresse différente depuis l'extérieur, mais l'adresse interne ne change pas.",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une tâche système échoue à chaque lancement automatique ; retrouver son état et ses événements plutôt que la réinstaller.",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "neural-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je ne sais pas si la saturation provient du nombre de fichiers ou du nombre d'octets disponibles sur le volume.",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pour permettre la traversée d'un dossier sans autoriser la modification de son contenu, quels droits faut-il comprendre ?",
+          "expected": "permissions",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "moe-enterprise",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Avant d'accepter un changement d'empreinte lors d'une connexion distante, quelles vérifications effectuer auprès de l'administrateur ?",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une application écoute dans son environnement isolé, mais l'adresse du serveur hôte n'expose aucun port correspondant.",
+          "expected": "docker",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Après remplacement d'une instance d'application isolée, comment éviter que son répertoire de données disparaisse ?",
+          "expected": "dockerdata",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Sur le serveur de virtualisation, distinguer un invité doté de son propre noyau et celui qui partage le noyau de l'hôte.",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "La demande de nom reçoit une réponse négative immédiate plutôt qu'une absence de réponse ; comment interpréter cela ?",
+          "expected": "dns",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une station professionnelle ne localise plus le service d'annuaire pour l'authentification ; vérifier les cibles de service et l'heure.",
+          "expected": "ad",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une consigne paramétrée dans la console centrale n'arrive jamais sur l'ordinateur ciblé ; afficher la configuration résultante.",
+          "expected": "gpo",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le compte appartient au groupe autorisé sur le dossier mais le partage accessible à distance refuse l'accès.",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être informé quand l'interface d'un routeur tombe, et suivre le trafic historique par série temporelle.",
+          "expected": "monitor",
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Deux disques contiennent exactement les mêmes données, mais une effacement accidentel est reproduit sur les deux.",
+          "expected": "backup",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle méthode permet de tester un programme de validation des adresses en couvrant les cas limites sans dépendance externe ?",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le certificat est accepté mais le proxy retourne une réponse de passerelle invalide après avoir contacté son amont.",
+          "expected": "http",
+          "selected": [
+            "http",
+            "route"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois intégrer les travaux d'un collègue dans mon historique tout en préservant ses modifications distantes.",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le traitement initial du texte est lent mais les mots suivants apparaissent très vite dans mon assistant local.",
+          "expected": "llm",
+          "selected": [],
+          "source": "none",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne le nom de cinq instruments de musique à cordes.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment préparer une valise pour un séjour de trois jours ?",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris une courte description d'une montagne sous la neige.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle est la différence entre une comète et un astéroïde ?",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis en espagnol : je voudrais un verre d'eau.",
+          "expected": "other",
+          "selected": [],
+          "source": "none",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Propose une idée de jeu de société coopératif pour quatre personnes.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "moe_always": {
+      "correct": 21,
+      "wrong": 3,
+      "missed": 6,
+      "count": 30,
+      "cases": [
+        {
+          "prompt": "Un échange de données peut-il rester ordonné lorsque des segments arrivent en désordre ?",
+          "expected": "tcp",
+          "selected": [
+            "tcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un poste parvient à joindre une machine mais aucune session ne s'établit ; quels signaux distinguent absence de réponse et rejet actif ?",
+          "expected": "tcpdiag",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Chaque groupe de travail doit conserver son propre réseau logique quand plusieurs commutateurs sont reliés entre eux.",
+          "expected": "vlan",
+          "selected": [
+            "vlan"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "À partir d'une adresse accompagnée d'un slash, déterminer à quel bloc elle appartient et sa capacité en postes.",
+          "expected": "ipv4",
+          "selected": [
+            "ipv4"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les machines ont toutes une adresse de secours non routable parce que le service d'attribution automatique ne leur répond pas.",
+          "expected": "dhcp",
+          "selected": [
+            "dhcp"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une machine dispose de deux chemins possibles vers le serveur ; expliquer la sélection par longueur de préfixe et métrique.",
+          "expected": "route",
+          "selected": [
+            "route"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur privé doit être accessible par une adresse différente depuis l'extérieur, mais l'adresse interne ne change pas.",
+          "expected": "nat",
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une tâche système échoue à chaque lancement automatique ; retrouver son état et ses événements plutôt que la réinstaller.",
+          "expected": "linux",
+          "selected": [
+            "linux"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je ne sais pas si la saturation provient du nombre de fichiers ou du nombre d'octets disponibles sur le volume.",
+          "expected": "disk",
+          "selected": [
+            "disk"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pour permettre la traversée d'un dossier sans autoriser la modification de son contenu, quels droits faut-il comprendre ?",
+          "expected": "permissions",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "moe-enterprise",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Avant d'accepter un changement d'empreinte lors d'une connexion distante, quelles vérifications effectuer auprès de l'administrateur ?",
+          "expected": "ssh",
+          "selected": [
+            "ssh"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une application écoute dans son environnement isolé, mais l'adresse du serveur hôte n'expose aucun port correspondant.",
+          "expected": "docker",
+          "selected": [
+            "tcpdiag"
+          ],
+          "source": "moe-network",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Après remplacement d'une instance d'application isolée, comment éviter que son répertoire de données disparaisse ?",
+          "expected": "dockerdata",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Sur le serveur de virtualisation, distinguer un invité doté de son propre noyau et celui qui partage le noyau de l'hôte.",
+          "expected": "proxmox",
+          "selected": [
+            "proxmox"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "La demande de nom reçoit une réponse négative immédiate plutôt qu'une absence de réponse ; comment interpréter cela ?",
+          "expected": "dns",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une station professionnelle ne localise plus le service d'annuaire pour l'authentification ; vérifier les cibles de service et l'heure.",
+          "expected": "ad",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une consigne paramétrée dans la console centrale n'arrive jamais sur l'ordinateur ciblé ; afficher la configuration résultante.",
+          "expected": "gpo",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le compte appartient au groupe autorisé sur le dossier mais le partage accessible à distance refuse l'accès.",
+          "expected": "ntfs",
+          "selected": [
+            "ntfs"
+          ],
+          "source": "learned-fallback",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être informé quand l'interface d'un routeur tombe, et suivre le trafic historique par série temporelle.",
+          "expected": "monitor",
+          "selected": [
+            "nat"
+          ],
+          "source": "moe-network",
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Deux disques contiennent exactement les mêmes données, mais une effacement accidentel est reproduit sur les deux.",
+          "expected": "backup",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle méthode permet de tester un programme de validation des adresses en couvrant les cas limites sans dépendance externe ?",
+          "expected": "python",
+          "selected": [
+            "python"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le certificat est accepté mais le proxy retourne une réponse de passerelle invalide après avoir contacté son amont.",
+          "expected": "http",
+          "selected": [
+            "http",
+            "route"
+          ],
+          "source": "lexical",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois intégrer les travaux d'un collègue dans mon historique tout en préservant ses modifications distantes.",
+          "expected": "git",
+          "selected": [
+            "git"
+          ],
+          "source": "moe-systems",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le traitement initial du texte est lent mais les mots suivants apparaissent très vite dans mon assistant local.",
+          "expected": "llm",
+          "selected": [
+            "llm"
+          ],
+          "source": "moe-developer",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne le nom de cinq instruments de musique à cordes.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment préparer une valise pour un séjour de trois jours ?",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris une courte description d'une montagne sous la neige.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle est la différence entre une comète et un astéroïde ?",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis en espagnol : je voudrais un verre d'eau.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Propose une idée de jeu de société coopératif pour quatre personnes.",
+          "expected": "other",
+          "selected": [],
+          "source": "moe-abstain",
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "gate_top1": 23,
+    "oracle_top1": 28,
+    "count": 30
+  }
+}

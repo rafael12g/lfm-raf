@@ -1,0 +1,75 @@
+tcp	Quelles garanties de livraison et d'ordre fournit un protocole de transport orienté connexion ?
+tcp	Pourquoi une application temps réel peut préférer un transport sans retransmission automatique ?
+tcp	Explique ce que confirme un acquittement de segment au cours d'une connexion fiable.
+tcpdiag	Depuis un client, un service sur un port donné ne répond pas alors qu'un autre client y accède ; comment localiser le filtre ?
+tcpdiag	Le serveur accepte les connexions depuis son réseau local mais pas depuis un réseau distant ; contrôles au niveau transport.
+tcpdiag	Comment distinguer un paquet de demande absent d'une capture et une réponse de connexion qui se perd sur le retour ?
+vlan	Sur un commutateur, quelle différence entre le port utilisateur non marqué et un lien qui transporte plusieurs réseaux logiques ?
+vlan	Deux salles partagent le même commutateur mais leurs trames doivent rester séparées.
+vlan	Quel rôle remplit le marquage des trames Ethernet sur une liaison entre commutateurs ?
+ipv4	Je connais une adresse et son préfixe ; comment trouver le bloc auquel elle appartient et calculer les adresses réservées ?
+ipv4	Comment vérifier que deux plans d'adressage au format préfixe ne se recouvrent pas ?
+ipv4	Combien de machines peut héberger un bloc IPv4 dont huit bits sont disponibles pour les hôtes ?
+dhcp	Un ordinateur neuf obtient automatiquement une adresse, un masque, une passerelle et des résolveurs ; décris le service.
+dhcp	Les clients d'un réseau distant ne reçoivent pas de bail, mais le serveur attribue bien les baux dans son réseau local.
+dhcp	Je veux réserver une adresse au même poste à chaque renouvellement de son bail.
+route	Une destination correspond à deux routes de longueur de préfixe différente, laquelle sera utilisée ?
+route	Un paquet atteint son serveur mais les réponses retournent vers une mauvaise interface ; que vérifier dans les tables ?
+route	Comment afficher le chemin et l'interface de sortie choisis pour une adresse sur Linux ?
+nat	Je dois exposer un service privé derrière une passerelle en traduisant seulement son adresse de destination.
+nat	Pourquoi plusieurs connexions sortantes peuvent-elles avoir la même adresse publique mais rester distinctes ?
+nat	Distingue translation de source et translation de destination sur une passerelle.
+linux	Mon service géré par le gestionnaire de démarrage échoue au lancement, comment lire l'erreur récente ?
+linux	Je dois vérifier l'état d'une unité sans la redémarrer.
+linux	Comment afficher les journaux d'un service depuis le dernier démarrage de la machine ?
+disk	Le système indique que le stockage est plein alors que la taille des fichiers visibles ne l'explique pas.
+disk	Je veux associer les périphériques bloc à leurs UUID et aux systèmes de fichiers présents.
+disk	Comment vérifier si un point de montage correspond réellement au volume attendu ?
+permissions	Un répertoire peut-il être traversé si le bit d'exécution n'est pas accordé à l'utilisateur ?
+permissions	Je dois donner accès à un groupe sans autoriser tous les utilisateurs à écrire dans le dossier.
+permissions	Quelle commande permet de connaître le propriétaire et les droits classiques d'un fichier ?
+ssh	Je peux joindre le serveur mais l'ouverture d'une session distante chiffrée est refusée ; vérifier le service et les journaux.
+ssh	Comment distinguer une erreur de clé publique de l'impossibilité de joindre le port du service distant ?
+ssh	Que représente l'empreinte affichée lors de la première connexion à une machine distante ?
+docker	Le service fonctionne dans le conteneur mais aucune redirection de port n'est visible sur l'hôte.
+docker	Comment examiner le mode réseau et les ports d'un conteneur existant sans le supprimer ?
+docker	Quel est le rôle informatif de la déclaration de port dans une image par rapport à la publication réelle ?
+dockerdata	Une mise à jour recrée les instances ; je veux conserver la base de données en dehors de leur couche modifiable.
+dockerdata	Quelle différence entre un répertoire hôte monté et un volume géré par Docker ?
+dockerdata	Comment examiner les montages d'une instance avant de migrer ses données ?
+proxmox	Sur une plateforme de virtualisation avec QEMU et LXC, comment distinguer les ressources de chaque type d'invité ?
+proxmox	Je veux inspecter la configuration d'une machine virtuelle par son identifiant sur l'hyperviseur.
+proxmox	Comment contrôler la liste des stockages disponibles sur mon nœud avant de déplacer un invité ?
+dns	Le résolveur renvoie NXDOMAIN pour un nom et SERVFAIL pour un autre ; quelle différence ?
+dns	Pourquoi un test TCP du port 53 ne suffit-il pas à valider les échanges de résolution habituels ?
+dns	Un nom interne fonctionne mais les noms publics échouent via le même résolveur ; contrôler les redirecteurs.
+ad	Un client du domaine découvre le contrôleur grâce aux entrées de service puis échoue à obtenir des tickets d'authentification.
+ad	Quels contrôles faire avant une nouvelle jonction au domaine si le poste a changé de sous-réseau ?
+ad	Pourquoi la synchronisation horaire et le serveur de noms interne influencent-ils la connexion au domaine ?
+gpo	Une restriction centralisée devrait s'appliquer seulement à une unité organisationnelle ; comment vérifier les paramètres résultants ?
+gpo	Le poste reçoit les règles de groupe mais l'utilisateur pas toutes ; examiner les filtres et les résultats.
+gpo	Quel outil affiche les stratégies réellement appliquées à un ordinateur Windows ?
+ntfs	Un dossier Windows est accessible localement mais la modification est refusée par le partage réseau.
+ntfs	Comment vérifier la liste de contrôle d'accès d'un dossier sans modifier ses autorisations ?
+ntfs	Quelle différence entre les autorisations héritées d'un fichier et les autorisations du partage ?
+monitor	Je veux détecter une panne de service et collecter ses métriques au fil du temps.
+monitor	Quel mécanisme permet à un agent de fournir des compteurs et à un équipement d'envoyer une alerte spontanée ?
+monitor	Comment distinguer une règle d'alerte d'un tableau de visualisation des mesures ?
+backup	Un fichier chiffré par un logiciel malveillant est immédiatement répliqué ; pourquoi faut-il une copie indépendante ?
+backup	Quel objectif fixe la quantité de données perdues tolérée et quel objectif fixe le délai de reprise ?
+backup	Comment vérifier concrètement si une sauvegarde permet de rétablir les données sur un environnement de test ?
+python	Comment lever et intercepter proprement une exception lors de la conversion d'une entrée utilisateur ?
+python	Je veux tester une fonction qui doit refuser les adresses malformées y compris les valeurs hors plage.
+python	Quelle différence entre vérifier la syntaxe d'un programme et prouver le résultat qu'il renvoie ?
+http	Le proxy transmet la requête mais le serveur d'origine ne répond pas ; comment interpréter une erreur HTTP de passerelle ?
+http	Un certificat est expiré ; pourquoi la connexion réseau peut réussir malgré l'échec de la négociation chiffrée ?
+http	Explique la différence entre le protocole applicatif et la couche de protection TLS.
+git	Comment comparer ma branche locale avec la branche distante sans remplacer le travail de mes collègues ?
+git	Je dois corriger le dernier changement avant de publier, quelle différence entre amendement et nouveau commit ?
+git	Pourquoi examiner l'historique avant de résoudre un conflit de fusion ?
+llm	Que signifie le débit de lecture du contexte par rapport à celui de production des tokens ?
+llm	Comment vérifier si le modèle local s'exécute entièrement sur la carte graphique ou partiellement sur le processeur ?
+llm	Pourquoi réduire la précision des poids peut réduire la mémoire nécessaire mais parfois affecter la qualité ?
+other	Écris une petite devinette sur les saisons.
+other	Explique la différence entre un roman et une nouvelle.
+other	Propose une activité créative à faire avec des amis un jour de pluie.

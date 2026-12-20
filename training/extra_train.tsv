@@ -1,0 +1,104 @@
+tcp	Pourquoi les segments perdus sont-ils renvoyés dans une communication fiable ?
+tcp	Expliquer la différence entre flux et messages indépendants au niveau transport
+tcp	Un protocole avec établissement de session assure la livraison ordonnée
+tcp	Quel transport utiliser pour la voix en direct où le retard est plus important que la perte
+tcpdiag	Une application distante ne réussit pas à établir sa session alors que l'adresse répond en ICMP
+tcpdiag	Le client envoie une demande de connexion mais le serveur ne voit rien sur son interface
+tcpdiag	Le service fonctionne depuis un autre poste, pas depuis le mien : vérifier filtrage et chemin retour
+tcpdiag	Le serveur accepte les connexions locales mais les connexions distantes expirent, que capturer ?
+dns	Le navigateur ne parvient pas à convertir le nom d'un site en adresse numérique
+dns	Une résolution de nom renvoie un délai dépassé, comment identifier le résolveur utilisé ?
+dns	Les noms d'hôtes internes sont introuvables sauf lorsque j'utilise leur adresse
+dns	Comment vérifier un enregistrement de nom et la réponse du serveur récursif ?
+vlan	Créer des segments logiques sur un seul équipement de commutation
+vlan	Un commutateur reçoit des trames marquées mais le port utilisateur doit transmettre sans étiquette
+vlan	Les postes du réseau invité doivent rester séparés des postes bureautiques
+vlan	Pourquoi le lien montant d'un switch doit accepter plusieurs réseaux logiques ?
+ipv4	Calculer la taille d'un bloc d'adressage et identifier son dernier hôte
+ipv4	Quelle plage de machines est disponible avec un préfixe de 28 bits ?
+ipv4	Diviser un préfixe en portions de capacités différentes sans chevauchement
+ipv4	Déterminer l'identifiant du réseau à partir d'une adresse d'interface et de son préfixe
+dhcp	Le poste ne reçoit ni passerelle ni paramètres de nommage au démarrage
+dhcp	Le client en attribution dynamique reste sans bail et se configure seul
+dhcp	Comment observer les demandes d'attribution automatique qui traversent un relais ?
+dhcp	De nouveaux équipements ne reçoivent plus d'adresse sur un segment alors que les anciens fonctionnent
+route	La sélection de chemin en couche trois doit tenir compte de la destination la plus spécifique
+route	Le paquet sort par le mauvais lien, vérifier l'itinéraire choisi et le prochain saut
+route	Le réseau de retour n'est pas annoncé à l'équipement intermédiaire
+route	Comment contrôler la décision de transfert d'un routeur vers une adresse distante
+nat	À la traversée du pare-feu, un équipement remplace l'adresse source par une adresse publique
+nat	Un service privé doit être accessible par un port de l'adresse publique du routeur
+nat	Plusieurs connexions privées partagent une même adresse externe grâce à des ports différents
+nat	Comment suivre la correspondance avant et après traduction d'une connexion
+linux	Le gestionnaire de services Linux indique qu'une unité est en échec
+linux	Un programme d'arrière-plan ne reste pas actif après le démarrage du système
+linux	Retrouver les messages d'erreur d'un service système sans le redémarrer
+linux	Comment contrôler si un démon est actif, activé au démarrage, et pourquoi il s'est arrêté
+disk	Le volume de données se remplit mais la taille des fichiers visibles ne l'explique pas
+disk	Un stockage connecté n'apparaît pas au point d'accès du système
+disk	Comment comparer capacité d'un périphérique, volume formaté et espace libre
+disk	Les créations de fichiers échouent alors qu'il reste des octets disponibles
+permissions	Les bits de droits sur les répertoires empêchent la traversée d'un dossier
+permissions	Donner à un groupe la lecture d'un fichier tout en gardant l'écriture au propriétaire
+permissions	Un fichier Linux appartient à un autre compte et le processus reçoit un refus d'accès
+permissions	Comment expliquer la notation octale des autorisations sur un fichier
+ssh	Un serveur de shell distant rejette la clé présentée par le client
+ssh	L'identité cryptographique de l'hôte distant a changé, contrôler avant de faire confiance
+ssh	Une connexion au terminal administrateur distant échoue pendant l'authentification
+ssh	Comment vérifier dans le journal le refus d'une connexion avec authentification par clé
+docker	Le processus web dans l'image isolée écoute mais le port externe n'a pas été publié
+docker	Afficher l'état et les correspondances des ports des applications conteneurisées
+docker	Un conteneur redémarre sans cesse, inspecter sa configuration et ses journaux
+docker	Quelle différence entre le port annoncé dans l'image et le port de la machine hôte
+dockerdata	Une base de données doit rester disponible après remplacement de son conteneur
+dockerdata	Les fichiers écrits dans la couche éphémère ne doivent pas être perdus au redéploiement
+dockerdata	Mon application conteneurisée doit utiliser un répertoire durable du serveur
+dockerdata	Comment inspecter les montages persistants avant une mise à jour de l'image
+proxmox	Un invité KVM ne démarre plus sur le serveur PVE
+proxmox	Afficher les invités système et leurs volumes sur un hyperviseur
+proxmox	Configurer le pont réseau d'une machine virtuelle dans le cluster
+proxmox	Inspecter les états des sauvegardes des machines dans Proxmox VE
+ad	Les postes Windows ne trouvent pas le serveur d'annuaire via les enregistrements de localisation
+ad	L'ajout d'un ordinateur à l'annuaire central échoue alors que son accès au réseau fonctionne
+ad	Un client du domaine ne parvient pas à établir son authentification à tickets
+ad	Comment contrôler la localisation d'un serveur d'authentification de l'annuaire et les services requis
+gpo	Un paramètre imposé aux postes par l'administration ne descend pas dans l'unité d'organisation
+gpo	Comment connaître la politique effective après héritage et filtrage ?
+gpo	Les règles centralisées Windows s'appliquent à certains ordinateurs mais pas à un groupe
+gpo	Une restriction de configuration déployée par l'annuaire n'apparaît pas sur le poste
+ntfs	Un lecteur mappé permet la consultation mais interdit l'écriture malgré les groupes assignés
+ntfs	Les autorisations effectives d'un partage réseau dépendent des deux niveaux de droits
+ntfs	Analyser les groupes et héritages d'un répertoire de fichiers sur un serveur Windows
+ntfs	Un employé reçoit un refus d'accès sur un dossier partagé alors que son groupe semble autorisé
+monitor	Mettre en place des mesures périodiques et notifications en cas de panne
+monitor	Collecter des compteurs de ressources et tracer leur évolution dans un tableau de bord
+monitor	Un équipement cesse de répondre, notifier l'équipe après plusieurs échecs consécutifs
+monitor	Comment distinguer une alerte sur un incident durable d'une variation brièvement normale
+backup	Il faut retrouver une version antérieure des fichiers après une erreur humaine
+backup	Un second disque contient le même état que le premier : que faire pour conserver un historique indépendant ?
+backup	Établir la durée maximale d'interruption et la perte acceptable de données
+backup	Tester que les copies isolées permettent de reconstruire les applications après incident
+python	Une routine de validation doit retourner un résultat booléen et gérer les entrées invalides
+python	Écrire un script fiable qui inspecte les exceptions sans dépendances supplémentaires
+python	Comment tester une fonction avec plusieurs entrées normales et limites ?
+python	Le code interprété ne doit pas exécuter des expressions arbitraires fournies par l'utilisateur
+http	Le proxy inverse reçoit une réponse invalide de son backend web
+http	Le navigateur refuse de faire confiance au certificat présenté par le site
+http	Analyser les codes de statut renvoyés par un service applicatif web
+http	La session chiffrée échoue lors de la validation de l'identité distante
+git	Deux versions d'un projet ont des différences et doivent être intégrées sans perdre les changements locaux
+git	Inspecter l'état des fichiers modifiés et l'historique avant de fusionner du code
+git	Le serveur distant refuse mon envoi car mon historique est en retard
+git	Comment proposer une modification d'un dépôt à l'aide d'une branche séparée
+llm	Le modèle génératif local prend plus de temps à produire les premiers caractères
+llm	Mesurer le débit de sortie et le traitement de l'entrée d'un assistant local
+llm	Le poids du modèle et la longueur du contexte affectent la consommation de mémoire vidéo
+llm	Un assistant IA local tourne sur le processeur au lieu de l'accélérateur graphique
+other	Écris une histoire sur une étoile.
+other	Calcule une réduction de 15 pour cent.
+other	Donne une idée d'activité pour les vacances.
+other	Aide-moi à rédiger une introduction pour un exposé sur la poésie.
+other	Je veux apprendre des mots espagnols.
+other	Écris un message de félicitations à un collègue.
+other	Quel nom donner à mon chien ?
+other	Donne-moi la définition d'une métaphore.

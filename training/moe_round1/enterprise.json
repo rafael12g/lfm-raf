@@ -1,0 +1,34 @@
+{
+  "name": "enterprise",
+  "parameters": 35460121,
+  "changed_parameters": 35459412,
+  "nonzero_grad_parameters": 35460121,
+  "primary_train": 110,
+  "replay_train": 19,
+  "dev_rows": 12,
+  "initial_dev_accuracy": 1.0,
+  "initial_dev_loss": 0.29196667671203613,
+  "best_epoch": 2,
+  "dev_accuracy": 1.0,
+  "dev_loss": 0.16190572082996368,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.12463620616585132,
+      "train_accuracy": 0.9844961240310077,
+      "dev_accuracy": 1.0,
+      "dev_loss": 0.23913432657718658,
+      "seconds": 12.847939588000003
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.06505763900372409,
+      "train_accuracy": 0.9922480620155039,
+      "dev_accuracy": 1.0,
+      "dev_loss": 0.16190572082996368,
+      "seconds": 27.58166500499999
+    }
+  ],
+  "checkpoint_sha256": "301a3133ae58c89e7e24e8cdd72c41313470a9719e9a9359c231dbfc5b61a2c9",
+  "seconds": 28.056921047000003
+}

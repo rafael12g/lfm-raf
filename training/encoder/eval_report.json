@@ -1,0 +1,4361 @@
+{
+  "model": {
+    "labels": [
+      "ad",
+      "backup",
+      "dhcp",
+      "disk",
+      "dns",
+      "docker",
+      "dockerdata",
+      "git",
+      "gpo",
+      "http",
+      "ipv4",
+      "linux",
+      "llm",
+      "monitor",
+      "nat",
+      "ntfs",
+      "other",
+      "permissions",
+      "proxmox",
+      "python",
+      "route",
+      "ssh",
+      "tcp",
+      "tcpdiag",
+      "vlan"
+    ],
+    "max_len": 48,
+    "threshold": 0.99,
+    "margin": 0.2,
+    "head_weight": 0.0,
+    "prototype_scale": 40.0,
+    "priority": "nova-first",
+    "parameter_count": 35460121,
+    "base": "cmarkea/distilcamembert-base",
+    "quantization": "ONNX dynamic int8 on MatMul/Gather"
+  },
+  "trainable": 35460121,
+  "changed": 35460047,
+  "best_epoch": 3,
+  "test_head_top1": 45,
+  "test_top1": 45,
+  "dev_top1": 37,
+  "test_count": 52,
+  "dev_count": 51,
+  "field_count": 16,
+  "median_cpu_INFERENCE_ms": 15.701696499945683,
+  "onnx_model_bytes": 68138074,
+  "onnx_sha256": "7c15c037c108ebf9981e5e893796dad00b3405856d06734cf6d59c8fb9ccfea6",
+  "dev": {
+    "lexical": {
+      "correct": 8,
+      "wrong": 1,
+      "count": 51,
+      "missed": 42,
+      "cases": [
+        {
+          "prompt": "Pourquoi les datagrammes ne sont pas retransmis automatiquement",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "monitor",
+          "deep_score": 0.9691048264503479,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le protocole de transport fiable maintient-il un état",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcp",
+          "deep_score": 0.9995495676994324,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le port de destination est inaccessible alors que la machine répond",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "nat",
+          "deep_score": 0.9792481660842896,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi un paquet SYN n'arrive pas au serveur",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.6651038527488708,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur ne transforme plus le nom du site en adresse",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.7420693039894104,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le résolveur renvoie un délai dépassé pour les noms externes",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.9999793767929077,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux séparer les machines au niveau du switch",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.9985656142234802,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi les trames marquées et non marquées diffèrent",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.7188975214958191,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir 100 et 30 machines dans un bloc",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.9985901713371277,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle adresse de début et de fin pour un préfixe",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.44815611839294434,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client ne reçoit aucune adresse dynamique",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.9999600648880005,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "La réservation d'adresse automatique n'est plus honorée",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.996536135673523,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment un paquet choisit le prochain équipement",
+          "expected": "route",
+          "lexical": [],
+          "linear": "route",
+          "deep_top1": "route",
+          "deep_score": 0.5482934713363647,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le chemin retour manque malgré le chemin aller",
+          "expected": "route",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 1.0,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment des centaines de postes partagent une IP Internet",
+          "expected": "nat",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.5467255711555481,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Transformer l'adresse de destination à l'entrée du pare-feu",
+          "expected": "nat",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "nat",
+          "deep_score": 0.9999957084655762,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un processus géré par le système tombe immédiatement",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9875593781471252,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "L'unité ne parvient pas à démarrer au boot",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9998836517333984,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon serveur n'a plus de place pour écrire",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.9854508638381958,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le volume de données n'apparaît plus dans le système de fichiers",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.999985933303833,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Donner un accès en lecture sans autoriser la modification sous Linux",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9971170425415039,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le propriétaire d'un fichier n'est pas le bon utilisateur",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": "permissions",
+          "deep_top1": "permissions",
+          "deep_score": 0.9988829493522644,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon accès shell distant échoue après changement de clé",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ssh",
+          "deep_score": 0.9999995231628418,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client refuse l'empreinte du serveur distant",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": "tcpdiag",
+          "deep_top1": "http",
+          "deep_score": 0.8098106384277344,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon application isolée ne répond pas sur le port de la machine hôte",
+          "expected": "docker",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.7480980753898621,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le service fonctionne dans le conteneur mais pas depuis le navigateur",
+          "expected": "docker",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "docker",
+          "deep_score": 0.9999986886978149,
+          "selected": [
+            "docker"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents de mon application disparaissent après redéploiement",
+          "expected": "dockerdata",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.6635293960571289,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment conserver la base lorsque je remplace un conteneur",
+          "expected": "dockerdata",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.9999110698699951,
+          "selected": [
+            "docker"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Je veux inspecter un hyperviseur PVE",
+          "expected": "proxmox",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "monitor",
+          "deep_score": 0.9837552309036255,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une machine virtuelle ne démarre plus sur mon hôte Proxmox",
+          "expected": "proxmox",
+          "lexical": [
+            "proxmox"
+          ],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.9999992847442627,
+          "selected": [
+            "proxmox"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon ordinateur Windows ne parvient plus à rejoindre le domaine",
+          "expected": "ad",
+          "lexical": [],
+          "linear": "ad",
+          "deep_top1": "ad",
+          "deep_score": 0.8408490419387817,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les postes ne parviennent plus à trouver le serveur d'annuaire",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ad",
+          "deep_score": 0.9171940088272095,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un réglage centralisé de l'entreprise ne s'applique plus aux PC",
+          "expected": "gpo",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "gpo",
+          "deep_score": 0.9999986886978149,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "L'héritage des politiques Windows est bloqué",
+          "expected": "gpo",
+          "lexical": [],
+          "linear": "gpo",
+          "deep_top1": "gpo",
+          "deep_score": 0.9999920129776001,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le lecteur réseau de Windows refuse la modification des fichiers",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9247222542762756,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois comparer deux niveaux d'autorisation sur un dossier partagé",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": "ntfs",
+          "deep_top1": "ntfs",
+          "deep_score": 0.9997255206108093,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être alerté si un équipement devient indisponible",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.4576612114906311,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment suivre la charge des machines avec des graphiques",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.9157137274742126,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "L'entreprise doit pouvoir revenir à un état avant suppression",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "backup",
+          "deep_score": 0.9647629261016846,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Définir combien de données on accepte de perdre après incident",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "backup",
+          "deep_score": 0.9997628331184387,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une fonction doit retourner un booléen valide",
+          "expected": "python",
+          "lexical": [],
+          "linear": "python",
+          "deep_top1": "python",
+          "deep_score": 1.0,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment éviter les erreurs dans un script de validation écrit en Python",
+          "expected": "python",
+          "lexical": [
+            "python"
+          ],
+          "linear": null,
+          "deep_top1": "python",
+          "deep_score": 0.9999967813491821,
+          "selected": [
+            "python"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une page web retourne une erreur 502 via le proxy",
+          "expected": "http",
+          "lexical": [
+            "http"
+          ],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.9999779462814331,
+          "selected": [
+            "http"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur affiche une erreur de confiance du certificat",
+          "expected": "http",
+          "lexical": [
+            "http"
+          ],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.9999856948852539,
+          "selected": [
+            "http"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux développeurs modifient le même fichier dans le dépôt",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9651455879211426,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment intégrer mes modifications dans la branche principale",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9999805688858032,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon assistant local reste longtemps à réfléchir",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9902763366699219,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment réduire la mémoire vidéo prise par mon modèle",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.5425890684127808,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche une recette de pâtes",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999958276748657,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne un nom à mon chat",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 1.0,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris une introduction pour mon rapport",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999796152114868,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "nova": {
+      "correct": 16,
+      "wrong": 2,
+      "count": 51,
+      "missed": 33,
+      "cases": [
+        {
+          "prompt": "Pourquoi les datagrammes ne sont pas retransmis automatiquement",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "monitor",
+          "deep_score": 0.9691048264503479,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le protocole de transport fiable maintient-il un état",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcp",
+          "deep_score": 0.9995495676994324,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le port de destination est inaccessible alors que la machine répond",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "nat",
+          "deep_score": 0.9792481660842896,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi un paquet SYN n'arrive pas au serveur",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.6651038527488708,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur ne transforme plus le nom du site en adresse",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.7420693039894104,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le résolveur renvoie un délai dépassé pour les noms externes",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.9999793767929077,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux séparer les machines au niveau du switch",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.9985656142234802,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi les trames marquées et non marquées diffèrent",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.7188975214958191,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir 100 et 30 machines dans un bloc",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.9985901713371277,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle adresse de début et de fin pour un préfixe",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.44815611839294434,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client ne reçoit aucune adresse dynamique",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.9999600648880005,
+          "selected": [
+            "dhcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "La réservation d'adresse automatique n'est plus honorée",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.996536135673523,
+          "selected": [
+            "dhcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment un paquet choisit le prochain équipement",
+          "expected": "route",
+          "lexical": [],
+          "linear": "route",
+          "deep_top1": "route",
+          "deep_score": 0.5482934713363647,
+          "selected": [
+            "route"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le chemin retour manque malgré le chemin aller",
+          "expected": "route",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 1.0,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment des centaines de postes partagent une IP Internet",
+          "expected": "nat",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.5467255711555481,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Transformer l'adresse de destination à l'entrée du pare-feu",
+          "expected": "nat",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "nat",
+          "deep_score": 0.9999957084655762,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un processus géré par le système tombe immédiatement",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9875593781471252,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "L'unité ne parvient pas à démarrer au boot",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9998836517333984,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon serveur n'a plus de place pour écrire",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.9854508638381958,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le volume de données n'apparaît plus dans le système de fichiers",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.999985933303833,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Donner un accès en lecture sans autoriser la modification sous Linux",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9971170425415039,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le propriétaire d'un fichier n'est pas le bon utilisateur",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": "permissions",
+          "deep_top1": "permissions",
+          "deep_score": 0.9988829493522644,
+          "selected": [
+            "permissions"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon accès shell distant échoue après changement de clé",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ssh",
+          "deep_score": 0.9999995231628418,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client refuse l'empreinte du serveur distant",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": "tcpdiag",
+          "deep_top1": "http",
+          "deep_score": 0.8098106384277344,
+          "selected": [
+            "tcpdiag"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Mon application isolée ne répond pas sur le port de la machine hôte",
+          "expected": "docker",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.7480980753898621,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le service fonctionne dans le conteneur mais pas depuis le navigateur",
+          "expected": "docker",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "docker",
+          "deep_score": 0.9999986886978149,
+          "selected": [
+            "docker"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents de mon application disparaissent après redéploiement",
+          "expected": "dockerdata",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.6635293960571289,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment conserver la base lorsque je remplace un conteneur",
+          "expected": "dockerdata",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.9999110698699951,
+          "selected": [
+            "docker"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Je veux inspecter un hyperviseur PVE",
+          "expected": "proxmox",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "monitor",
+          "deep_score": 0.9837552309036255,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une machine virtuelle ne démarre plus sur mon hôte Proxmox",
+          "expected": "proxmox",
+          "lexical": [
+            "proxmox"
+          ],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.9999992847442627,
+          "selected": [
+            "proxmox"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon ordinateur Windows ne parvient plus à rejoindre le domaine",
+          "expected": "ad",
+          "lexical": [],
+          "linear": "ad",
+          "deep_top1": "ad",
+          "deep_score": 0.8408490419387817,
+          "selected": [
+            "ad"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les postes ne parviennent plus à trouver le serveur d'annuaire",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ad",
+          "deep_score": 0.9171940088272095,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un réglage centralisé de l'entreprise ne s'applique plus aux PC",
+          "expected": "gpo",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "gpo",
+          "deep_score": 0.9999986886978149,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "L'héritage des politiques Windows est bloqué",
+          "expected": "gpo",
+          "lexical": [],
+          "linear": "gpo",
+          "deep_top1": "gpo",
+          "deep_score": 0.9999920129776001,
+          "selected": [
+            "gpo"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le lecteur réseau de Windows refuse la modification des fichiers",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9247222542762756,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois comparer deux niveaux d'autorisation sur un dossier partagé",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": "ntfs",
+          "deep_top1": "ntfs",
+          "deep_score": 0.9997255206108093,
+          "selected": [
+            "ntfs"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être alerté si un équipement devient indisponible",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.4576612114906311,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment suivre la charge des machines avec des graphiques",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.9157137274742126,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "L'entreprise doit pouvoir revenir à un état avant suppression",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "backup",
+          "deep_score": 0.9647629261016846,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Définir combien de données on accepte de perdre après incident",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "backup",
+          "deep_score": 0.9997628331184387,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une fonction doit retourner un booléen valide",
+          "expected": "python",
+          "lexical": [],
+          "linear": "python",
+          "deep_top1": "python",
+          "deep_score": 1.0,
+          "selected": [
+            "python"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment éviter les erreurs dans un script de validation écrit en Python",
+          "expected": "python",
+          "lexical": [
+            "python"
+          ],
+          "linear": null,
+          "deep_top1": "python",
+          "deep_score": 0.9999967813491821,
+          "selected": [
+            "python"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une page web retourne une erreur 502 via le proxy",
+          "expected": "http",
+          "lexical": [
+            "http"
+          ],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.9999779462814331,
+          "selected": [
+            "http"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur affiche une erreur de confiance du certificat",
+          "expected": "http",
+          "lexical": [
+            "http"
+          ],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.9999856948852539,
+          "selected": [
+            "http"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux développeurs modifient le même fichier dans le dépôt",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9651455879211426,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment intégrer mes modifications dans la branche principale",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9999805688858032,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon assistant local reste longtemps à réfléchir",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9902763366699219,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment réduire la mémoire vidéo prise par mon modèle",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.5425890684127808,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche une recette de pâtes",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999958276748657,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne un nom à mon chat",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 1.0,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris une introduction pour mon rapport",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999796152114868,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "orion": {
+      "correct": 29,
+      "wrong": 3,
+      "count": 51,
+      "missed": 19,
+      "cases": [
+        {
+          "prompt": "Pourquoi les datagrammes ne sont pas retransmis automatiquement",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "monitor",
+          "deep_score": 0.9691048264503479,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le protocole de transport fiable maintient-il un état",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcp",
+          "deep_score": 0.9995495676994324,
+          "selected": [
+            "tcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le port de destination est inaccessible alors que la machine répond",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "nat",
+          "deep_score": 0.9792481660842896,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi un paquet SYN n'arrive pas au serveur",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.6651038527488708,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur ne transforme plus le nom du site en adresse",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.7420693039894104,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le résolveur renvoie un délai dépassé pour les noms externes",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.9999793767929077,
+          "selected": [
+            "dns"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux séparer les machines au niveau du switch",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.9985656142234802,
+          "selected": [
+            "vlan"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi les trames marquées et non marquées diffèrent",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.7188975214958191,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir 100 et 30 machines dans un bloc",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.9985901713371277,
+          "selected": [
+            "ipv4"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle adresse de début et de fin pour un préfixe",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.44815611839294434,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client ne reçoit aucune adresse dynamique",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.9999600648880005,
+          "selected": [
+            "dhcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "La réservation d'adresse automatique n'est plus honorée",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.996536135673523,
+          "selected": [
+            "dhcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment un paquet choisit le prochain équipement",
+          "expected": "route",
+          "lexical": [],
+          "linear": "route",
+          "deep_top1": "route",
+          "deep_score": 0.5482934713363647,
+          "selected": [
+            "route"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le chemin retour manque malgré le chemin aller",
+          "expected": "route",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 1.0,
+          "selected": [
+            "route"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment des centaines de postes partagent une IP Internet",
+          "expected": "nat",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.5467255711555481,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Transformer l'adresse de destination à l'entrée du pare-feu",
+          "expected": "nat",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "nat",
+          "deep_score": 0.9999957084655762,
+          "selected": [
+            "nat"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un processus géré par le système tombe immédiatement",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9875593781471252,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "L'unité ne parvient pas à démarrer au boot",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9998836517333984,
+          "selected": [
+            "linux"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon serveur n'a plus de place pour écrire",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.9854508638381958,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le volume de données n'apparaît plus dans le système de fichiers",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.999985933303833,
+          "selected": [
+            "disk"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donner un accès en lecture sans autoriser la modification sous Linux",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9971170425415039,
+          "selected": [
+            "permissions"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le propriétaire d'un fichier n'est pas le bon utilisateur",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": "permissions",
+          "deep_top1": "permissions",
+          "deep_score": 0.9988829493522644,
+          "selected": [
+            "permissions"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon accès shell distant échoue après changement de clé",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ssh",
+          "deep_score": 0.9999995231628418,
+          "selected": [
+            "ssh"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client refuse l'empreinte du serveur distant",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": "tcpdiag",
+          "deep_top1": "http",
+          "deep_score": 0.8098106384277344,
+          "selected": [
+            "tcpdiag"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Mon application isolée ne répond pas sur le port de la machine hôte",
+          "expected": "docker",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.7480980753898621,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le service fonctionne dans le conteneur mais pas depuis le navigateur",
+          "expected": "docker",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "docker",
+          "deep_score": 0.9999986886978149,
+          "selected": [
+            "docker"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents de mon application disparaissent après redéploiement",
+          "expected": "dockerdata",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.6635293960571289,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment conserver la base lorsque je remplace un conteneur",
+          "expected": "dockerdata",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.9999110698699951,
+          "selected": [
+            "docker"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Je veux inspecter un hyperviseur PVE",
+          "expected": "proxmox",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "monitor",
+          "deep_score": 0.9837552309036255,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une machine virtuelle ne démarre plus sur mon hôte Proxmox",
+          "expected": "proxmox",
+          "lexical": [
+            "proxmox"
+          ],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.9999992847442627,
+          "selected": [
+            "proxmox"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon ordinateur Windows ne parvient plus à rejoindre le domaine",
+          "expected": "ad",
+          "lexical": [],
+          "linear": "ad",
+          "deep_top1": "ad",
+          "deep_score": 0.8408490419387817,
+          "selected": [
+            "ad"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les postes ne parviennent plus à trouver le serveur d'annuaire",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ad",
+          "deep_score": 0.9171940088272095,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un réglage centralisé de l'entreprise ne s'applique plus aux PC",
+          "expected": "gpo",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "gpo",
+          "deep_score": 0.9999986886978149,
+          "selected": [
+            "gpo"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "L'héritage des politiques Windows est bloqué",
+          "expected": "gpo",
+          "lexical": [],
+          "linear": "gpo",
+          "deep_top1": "gpo",
+          "deep_score": 0.9999920129776001,
+          "selected": [
+            "gpo"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le lecteur réseau de Windows refuse la modification des fichiers",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9247222542762756,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois comparer deux niveaux d'autorisation sur un dossier partagé",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": "ntfs",
+          "deep_top1": "ntfs",
+          "deep_score": 0.9997255206108093,
+          "selected": [
+            "ntfs"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être alerté si un équipement devient indisponible",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.4576612114906311,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment suivre la charge des machines avec des graphiques",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.9157137274742126,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "L'entreprise doit pouvoir revenir à un état avant suppression",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "backup",
+          "deep_score": 0.9647629261016846,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Définir combien de données on accepte de perdre après incident",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "backup",
+          "deep_score": 0.9997628331184387,
+          "selected": [
+            "backup"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une fonction doit retourner un booléen valide",
+          "expected": "python",
+          "lexical": [],
+          "linear": "python",
+          "deep_top1": "python",
+          "deep_score": 1.0,
+          "selected": [
+            "python"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment éviter les erreurs dans un script de validation écrit en Python",
+          "expected": "python",
+          "lexical": [
+            "python"
+          ],
+          "linear": null,
+          "deep_top1": "python",
+          "deep_score": 0.9999967813491821,
+          "selected": [
+            "python"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une page web retourne une erreur 502 via le proxy",
+          "expected": "http",
+          "lexical": [
+            "http"
+          ],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.9999779462814331,
+          "selected": [
+            "http"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le navigateur affiche une erreur de confiance du certificat",
+          "expected": "http",
+          "lexical": [
+            "http"
+          ],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.9999856948852539,
+          "selected": [
+            "http"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux développeurs modifient le même fichier dans le dépôt",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9651455879211426,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment intégrer mes modifications dans la branche principale",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9999805688858032,
+          "selected": [
+            "git"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon assistant local reste longtemps à réfléchir",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9902763366699219,
+          "selected": [
+            "git"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Comment réduire la mémoire vidéo prise par mon modèle",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.5425890684127808,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche une recette de pâtes",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999958276748657,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne un nom à mon chat",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 1.0,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris une introduction pour mon rapport",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999796152114868,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    }
+  },
+  "test": {
+    "lexical": {
+      "correct": 5,
+      "wrong": 1,
+      "count": 52,
+      "missed": 46,
+      "cases": [
+        {
+          "prompt": "Pourquoi un flux d'octets assure l'ordre alors qu'un datagramme non",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.7584624290466309,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux comprendre les accusés de réception et la retransmission en couche transport",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcp",
+          "deep_score": 0.9185929298400879,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client atteint une machine mais son service réseau expire",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.9936561584472656,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur reçoit la tentative de connexion sans répondre au poste",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.9989652633666992,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je peux joindre les machines par adresse numérique mais pas par nom",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dhcp",
+          "deep_score": 0.7184661030769348,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les requêtes au serveur de noms expirent malgré la connectivité",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.9643629789352417,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux groupes de stations doivent être isolés sur le même commutateur",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.9999983310699463,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une liaison entre commutateurs doit transporter plusieurs segments logiques",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.9999998807907104,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un bloc /26 contient combien de postes utilisables",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.9996870756149292,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir les adresses d'une plage en morceaux de tailles différentes",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.9999998807907104,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le poste s'est auto-attribué une adresse locale faute de réponse",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.9964336156845093,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.9998235106468201,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le trafic part par la mauvaise interface pour atteindre un réseau distant",
+          "expected": "route",
+          "lexical": [],
+          "linear": "route",
+          "deep_top1": "route",
+          "deep_score": 0.9999170303344727,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment choisir entre deux itinéraires vers la même destination",
+          "expected": "route",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.999994158744812,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les adresses privées sont remplacées par une adresse publique à la sortie",
+          "expected": "nat",
+          "lexical": [],
+          "linear": "nat",
+          "deep_top1": "nat",
+          "deep_score": 0.9140766859054565,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment publier un service interne derrière une unique adresse publique",
+          "expected": "nat",
+          "lexical": [],
+          "linear": "nat",
+          "deep_top1": "nat",
+          "deep_score": 0.9955568909645081,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment trouver la raison d'un échec du démarrage d'un démon sur Debian",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9999953508377075,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le processus d'arrière-plan s'arrête dès son lancement sous Linux",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9999996423721313,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi un volume refuse les créations malgré des gigaoctets libres",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.9962385892868042,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le second disque n'est plus visible au chemin habituel",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.9999932050704956,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un utilisateur peut lire un document mais pas le modifier sur Linux",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": "permissions",
+          "deep_top1": "permissions",
+          "deep_score": 0.9996644258499146,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche à comprendre les trois groupes de bits de droits sur les fichiers",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": "ntfs",
+          "deep_top1": "permissions",
+          "deep_score": 0.979272186756134,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le terminal distant demande toujours un mot de passe malgré ma clé",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ssh",
+          "deep_score": 0.9999276399612427,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur d'administration distante rejette mon authentification par clé",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": "ssh",
+          "deep_top1": "ssh",
+          "deep_score": 0.9999988079071045,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte",
+          "expected": "docker",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "docker",
+          "deep_score": 0.9999934434890747,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment retrouver la correspondance des ports d'une application conteneurisée",
+          "expected": "docker",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "docker",
+          "deep_score": 0.9997817873954773,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux que les fichiers survivent à la reconstruction de mon image",
+          "expected": "dockerdata",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.7413689494132996,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Quel stockage utiliser pour garder les données d'une application isolée",
+          "expected": "dockerdata",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.5723507404327393,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment lister les invités de mon hyperviseur avec qm",
+          "expected": "proxmox",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.818852961063385,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le conteneur système de mon serveur de virtualisation refuse de démarrer",
+          "expected": "proxmox",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.9998001456260681,
+          "selected": [
+            "docker"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Une nouvelle machine ne peut pas intégrer l'annuaire de l'entreprise",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.8381751775741577,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les utilisateurs du domaine n'obtiennent plus leurs tickets d'authentification",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ad",
+          "deep_score": 0.7331864237785339,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment savoir quelle politique du domaine a configuré mon poste",
+          "expected": "gpo",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "gpo",
+          "deep_score": 0.9997552037239075,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle",
+          "expected": "gpo",
+          "lexical": [
+            "gpo"
+          ],
+          "linear": null,
+          "deep_top1": "gpo",
+          "deep_score": 0.9999996423721313,
+          "selected": [
+            "gpo"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ntfs",
+          "deep_score": 0.9909041523933411,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ntfs",
+          "deep_score": 0.9984765648841858,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Prévenir l'équipe quand un serveur ne répond plus",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dhcp",
+          "deep_score": 0.9703657627105713,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Collecter les valeurs de disponibilité et consommation des ressources en continu",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": "monitor",
+          "deep_top1": "monitor",
+          "deep_score": 0.754555344581604,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi doubler les disques ne protège pas contre une suppression accidentelle",
+          "expected": "backup",
+          "lexical": [],
+          "linear": "backup",
+          "deep_top1": "backup",
+          "deep_score": 0.9994914531707764,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Combien de temps peut-on tolérer avant de rétablir les applications",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "backup",
+          "deep_score": 0.757926344871521,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon programme doit traiter les exceptions sur les entrées invalides",
+          "expected": "python",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "python",
+          "deep_score": 0.9993211030960083,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment vérifier qu'une fonction renvoie le bon type de résultat",
+          "expected": "python",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "python",
+          "deep_score": 0.9999998807907104,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le site est accessible mais l'identité présentée au navigateur est invalide",
+          "expected": "http",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.7904247641563416,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon proxy web atteint mal le service derrière lui et retourne Bad Gateway",
+          "expected": "http",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.9411414265632629,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon historique de versions a divergé de celui du serveur",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9612954258918762,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux proposer mes changements sans écraser le travail des autres développeurs",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9998447895050049,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux accélérer la génération de texte sur ma carte graphique",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.5523512363433838,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi charger un modèle réduit la mémoire graphique disponible",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.998323380947113,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Raconte une histoire courte sur un dragon",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 1.0,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis bonjour en espagnol",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999978542327881,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Aide moi à faire une addition",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9992758631706238,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle musique écouter",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999997615814209,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "nova": {
+      "correct": 14,
+      "wrong": 2,
+      "count": 52,
+      "missed": 36,
+      "cases": [
+        {
+          "prompt": "Pourquoi un flux d'octets assure l'ordre alors qu'un datagramme non",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.7584624290466309,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux comprendre les accusés de réception et la retransmission en couche transport",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcp",
+          "deep_score": 0.9185929298400879,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client atteint une machine mais son service réseau expire",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.9936561584472656,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur reçoit la tentative de connexion sans répondre au poste",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.9989652633666992,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je peux joindre les machines par adresse numérique mais pas par nom",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dhcp",
+          "deep_score": 0.7184661030769348,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les requêtes au serveur de noms expirent malgré la connectivité",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.9643629789352417,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux groupes de stations doivent être isolés sur le même commutateur",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.9999983310699463,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Une liaison entre commutateurs doit transporter plusieurs segments logiques",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.9999998807907104,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un bloc /26 contient combien de postes utilisables",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.9996870756149292,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir les adresses d'une plage en morceaux de tailles différentes",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.9999998807907104,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le poste s'est auto-attribué une adresse locale faute de réponse",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.9964336156845093,
+          "selected": [
+            "dhcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.9998235106468201,
+          "selected": [
+            "dhcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le trafic part par la mauvaise interface pour atteindre un réseau distant",
+          "expected": "route",
+          "lexical": [],
+          "linear": "route",
+          "deep_top1": "route",
+          "deep_score": 0.9999170303344727,
+          "selected": [
+            "route"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment choisir entre deux itinéraires vers la même destination",
+          "expected": "route",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.999994158744812,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les adresses privées sont remplacées par une adresse publique à la sortie",
+          "expected": "nat",
+          "lexical": [],
+          "linear": "nat",
+          "deep_top1": "nat",
+          "deep_score": 0.9140766859054565,
+          "selected": [
+            "nat"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment publier un service interne derrière une unique adresse publique",
+          "expected": "nat",
+          "lexical": [],
+          "linear": "nat",
+          "deep_top1": "nat",
+          "deep_score": 0.9955568909645081,
+          "selected": [
+            "nat"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment trouver la raison d'un échec du démarrage d'un démon sur Debian",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9999953508377075,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le processus d'arrière-plan s'arrête dès son lancement sous Linux",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9999996423721313,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi un volume refuse les créations malgré des gigaoctets libres",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.9962385892868042,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le second disque n'est plus visible au chemin habituel",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.9999932050704956,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un utilisateur peut lire un document mais pas le modifier sur Linux",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": "permissions",
+          "deep_top1": "permissions",
+          "deep_score": 0.9996644258499146,
+          "selected": [
+            "permissions"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche à comprendre les trois groupes de bits de droits sur les fichiers",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": "ntfs",
+          "deep_top1": "permissions",
+          "deep_score": 0.979272186756134,
+          "selected": [
+            "ntfs"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Le terminal distant demande toujours un mot de passe malgré ma clé",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ssh",
+          "deep_score": 0.9999276399612427,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur d'administration distante rejette mon authentification par clé",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": "ssh",
+          "deep_top1": "ssh",
+          "deep_score": 0.9999988079071045,
+          "selected": [
+            "ssh"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte",
+          "expected": "docker",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "docker",
+          "deep_score": 0.9999934434890747,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment retrouver la correspondance des ports d'une application conteneurisée",
+          "expected": "docker",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "docker",
+          "deep_score": 0.9997817873954773,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux que les fichiers survivent à la reconstruction de mon image",
+          "expected": "dockerdata",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.7413689494132996,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Quel stockage utiliser pour garder les données d'une application isolée",
+          "expected": "dockerdata",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.5723507404327393,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment lister les invités de mon hyperviseur avec qm",
+          "expected": "proxmox",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.818852961063385,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le conteneur système de mon serveur de virtualisation refuse de démarrer",
+          "expected": "proxmox",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.9998001456260681,
+          "selected": [
+            "docker"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Une nouvelle machine ne peut pas intégrer l'annuaire de l'entreprise",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.8381751775741577,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les utilisateurs du domaine n'obtiennent plus leurs tickets d'authentification",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ad",
+          "deep_score": 0.7331864237785339,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment savoir quelle politique du domaine a configuré mon poste",
+          "expected": "gpo",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "gpo",
+          "deep_score": 0.9997552037239075,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle",
+          "expected": "gpo",
+          "lexical": [
+            "gpo"
+          ],
+          "linear": null,
+          "deep_top1": "gpo",
+          "deep_score": 0.9999996423721313,
+          "selected": [
+            "gpo"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ntfs",
+          "deep_score": 0.9909041523933411,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ntfs",
+          "deep_score": 0.9984765648841858,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Prévenir l'équipe quand un serveur ne répond plus",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dhcp",
+          "deep_score": 0.9703657627105713,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Collecter les valeurs de disponibilité et consommation des ressources en continu",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": "monitor",
+          "deep_top1": "monitor",
+          "deep_score": 0.754555344581604,
+          "selected": [
+            "monitor"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi doubler les disques ne protège pas contre une suppression accidentelle",
+          "expected": "backup",
+          "lexical": [],
+          "linear": "backup",
+          "deep_top1": "backup",
+          "deep_score": 0.9994914531707764,
+          "selected": [
+            "backup"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Combien de temps peut-on tolérer avant de rétablir les applications",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "backup",
+          "deep_score": 0.757926344871521,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon programme doit traiter les exceptions sur les entrées invalides",
+          "expected": "python",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "python",
+          "deep_score": 0.9993211030960083,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment vérifier qu'une fonction renvoie le bon type de résultat",
+          "expected": "python",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "python",
+          "deep_score": 0.9999998807907104,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le site est accessible mais l'identité présentée au navigateur est invalide",
+          "expected": "http",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.7904247641563416,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon proxy web atteint mal le service derrière lui et retourne Bad Gateway",
+          "expected": "http",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.9411414265632629,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon historique de versions a divergé de celui du serveur",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9612954258918762,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux proposer mes changements sans écraser le travail des autres développeurs",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9998447895050049,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux accélérer la génération de texte sur ma carte graphique",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.5523512363433838,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi charger un modèle réduit la mémoire graphique disponible",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.998323380947113,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Raconte une histoire courte sur un dragon",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 1.0,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis bonjour en espagnol",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999978542327881,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Aide moi à faire une addition",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9992758631706238,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle musique écouter",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999997615814209,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "orion": {
+      "correct": 34,
+      "wrong": 3,
+      "count": 52,
+      "missed": 15,
+      "cases": [
+        {
+          "prompt": "Pourquoi un flux d'octets assure l'ordre alors qu'un datagramme non",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.7584624290466309,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux comprendre les accusés de réception et la retransmission en couche transport",
+          "expected": "tcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcp",
+          "deep_score": 0.9185929298400879,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le client atteint une machine mais son service réseau expire",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.9936561584472656,
+          "selected": [
+            "tcpdiag"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur reçoit la tentative de connexion sans répondre au poste",
+          "expected": "tcpdiag",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.9989652633666992,
+          "selected": [
+            "tcpdiag"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je peux joindre les machines par adresse numérique mais pas par nom",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dhcp",
+          "deep_score": 0.7184661030769348,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les requêtes au serveur de noms expirent malgré la connectivité",
+          "expected": "dns",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.9643629789352417,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Deux groupes de stations doivent être isolés sur le même commutateur",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.9999983310699463,
+          "selected": [
+            "vlan"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Une liaison entre commutateurs doit transporter plusieurs segments logiques",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.9999998807907104,
+          "selected": [
+            "vlan"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un bloc /26 contient combien de postes utilisables",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.9996870756149292,
+          "selected": [
+            "ipv4"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je dois répartir les adresses d'une plage en morceaux de tailles différentes",
+          "expected": "ipv4",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ipv4",
+          "deep_score": 0.9999998807907104,
+          "selected": [
+            "ipv4"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le poste s'est auto-attribué une adresse locale faute de réponse",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.9964336156845093,
+          "selected": [
+            "dhcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": "dhcp",
+          "deep_top1": "dhcp",
+          "deep_score": 0.9998235106468201,
+          "selected": [
+            "dhcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le trafic part par la mauvaise interface pour atteindre un réseau distant",
+          "expected": "route",
+          "lexical": [],
+          "linear": "route",
+          "deep_top1": "route",
+          "deep_score": 0.9999170303344727,
+          "selected": [
+            "route"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment choisir entre deux itinéraires vers la même destination",
+          "expected": "route",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.999994158744812,
+          "selected": [
+            "route"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les adresses privées sont remplacées par une adresse publique à la sortie",
+          "expected": "nat",
+          "lexical": [],
+          "linear": "nat",
+          "deep_top1": "nat",
+          "deep_score": 0.9140766859054565,
+          "selected": [
+            "nat"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment publier un service interne derrière une unique adresse publique",
+          "expected": "nat",
+          "lexical": [],
+          "linear": "nat",
+          "deep_top1": "nat",
+          "deep_score": 0.9955568909645081,
+          "selected": [
+            "nat"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment trouver la raison d'un échec du démarrage d'un démon sur Debian",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9999953508377075,
+          "selected": [
+            "linux"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le processus d'arrière-plan s'arrête dès son lancement sous Linux",
+          "expected": "linux",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.9999996423721313,
+          "selected": [
+            "linux"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi un volume refuse les créations malgré des gigaoctets libres",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.9962385892868042,
+          "selected": [
+            "disk"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le second disque n'est plus visible au chemin habituel",
+          "expected": "disk",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "route",
+          "deep_score": 0.9999932050704956,
+          "selected": [
+            "route"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Un utilisateur peut lire un document mais pas le modifier sur Linux",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": "permissions",
+          "deep_top1": "permissions",
+          "deep_score": 0.9996644258499146,
+          "selected": [
+            "permissions"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je cherche à comprendre les trois groupes de bits de droits sur les fichiers",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": "ntfs",
+          "deep_top1": "permissions",
+          "deep_score": 0.979272186756134,
+          "selected": [
+            "ntfs"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Le terminal distant demande toujours un mot de passe malgré ma clé",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ssh",
+          "deep_score": 0.9999276399612427,
+          "selected": [
+            "ssh"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le serveur d'administration distante rejette mon authentification par clé",
+          "expected": "ssh",
+          "lexical": [],
+          "linear": "ssh",
+          "deep_top1": "ssh",
+          "deep_score": 0.9999988079071045,
+          "selected": [
+            "ssh"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte",
+          "expected": "docker",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "docker",
+          "deep_score": 0.9999934434890747,
+          "selected": [
+            "docker"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment retrouver la correspondance des ports d'une application conteneurisée",
+          "expected": "docker",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "docker",
+          "deep_score": 0.9997817873954773,
+          "selected": [
+            "docker"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux que les fichiers survivent à la reconstruction de mon image",
+          "expected": "dockerdata",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.7413689494132996,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Quel stockage utiliser pour garder les données d'une application isolée",
+          "expected": "dockerdata",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.5723507404327393,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment lister les invités de mon hyperviseur avec qm",
+          "expected": "proxmox",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.818852961063385,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le conteneur système de mon serveur de virtualisation refuse de démarrer",
+          "expected": "proxmox",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "proxmox",
+          "deep_score": 0.9998001456260681,
+          "selected": [
+            "docker"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Une nouvelle machine ne peut pas intégrer l'annuaire de l'entreprise",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "linux",
+          "deep_score": 0.8381751775741577,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les utilisateurs du domaine n'obtiennent plus leurs tickets d'authentification",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ad",
+          "deep_score": 0.7331864237785339,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment savoir quelle politique du domaine a configuré mon poste",
+          "expected": "gpo",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "gpo",
+          "deep_score": 0.9997552037239075,
+          "selected": [
+            "gpo"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle",
+          "expected": "gpo",
+          "lexical": [
+            "gpo"
+          ],
+          "linear": null,
+          "deep_top1": "gpo",
+          "deep_score": 0.9999996423721313,
+          "selected": [
+            "gpo"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ntfs",
+          "deep_score": 0.9909041523933411,
+          "selected": [
+            "ntfs"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ntfs",
+          "deep_score": 0.9984765648841858,
+          "selected": [
+            "ntfs"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Prévenir l'équipe quand un serveur ne répond plus",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dhcp",
+          "deep_score": 0.9703657627105713,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Collecter les valeurs de disponibilité et consommation des ressources en continu",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": "monitor",
+          "deep_top1": "monitor",
+          "deep_score": 0.754555344581604,
+          "selected": [
+            "monitor"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi doubler les disques ne protège pas contre une suppression accidentelle",
+          "expected": "backup",
+          "lexical": [],
+          "linear": "backup",
+          "deep_top1": "backup",
+          "deep_score": 0.9994914531707764,
+          "selected": [
+            "backup"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Combien de temps peut-on tolérer avant de rétablir les applications",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "backup",
+          "deep_score": 0.757926344871521,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon programme doit traiter les exceptions sur les entrées invalides",
+          "expected": "python",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "python",
+          "deep_score": 0.9993211030960083,
+          "selected": [
+            "python"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Comment vérifier qu'une fonction renvoie le bon type de résultat",
+          "expected": "python",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "python",
+          "deep_score": 0.9999998807907104,
+          "selected": [
+            "python"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Le site est accessible mais l'identité présentée au navigateur est invalide",
+          "expected": "http",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.7904247641563416,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon proxy web atteint mal le service derrière lui et retourne Bad Gateway",
+          "expected": "http",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "http",
+          "deep_score": 0.9411414265632629,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon historique de versions a divergé de celui du serveur",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9612954258918762,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux proposer mes changements sans écraser le travail des autres développeurs",
+          "expected": "git",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "git",
+          "deep_score": 0.9998447895050049,
+          "selected": [
+            "git"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux accélérer la génération de texte sur ma carte graphique",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.5523512363433838,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Pourquoi charger un modèle réduit la mémoire graphique disponible",
+          "expected": "llm",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.998323380947113,
+          "selected": [
+            "llm"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Raconte une histoire courte sur un dragon",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 1.0,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Traduis bonjour en espagnol",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999978542327881,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Aide moi à faire une addition",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9992758631706238,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Quelle musique écouter",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999997615814209,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    }
+  },
+  "field": {
+    "lexical": {
+      "correct": 7,
+      "wrong": 1,
+      "count": 16,
+      "missed": 8,
+      "cases": [
+        {
+          "prompt": "Au démarrage, mon poste ne récupère pas ses paramètres d'adressage alors que le voisin fonctionne. Quels contrôles effectuer avant toute modification ?",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dhcp",
+          "deep_score": 0.9190402626991272,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents se retrouvent effacés sur chacun des deux disques du miroir. Quelle architecture aurait permis de les récupérer ?",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.7643793821334839,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le portable d'un salarié ne parvient pas à localiser l'annuaire de son entreprise alors que sa connexion Internet fonctionne. Explique comment contrôler la découverte.",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ad",
+          "deep_score": 0.7345544099807739,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Sous Windows, Julie a accès au répertoire partagé mais l'enregistrement d'un fichier est refusé. Que faut-il comparer ?",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ntfs",
+          "deep_score": 0.8280918598175049,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je souhaite que les PC d'administration et les terminaux invités utilisent le même switch physique sans communiquer directement.",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.993985116481781,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un poste atteint un serveur avec ICMP mais son port TCP 8443 expire. Quels tests effectuer sur les deux machines ?",
+          "expected": "tcpdiag",
+          "lexical": [
+            "tcpdiag",
+            "tcp"
+          ],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.9886866807937622,
+          "selected": [
+            "tcpdiag",
+            "tcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les noms internes ne sont plus résolus par le serveur DNS alors que le ping vers ce serveur fonctionne.",
+          "expected": "dns",
+          "lexical": [
+            "dns"
+          ],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.9999504089355469,
+          "selected": [
+            "dns"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mes données ne survivent pas au renouvellement du conteneur. Je veux conserver la base sur le stockage local.",
+          "expected": "dockerdata",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.9999979734420776,
+          "selected": [
+            "docker"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Sur Linux je veux donner à un groupe la lecture d'un fichier, mais interdire l'écriture. Explique comment lire les droits.",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9976504445075989,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon dépôt local et la branche distante ont divergé. Comment inspecter les modifications avant d'intégrer ?",
+          "expected": "git",
+          "lexical": [],
+          "linear": "git",
+          "deep_top1": "git",
+          "deep_score": 0.9999995231628418,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être informé si la mémoire ou le stockage de mes machines dépasse un seuil pendant cinq minutes.",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.8392744064331055,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon modèle Ollama local génère 110 tokens/s; comment vérifier si ma carte graphique travaille ?",
+          "expected": "llm",
+          "lexical": [
+            "llm"
+          ],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.9996167421340942,
+          "selected": [
+            "llm"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris un quatrain sur la campagne aveyronnaise.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999995231628418,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne trois idées de repas pour samedi.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999992847442627,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Calcule 3 fois 14 euros puis retire vingt pour cent.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9987496137619019,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Rédige un message court pour remercier un recruteur.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999996423721313,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "nova": {
+      "correct": 8,
+      "wrong": 1,
+      "count": 16,
+      "missed": 7,
+      "cases": [
+        {
+          "prompt": "Au démarrage, mon poste ne récupère pas ses paramètres d'adressage alors que le voisin fonctionne. Quels contrôles effectuer avant toute modification ?",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dhcp",
+          "deep_score": 0.9190402626991272,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents se retrouvent effacés sur chacun des deux disques du miroir. Quelle architecture aurait permis de les récupérer ?",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.7643793821334839,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le portable d'un salarié ne parvient pas à localiser l'annuaire de son entreprise alors que sa connexion Internet fonctionne. Explique comment contrôler la découverte.",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ad",
+          "deep_score": 0.7345544099807739,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Sous Windows, Julie a accès au répertoire partagé mais l'enregistrement d'un fichier est refusé. Que faut-il comparer ?",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ntfs",
+          "deep_score": 0.8280918598175049,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je souhaite que les PC d'administration et les terminaux invités utilisent le même switch physique sans communiquer directement.",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.993985116481781,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Un poste atteint un serveur avec ICMP mais son port TCP 8443 expire. Quels tests effectuer sur les deux machines ?",
+          "expected": "tcpdiag",
+          "lexical": [
+            "tcpdiag",
+            "tcp"
+          ],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.9886866807937622,
+          "selected": [
+            "tcpdiag",
+            "tcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les noms internes ne sont plus résolus par le serveur DNS alors que le ping vers ce serveur fonctionne.",
+          "expected": "dns",
+          "lexical": [
+            "dns"
+          ],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.9999504089355469,
+          "selected": [
+            "dns"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mes données ne survivent pas au renouvellement du conteneur. Je veux conserver la base sur le stockage local.",
+          "expected": "dockerdata",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.9999979734420776,
+          "selected": [
+            "docker"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Sur Linux je veux donner à un groupe la lecture d'un fichier, mais interdire l'écriture. Explique comment lire les droits.",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9976504445075989,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon dépôt local et la branche distante ont divergé. Comment inspecter les modifications avant d'intégrer ?",
+          "expected": "git",
+          "lexical": [],
+          "linear": "git",
+          "deep_top1": "git",
+          "deep_score": 0.9999995231628418,
+          "selected": [
+            "git"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être informé si la mémoire ou le stockage de mes machines dépasse un seuil pendant cinq minutes.",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.8392744064331055,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon modèle Ollama local génère 110 tokens/s; comment vérifier si ma carte graphique travaille ?",
+          "expected": "llm",
+          "lexical": [
+            "llm"
+          ],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.9996167421340942,
+          "selected": [
+            "llm"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris un quatrain sur la campagne aveyronnaise.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999995231628418,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne trois idées de repas pour samedi.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999992847442627,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Calcule 3 fois 14 euros puis retire vingt pour cent.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9987496137619019,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Rédige un message court pour remercier un recruteur.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999996423721313,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    },
+    "orion": {
+      "correct": 10,
+      "wrong": 1,
+      "count": 16,
+      "missed": 5,
+      "cases": [
+        {
+          "prompt": "Au démarrage, mon poste ne récupère pas ses paramètres d'adressage alors que le voisin fonctionne. Quels contrôles effectuer avant toute modification ?",
+          "expected": "dhcp",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dhcp",
+          "deep_score": 0.9190402626991272,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Les documents se retrouvent effacés sur chacun des deux disques du miroir. Quelle architecture aurait permis de les récupérer ?",
+          "expected": "backup",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.7643793821334839,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Le portable d'un salarié ne parvient pas à localiser l'annuaire de son entreprise alors que sa connexion Internet fonctionne. Explique comment contrôler la découverte.",
+          "expected": "ad",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ad",
+          "deep_score": 0.7345544099807739,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Sous Windows, Julie a accès au répertoire partagé mais l'enregistrement d'un fichier est refusé. Que faut-il comparer ?",
+          "expected": "ntfs",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "ntfs",
+          "deep_score": 0.8280918598175049,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Je souhaite que les PC d'administration et les terminaux invités utilisent le même switch physique sans communiquer directement.",
+          "expected": "vlan",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "vlan",
+          "deep_score": 0.993985116481781,
+          "selected": [
+            "vlan"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Un poste atteint un serveur avec ICMP mais son port TCP 8443 expire. Quels tests effectuer sur les deux machines ?",
+          "expected": "tcpdiag",
+          "lexical": [
+            "tcpdiag",
+            "tcp"
+          ],
+          "linear": null,
+          "deep_top1": "tcpdiag",
+          "deep_score": 0.9886866807937622,
+          "selected": [
+            "tcpdiag",
+            "tcp"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Les noms internes ne sont plus résolus par le serveur DNS alors que le ping vers ce serveur fonctionne.",
+          "expected": "dns",
+          "lexical": [
+            "dns"
+          ],
+          "linear": null,
+          "deep_top1": "dns",
+          "deep_score": 0.9999504089355469,
+          "selected": [
+            "dns"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mes données ne survivent pas au renouvellement du conteneur. Je veux conserver la base sur le stockage local.",
+          "expected": "dockerdata",
+          "lexical": [
+            "docker"
+          ],
+          "linear": null,
+          "deep_top1": "dockerdata",
+          "deep_score": 0.9999979734420776,
+          "selected": [
+            "docker"
+          ],
+          "correct": false,
+          "wrong": true
+        },
+        {
+          "prompt": "Sur Linux je veux donner à un groupe la lecture d'un fichier, mais interdire l'écriture. Explique comment lire les droits.",
+          "expected": "permissions",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "permissions",
+          "deep_score": 0.9976504445075989,
+          "selected": [
+            "permissions"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon dépôt local et la branche distante ont divergé. Comment inspecter les modifications avant d'intégrer ?",
+          "expected": "git",
+          "lexical": [],
+          "linear": "git",
+          "deep_top1": "git",
+          "deep_score": 0.9999995231628418,
+          "selected": [
+            "git"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Je veux être informé si la mémoire ou le stockage de mes machines dépasse un seuil pendant cinq minutes.",
+          "expected": "monitor",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "disk",
+          "deep_score": 0.8392744064331055,
+          "selected": [],
+          "correct": false,
+          "wrong": false
+        },
+        {
+          "prompt": "Mon modèle Ollama local génère 110 tokens/s; comment vérifier si ma carte graphique travaille ?",
+          "expected": "llm",
+          "lexical": [
+            "llm"
+          ],
+          "linear": null,
+          "deep_top1": "llm",
+          "deep_score": 0.9996167421340942,
+          "selected": [
+            "llm"
+          ],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Écris un quatrain sur la campagne aveyronnaise.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999995231628418,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Donne trois idées de repas pour samedi.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999992847442627,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Calcule 3 fois 14 euros puis retire vingt pour cent.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9987496137619019,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        },
+        {
+          "prompt": "Rédige un message court pour remercier un recruteur.",
+          "expected": "other",
+          "lexical": [],
+          "linear": null,
+          "deep_top1": "other",
+          "deep_score": 0.9999996423721313,
+          "selected": [],
+          "correct": true,
+          "wrong": false
+        }
+      ]
+    }
+  }
+}

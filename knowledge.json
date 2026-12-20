@@ -1,0 +1,597 @@
+[
+  {
+    "id": "tcp",
+    "title": "TCP, UDP et établissement de connexion",
+    "keys": [
+      "tcp",
+      "udp",
+      "handshake",
+      "syn ack",
+      "syn-ack"
+    ],
+    "anchors": [
+      "tcp",
+      "udp",
+      "handshake",
+      "syn-ack"
+    ],
+    "facts": [
+      "TCP fournit un flux ordonné et fiable avec retransmissions; UDP transporte des datagrammes sans garantie de livraison ni d'ordre.",
+      "Une connexion TCP classique utilise SYN, SYN-ACK, ACK. Un SYN absent de la capture serveur ne prouve pas qu'il n'a jamais été émis par le client.",
+      "Un RST signifie un rejet actif, pas nécessairement un pare-feu. Une connexion TCP établie ne valide pas TLS ou HTTP."
+    ],
+    "source": "https://www.rfc-editor.org/rfc/rfc9293"
+  },
+  {
+    "id": "tcpdiag",
+    "title": "Diagnostic TCP Windows / Linux",
+    "keys": [
+      "port tcp",
+      "test-netconnection",
+      "tcpdump",
+      "timeout",
+      "socket",
+      "port 443",
+      "port 8443",
+      "connexion tcp"
+    ],
+    "anchors": [
+      "port tcp",
+      "test-netconnection",
+      "tcpdump",
+      "connexion tcp"
+    ],
+    "facts": [
+      "Windows: Test-NetConnection ADRESSE -Port PORT; interpréter TcpTestSucceeded, SourceAddress, RemoteAddress. Ping est ICMP, pas un test de service TCP.",
+      "Linux serveur: sudo ss -lntp 'sport = :PORT' inclut les écoutes wildcard. sudo timeout 20s tcpdump -ni any 'tcp port PORT' (tcpdump installé). Remplacer PORT et ADRESSE; comparer le client en panne et le client autorisé.",
+      "Ne pas ouvrir globalement un port. Identifier le point de filtrage et restreindre le flux à la source autorisée, la destination et le port. Vérifier la connexion réelle et les autres restrictions."
+    ],
+    "source": "https://learn.microsoft.com/en-us/powershell/module/nettcpip/test-netconnection"
+  },
+  {
+    "id": "dns",
+    "title": "DNS récursif et diagnostic",
+    "keys": [
+      "dns",
+      "nslookup",
+      "resolve-dnsname",
+      "resolution",
+      "nom de domaine",
+      "redirecteur"
+    ],
+    "anchors": [
+      "dns",
+      "nslookup",
+      "resolve-dnsname"
+    ],
+    "facts": [
+      "DNS résout notamment les noms en IP. Un cache ou serveur récursif n'a pas besoin d'une zone locale pour chaque site externe. Timeout, NXDOMAIN et SERVFAIL sont distincts.",
+      "Windows: ipconfig /all; Get-DnsClientServerAddress; Resolve-DnsName -Name NOM -Server DNS_IP -DnsOnly; nslookup NOM DNS_IP. Sur serveur DNS Windows: Get-Service DNS, Get-DnsServerForwarder si module DnsServer installé.",
+      "DNS utilise UDP et TCP 53; Test-NetConnection sur 53 ne vérifie que TCP. Un ping DNS OK n'atteste pas du service. En AD, conserver le résolveur interne autorisé; vérifier récursion et redirecteurs."
+    ],
+    "source": "https://learn.microsoft.com/windows-server/networking/dns/troubleshoot/troubleshoot-dns-server"
+  },
+  {
+    "id": "vlan",
+    "title": "VLAN, trunk et routage inter-VLAN",
+    "keys": [
+      "vlan",
+      "trunk",
+      "access",
+      "802.1q",
+      "inter-vlan"
+    ],
+    "anchors": [
+      "vlan",
+      "trunk",
+      "802.1q"
+    ],
+    "facts": [
+      "Un VLAN sépare les domaines de broadcast de couche 2. Un port access transporte généralement un seul VLAN non tagué; un trunk 802.1Q transporte plusieurs VLANs, avec éventuel VLAN natif non tagué.",
+      "Entre VLANs, un équipement L3 route les paquets; la politique de filtrage est distincte du routage. Une passerelle par défaut peut suffire au client; pas de NAT requis entre réseaux privés routés.",
+      "Contrôler le VLAN access, le trunk, les interfaces L3, la table de routage et les règles étatful. Autoriser seulement les flux métier nécessaires."
+    ],
+    "source": ""
+  },
+  {
+    "id": "ipv4",
+    "title": "IPv4, masques et VLSM",
+    "keys": [
+      "cidr",
+      "vlsm",
+      "masque",
+      "broadcast",
+      "sous-reseau",
+      "hotes"
+    ],
+    "anchors": [
+      "cidr",
+      "vlsm",
+      "masque",
+      "broadcast",
+      "sous-reseau"
+    ],
+    "facts": [
+      "IPv4 = 32 bits. Pour /p, taille totale 2^(32-p); en sous-réseau usuel /0 à /30, hôtes utilisables = taille - 2.",
+      "/31 est utilisable avec deux adresses sur un lien point-à-point; /32 représente une seule adresse. Les résultats d'ipaddress sont calculables sans estimer.",
+      "VLSM: classer les besoins du plus grand au plus petit, choisir une puissance de deux >= besoins+2, respecter l'alignement, puis allouer après le bloc précédent. Les adresses libres sont normales."
+    ],
+    "source": "https://docs.python.org/3/library/ipaddress.html"
+  },
+  {
+    "id": "dhcp",
+    "title": "DHCP IPv4, relais et APIPA",
+    "keys": [
+      "dhcp",
+      "dora",
+      "169.254",
+      "bail",
+      "relais dhcp",
+      "apipa"
+    ],
+    "anchors": [
+      "dhcp",
+      "dora",
+      "169.254",
+      "apipa"
+    ],
+    "facts": [
+      "DORA: Discover, Offer, Request, ACK. DHCPv4 utilise UDP 67 côté serveur et 68 côté client. Le relais transmet entre sous-réseaux; un broadcast ne franchit pas un routeur par défaut.",
+      "Une adresse 169.254.x.x est un indice d'auto-configuration link-local, pas la preuve du problème précis.",
+      "Contrôler VLAN du client, état et plage de l'étendue, relais, journaux et capture DHCP. Windows: ipconfig /all; renouveler seulement au moment approprié, cela peut interrompre l'accès."
+    ],
+    "source": ""
+  },
+  {
+    "id": "route",
+    "title": "Routage et retour des paquets",
+    "keys": [
+      "routage",
+      "route",
+      "passerelle",
+      "next hop",
+      "route statique",
+      "asymetrique"
+    ],
+    "anchors": [
+      "routage",
+      "passerelle",
+      "route statique",
+      "next hop"
+    ],
+    "facts": [
+      "Le routage suit le préfixe correspondant le plus long; une route par défaut couvre les destinations sans route plus spécifique. Le trajet retour doit être valide.",
+      "Linux: ip -br a; ip route; ip route get ADRESSE. Windows: ipconfig /all; route print; Get-NetRoute (DestinationPrefix, NextHop).",
+      "Un timeout peut venir du routage, du filtrage ou du serveur; traceroute peut être incomplet si ICMP est filtré. Ne pas ajouter de route avant de localiser l'écart."
+    ],
+    "source": "https://man7.org/linux/man-pages/man8/ip.8.html"
+  },
+  {
+    "id": "nat",
+    "title": "NAT et filtrage",
+    "keys": [
+      "nat",
+      "snat",
+      "dnat",
+      "masquerade",
+      "pat"
+    ],
+    "anchors": [
+      "nat",
+      "snat",
+      "dnat",
+      "masquerade",
+      "pat"
+    ],
+    "facts": [
+      "SNAT modifie l'adresse source; DNAT modifie la destination. PAT peut traduire des ports. NAT n'est pas une règle d'autorisation en soi.",
+      "Un pare-feu étatful suit les connexions et leur retour. Ne pas confondre NAT, routage et ACL.",
+      "Diagnostiquer avec les interfaces, la table de routage, les compteurs des règles et les captures de part et d'autre."
+    ],
+    "source": ""
+  },
+  {
+    "id": "linux",
+    "title": "Linux, services et journaux",
+    "keys": [
+      "systemctl",
+      "journalctl",
+      "service",
+      "debian",
+      "fedora",
+      "unit",
+      "daemon"
+    ],
+    "anchors": [
+      "systemctl",
+      "journalctl",
+      "daemon",
+      "service systemd"
+    ],
+    "facts": [
+      "Sur un système systemd: systemctl status NOM.service; journalctl -u NOM.service --no-pager -n 50. Remplacer NOM par l'unité réelle; systemctl list-units --type=service.",
+      "Vérifier processus, configuration et écoute avec ss -lntup. sudo peut être nécessaire pour voir les processus. Un service actif ne prouve pas la disponibilité applicative.",
+      "Avant redémarrage, lire les logs et tester la configuration avec l'outil propre au service. Ne pas supposer que toutes les distributions utilisent le même nom d'unité."
+    ],
+    "source": "https://man7.org/linux/man-pages/man1/journalctl.1.html"
+  },
+  {
+    "id": "disk",
+    "title": "Disques, systèmes de fichiers et montage Linux",
+    "keys": [
+      "disque",
+      "partition",
+      "filesystem",
+      "montage",
+      "df",
+      "lsblk",
+      "inode",
+      "espace disque"
+    ],
+    "anchors": [
+      "lsblk",
+      "filesystem",
+      "inode",
+      "espace disque",
+      "partition",
+      "montage"
+    ],
+    "facts": [
+      "lsblk -f identifie périphériques et systèmes de fichiers; df -hT indique l'espace des systèmes montés; df -i vérifie les inodes; findmnt montre les montages.",
+      "Un disque, une partition, un volume logique et un système de fichiers sont des couches distinctes. Les tailles brutes ne sont pas synonymes d'espace disponible.",
+      "Ne pas formater ni supprimer des données pour diagnostiquer; identifier le volume, vérifier sauvegarde et conséquences avant modification."
+    ],
+    "source": "https://man7.org/linux/man-pages/man8/lsblk.8.html"
+  },
+  {
+    "id": "permissions",
+    "title": "Droits Linux et propriétaire",
+    "keys": [
+      "chmod",
+      "chown",
+      "permissions linux",
+      "permission denied",
+      "umask",
+      "droits linux"
+    ],
+    "anchors": [
+      "chmod",
+      "chown",
+      "permissions linux",
+      "permission denied",
+      "umask",
+      "droits linux"
+    ],
+    "facts": [
+      "Les bits rwx s'appliquent au propriétaire, au groupe et aux autres. Le droit x sur un répertoire permet la traversée. ls -ld CHEMIN; id; namei -l CHEMIN.",
+      "644 = rw-r--r--; 755 = rwxr-xr-x; 777 autorise écriture à tous et n'est pas une solution générale.",
+      "Vérifier propriétaire, appartenance au groupe, ACL et éventuel SELinux/AppArmor avant correction minimale. Ne pas désactiver les protections pour contourner une erreur."
+    ],
+    "source": ""
+  },
+  {
+    "id": "ssh",
+    "title": "SSH : connexion et diagnostic",
+    "keys": [
+      "ssh",
+      "sshd",
+      "port 22",
+      "cle publique",
+      "known_hosts"
+    ],
+    "anchors": [
+      "ssh",
+      "sshd",
+      "known_hosts"
+    ],
+    "facts": [
+      "ssh -v UTILISATEUR@HOTE aide à localiser l'étape de connexion. Sur serveur, vérifier ss -lntp, logs de l'unité réelle et configuration sshd -t (droits nécessaires).",
+      "Sur Debian le service peut s'appeler ssh; sur Fedora souvent sshd. Vérifier avant modification. Ne pas ignorer une alerte de clé d'hôte sans vérifier son empreinte par un canal fiable.",
+      "Timeout TCP, refus de connexion et refus d'authentification représentent des étapes différentes. Conserver un accès de secours avant de modifier le serveur SSH."
+    ],
+    "source": ""
+  },
+  {
+    "id": "docker",
+    "title": "Docker : ports et conteneurs",
+    "keys": [
+      "docker",
+      "conteneur",
+      "publish",
+      "docker compose",
+      "port mapping",
+      "expose"
+    ],
+    "anchors": [
+      "docker",
+      "conteneur",
+      "docker compose"
+    ],
+    "facts": [
+      "docker ps -a; docker logs --tail 50 NOM; docker inspect NOM; docker port NOM. Un conteneur peut écouter en interne sans port publié sur l'hôte.",
+      "En réseau bridge, -p HOTE:CONTENEUR publie un port sur l'hôte. EXPOSE ne publie pas un port. Un service uniquement sur 127.0.0.1 dans le conteneur n'écoute pas sur son interface réseau.",
+      "Inspect peut exposer des secrets d'environnement. Ne pas supprimer un conteneur, un volume ou un réseau pour diagnostiquer. Restreindre l'adresse d'écoute du port publié selon le besoin.",
+      "EXPOSE est une métadonnée; -p publie sur une adresse/port hôte. Sur Linux natif, l'hôte peut aussi atteindre directement une IP du bridge selon le réseau; Docker Desktop diffère. docker inspect --format '{{json .NetworkSettings.Ports}}' NOM; .HostConfig.NetworkMode est le mode réseau. Les logs ne prouvent pas que le port est accessible; tester depuis le client prévu."
+    ],
+    "source": "https://docs.docker.com/engine/network/port-publishing/"
+  },
+  {
+    "id": "dockerdata",
+    "title": "Docker : stockage persistant",
+    "keys": [
+      "docker volume",
+      "bind mount",
+      "volume docker",
+      "persistance",
+      "compose down"
+    ],
+    "anchors": [
+      "docker volume",
+      "bind mount",
+      "volume docker",
+      "persistance",
+      "compose down"
+    ],
+    "facts": [
+      "Un volume Docker est distinct du cycle de vie normal d'un conteneur; un bind mount référence un chemin hôte. Vérifier docker inspect NOM et docker volume ls.",
+      "docker compose down -v et docker volume rm peuvent supprimer des données; ne pas les utiliser comme étape de diagnostic.",
+      "Une sauvegarde doit inclure les données persistantes et les paramètres nécessaires au rétablissement du service."
+    ],
+    "source": "https://docs.docker.com/engine/storage/volumes/"
+  },
+  {
+    "id": "proxmox",
+    "title": "Proxmox VE : VM, LXC et stockage",
+    "keys": [
+      "proxmox",
+      "pve",
+      "lxc",
+      "pvesm",
+      "vzdump",
+      "qm list",
+      "pct"
+    ],
+    "anchors": [
+      "proxmox",
+      "pvesm",
+      "vzdump",
+      "qm list",
+      "lxc"
+    ],
+    "facts": [
+      "Sur noeud Proxmox: pveversion -v; qm list (VM QEMU); pct list (conteneurs LXC); pvesm status (stockages). qm config VMID ou pct config CTID pour inspecter.",
+      "Une VM possède son propre noyau; un conteneur LXC partage le noyau hôte. Ne pas confondre bridge vmbr et réseau invité.",
+      "Distinguer snapshot, sauvegarde et réplication. Vérifier une restauration sur une cible de test; conserver la sauvegarde séparément du stockage de production."
+    ],
+    "source": "https://pve.proxmox.com/pve-docs/pve-admin-guide.html"
+  },
+  {
+    "id": "ad",
+    "title": "Active Directory, DNS et localisation des DC",
+    "keys": [
+      "active directory",
+      "ad ds",
+      "domaine",
+      "controleur de domaine",
+      "dcdiag",
+      "nltest",
+      "kerberos"
+    ],
+    "anchors": [
+      "active directory",
+      "ad ds",
+      "controleur de domaine",
+      "dcdiag",
+      "nltest",
+      "kerberos"
+    ],
+    "facts": [
+      "Les clients AD utilisent un DNS interne capable de résoudre les enregistrements SRV du domaine; une horloge cohérente est nécessaire à Kerberos.",
+      "Client Windows: ipconfig /all; nltest /dsgetdc:DOMAINE; Resolve-DnsName -Type SRV -Name _ldap._tcp.dc._msdcs.DOMAINE; w32tm /query /status.",
+      "Sur DC/RSAT: dcdiag /test:DNS; repadmin /replsummary pour la réplication. Ne pas remplacer le DNS du domaine par un résolveur public.",
+      "Ping DC OK ne valide ni DNS ni LDAP/Kerberos/SMB/RPC. Client: Get-DnsClientServerAddress; Resolve-DnsName -Type SRV -Name _ldap._tcp.dc._msdcs.DOMAINE; nltest /dsgetdc:DOMAINE; Test-NetConnection DC_FQDN -Port 88; Get-Content C:\\Windows\\Debug\\NetSetup.log -Tail 40. Le test TCP ne valide pas UDP. Vérifier également le filtrage des flux AD requis (DNS, LDAP, SMB, RPC dynamique et Kerberos) selon la topologie. Un SRV fournit le nom cible, le port, la priorité et le poids d'un service; Kerberos authentifie par tickets, indépendamment du ping."
+    ],
+    "source": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/identity/active-directory-domain-join-troubleshooting-guidance"
+  },
+  {
+    "id": "gpo",
+    "title": "GPO et stratégies effectives",
+    "keys": [
+      "gpo",
+      "gpresult",
+      "strategie de groupe",
+      "rsop",
+      "ou active directory"
+    ],
+    "anchors": [
+      "gpo",
+      "gpresult",
+      "strategie de groupe",
+      "rsop"
+    ],
+    "facts": [
+      "gpresult /r affiche les stratégies résultantes; gpresult /scope computer /r examine la partie ordinateur avec droits adaptés.",
+      "Les stratégies dépendent notamment des liaisons, du périmètre, du filtrage de sécurité, du contexte utilisateur/ordinateur. Vérifier OU et journaux de stratégie de groupe.",
+      "gpupdate /force réapplique les stratégies; ce n'est pas une preuve qu'une stratégie est correctement ciblée. Ne pas changer une GPO de production avant d'en évaluer la portée."
+    ],
+    "source": "https://learn.microsoft.com/windows-server/administration/windows-commands/gpresult"
+  },
+  {
+    "id": "ntfs",
+    "title": "Partages Windows et droits NTFS",
+    "keys": [
+      "ntfs",
+      "smb",
+      "partage windows",
+      "acces refuse",
+      "get-acl"
+    ],
+    "anchors": [
+      "ntfs",
+      "smb",
+      "partage windows",
+      "get-acl"
+    ],
+    "facts": [
+      "Un accès SMB combine les permissions de partage et celles du système de fichiers. L'accès effectif à distance est limité par les deux; les ACL, groupes et refus doivent être évalués.",
+      "Inspecter Get-SmbShareAccess -Name NOM sur le serveur et Get-Acl -LiteralPath CHEMIN; côté client whoami /groups.",
+      "Privilège minimal: corriger le groupe ou l'ACL précise; ne pas donner Everyone Full Control pour contourner une erreur."
+    ],
+    "source": ""
+  },
+  {
+    "id": "monitor",
+    "title": "Supervision et alertes",
+    "keys": [
+      "supervision",
+      "zabbix",
+      "snmp",
+      "prometheus",
+      "grafana",
+      "alerte",
+      "metrique"
+    ],
+    "anchors": [
+      "supervision",
+      "zabbix",
+      "snmp",
+      "prometheus",
+      "grafana"
+    ],
+    "facts": [
+      "Une métrique, un log et une trace fournissent des signaux différents. Corréler disponibilité, erreurs, latence, saturation et plage temporelle.",
+      "SNMP utilise généralement UDP 161 pour les requêtes et UDP 162 pour les notifications; SNMPv3 authPriv permet authentification et confidentialité selon configuration.",
+      "Une cible accessible ne prouve pas que le collecteur reçoit les données. Vérifier agent/exporter, transport, authentification, horloge et seuil d'alerte."
+    ],
+    "source": ""
+  },
+  {
+    "id": "backup",
+    "title": "Sauvegardes, RAID, RPO/RTO",
+    "keys": [
+      "sauvegarde",
+      "backup",
+      "raid",
+      "rpo",
+      "rto",
+      "snapshot"
+    ],
+    "anchors": [
+      "raid",
+      "rpo",
+      "rto",
+      "sauvegarde",
+      "backup",
+      "snapshot"
+    ],
+    "facts": [
+      "RAID augmente la disponibilité selon son niveau mais n'est pas une sauvegarde indépendante. Suppression, corruption et sinistre peuvent affecter plusieurs copies RAID.",
+      "RPO = objectif de perte de données maximale exprimé en temps; RTO = objectif de délai de rétablissement. Une fréquence de sauvegarde n'est pas à elle seule une garantie.",
+      "Conserver des copies séparées et tester une restauration. Un snapshot dépendant du stockage source ne remplace pas une copie indépendante.",
+      "RAID 1 ne garantit jamais 100% de disponibilité. RPO ne mesure pas le délai jusqu'à la restauration; la fréquence des sauvegardes ne garantit pas le RPO si elles échouent ou sont inutilisables."
+    ],
+    "source": ""
+  },
+  {
+    "id": "python",
+    "title": "Python : calcul, validation et erreurs",
+    "keys": [
+      "python",
+      "ipaddress",
+      "exception",
+      "script python",
+      "ast",
+      "try except"
+    ],
+    "anchors": [
+      "python",
+      "ipaddress",
+      "script python"
+    ],
+    "facts": [
+      "ipaddress.ip_network(CIDR, strict=False) normalise le réseau. .network_address, .broadcast_address, .netmask, .num_addresses sont des attributs de réseau; .overlaps() compare deux réseaux.",
+      "ast.parse et compile analysent le code sans exécution; syntaxe valide ne prouve ni bon comportement ni sécurité. Tester les cas limites avec des assertions.",
+      "Éviter eval sur les entrées utilisateur et shell=True pour des commandes construites à partir d'entrées non fiables. Gérer explicitement ValueError et erreurs d'E/S.",
+      "ipaddress.IPv4Address(s) accepte uniquement IPv4; ipaddress.ip_address(s) accepte aussi IPv6. Pour une chaîne stricte vérifier isinstance(s, str), capturer ValueError et tester IPv4, IPv6, octets >255, zéros initiaux et entrées malformées."
+    ],
+    "source": "https://docs.python.org/3/library/ipaddress.html"
+  },
+  {
+    "id": "http",
+    "title": "HTTP, TLS et codes de réponse",
+    "keys": [
+      "http",
+      "https",
+      "tls",
+      "certificat",
+      "401",
+      "403",
+      "502",
+      "503"
+    ],
+    "anchors": [
+      "http",
+      "https",
+      "tls",
+      "certificat",
+      "502",
+      "503"
+    ],
+    "facts": [
+      "TCP établi ne prouve pas la réussite de TLS ni de HTTP. Une erreur de certificat peut venir du nom, de la chaîne de confiance, de la date ou d'une autre propriété du certificat.",
+      "HTTP 401 indique une authentification nécessaire ou invalide; 403 un refus d'autorisation; 502 une réponse invalide de l'amont; 503 service indisponible.",
+      "Ne pas désactiver la validation TLS pour une correction permanente. Contrôler le nom réellement utilisé, les logs du serveur et du proxy."
+    ],
+    "source": ""
+  },
+  {
+    "id": "git",
+    "title": "Git : diagnostic et préservation du travail",
+    "keys": [
+      "git",
+      "commit",
+      "branche",
+      "merge",
+      "pull request",
+      "rebase"
+    ],
+    "anchors": [
+      "git",
+      "commit",
+      "rebase",
+      "pull request"
+    ],
+    "facts": [
+      "git status, git diff, git log --oneline et git branch --show-current permettent d'inspecter l'état local sans modifier les fichiers.",
+      "Un commit enregistre les changements indexés. Un push publie des références; une branche est une référence mobile vers un commit.",
+      "Éviter git reset --hard et git clean -fd pour diagnostiquer : ces commandes peuvent supprimer du travail. Vérifier l'état et sauvegarder le travail avant une opération destructive."
+    ],
+    "source": ""
+  },
+  {
+    "id": "llm",
+    "title": "LLM local : débit, VRAM et quantification",
+    "keys": [
+      "ollama",
+      "tokens/s",
+      "token",
+      "vram",
+      "gpu",
+      "quantification",
+      "thinking"
+    ],
+    "anchors": [
+      "ollama",
+      "tokens/s",
+      "quantification",
+      "thinking",
+      "vram"
+    ],
+    "facts": [
+      "Débit de génération = eval_count / eval_duration en secondes, débit de lecture = tokens traités / prompt_eval_duration. Durées Ollama en nanosecondes. Le cache et la taille de contexte changent les mesures.",
+      "ollama ps affiche la répartition CPU/GPU du modèle chargé. nvidia-smi affiche activité et VRAM; faible activité au repos ne prouve pas une absence d'accélération.",
+      "Quantifier peut réduire la mémoire et modifier le débit et la qualité. Un prompt système ne modifie pas les poids. Le budget total de génération peut couper thinking et réponse."
+    ],
+    "source": ""
+  }
+]

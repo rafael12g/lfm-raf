@@ -1,0 +1,34 @@
+{
+  "name": "systems",
+  "parameters": 35460121,
+  "changed_parameters": 35459589,
+  "nonzero_grad_parameters": 35460121,
+  "primary_train": 127,
+  "replay_train": 18,
+  "dev_rows": 14,
+  "initial_dev_accuracy": 0.8571428656578064,
+  "initial_dev_loss": 0.4286201596260071,
+  "best_epoch": 2,
+  "dev_accuracy": 1.0,
+  "dev_loss": 0.12173313647508621,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.16233258546683296,
+      "train_accuracy": 0.9724137931034482,
+      "dev_accuracy": 1.0,
+      "dev_loss": 0.18343588709831238,
+      "seconds": 16.953482373000014
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.059231021242408914,
+      "train_accuracy": 0.993103448275862,
+      "dev_accuracy": 1.0,
+      "dev_loss": 0.12173313647508621,
+      "seconds": 29.265937234000006
+    }
+  ],
+  "checkpoint_sha256": "81edb7e4dc430368fc602b9c39c00d4ea8de9d421f51a27a394ea42c9ecb0f65",
+  "seconds": 29.638337215000007
+}

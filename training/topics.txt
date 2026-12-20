@@ -1,0 +1,438 @@
+[tcp]
+Comparer protocole fiable et datagrammes
+Explique TCP UDP livraison ordre connexion
+Pourquoi un flux retransmet les paquets perdus
+Différence entre un protocole orienté connexion et sans connexion
+Le handshake à trois étapes explique le rôle SYN ACK
+Quels protocoles pour streaming et transferts de fichiers
+Comment le contrôle de congestion fonctionne avec TCP
+Une application temps réel préfère les datagrammes UDP
+Quel protocole garantit la livraison ordonnée des octets
+Décris TCP par rapport au mode datagramme
+--
+Pourquoi les datagrammes ne sont pas retransmis automatiquement
+Le protocole de transport fiable maintient-il un état
+--
+Pourquoi un flux d'octets assure l'ordre alors qu'un datagramme non
+Je veux comprendre les accusés de réception et la retransmission en couche transport
+[tcpdiag]
+Un serveur distant répond au ping mais le port TCP 443 expire
+Comment diagnostiquer une connexion TCP refusée
+Test-NetConnection TcpTestSucceeded false depuis Windows
+Une écoute socket en local mais un client ne se connecte pas
+Capture tcpdump pour observer SYN reçu sans réponse
+Le port HTTPS est filtré alors que ICMP marche
+Le service écoute sur Linux mais le client distant expire
+Contrôler le chemin des paquets et le pare-feu avec ss
+Un seul client autorisé peut joindre le port 8443
+Diagnostic du handshake sur un socket distant
+--
+Le port de destination est inaccessible alors que la machine répond
+Pourquoi un paquet SYN n'arrive pas au serveur
+--
+Le client atteint une machine mais son service réseau expire
+Le serveur reçoit la tentative de connexion sans répondre au poste
+[dns]
+Impossible de résoudre un nom de domaine
+Le ping IP fonctionne mais les noms échouent
+Comment vérifier un redirecteur DNS
+nslookup donne SERVFAIL ou NXDOMAIN
+Résolution d'un FQDN avec le résolveur interne
+Le serveur de noms ne répond pas aux requêtes
+Quel rôle jouent les enregistrements A et AAAA
+Comparer résolution récursive et autoritaire
+Resolve-DnsName sur le poste Windows
+Pourquoi un site répond via IP mais pas via son nom
+--
+Le navigateur ne transforme plus le nom du site en adresse
+Le résolveur renvoie un délai dépassé pour les noms externes
+--
+Je peux joindre les machines par adresse numérique mais pas par nom
+Les requêtes au serveur de noms expirent malgré la connectivité
+[vlan]
+Configurer un port access et un trunk 802.1Q
+Séparer administration utilisateurs et serveurs
+Comment isoler deux réseaux sur un même commutateur
+Le tag VLAN est absent sur la liaison entre switches
+Pourquoi le trafic inter-VLAN passe par un routeur
+Segmenter un LAN en réseaux virtuels
+Le réseau invité ne doit pas voir les postes internes
+Expliquer le PVID et le marquage 802.1Q
+Un port de commutateur affecté au mauvais segment
+Comment transporter plusieurs VLAN sur un câble
+--
+Je veux séparer les machines au niveau du switch
+Pourquoi les trames marquées et non marquées diffèrent
+--
+Deux groupes de stations doivent être isolés sur le même commutateur
+Une liaison entre commutateurs doit transporter plusieurs segments logiques
+[ipv4]
+Calcule le masque d'un réseau CIDR
+Découper un sous-réseau avec VLSM
+Adresse broadcast et plage utilisable
+Combien de machines peuvent tenir dans un /27
+Trouver l'adresse réseau d'un hôte IPv4
+Calculer le préfixe et les bits d'hôtes
+Distribuer des blocs d'adresses selon les besoins
+Réseau vingt-quatre bits à subdiviser
+Calculer les limites d'un bloc de 64 adresses
+Déterminer les adresses disponibles et le masque
+--
+Je dois répartir 100 et 30 machines dans un bloc
+Quelle adresse de début et de fin pour un préfixe
+--
+Un bloc /26 contient combien de postes utilisables
+Je dois répartir les adresses d'une plage en morceaux de tailles différentes
+[dhcp]
+Le poste reçoit une adresse APIPA
+Le serveur DHCP ne fournit plus de bail
+Expliquer les étapes DORA
+Un nouveau client n'obtient pas de configuration automatique
+Le relais transmet les requêtes vers un autre segment
+La plage d'attribution automatique est épuisée
+Le poste a une adresse 169.254
+Renouveler et diagnostiquer un bail expiré
+Comment distribuer passerelle et DNS automatiquement
+DHCP Discover ne reçoit aucune Offer
+--
+Le client ne reçoit aucune adresse dynamique
+La réservation d'adresse automatique n'est plus honorée
+--
+Le poste s'est auto-attribué une adresse locale faute de réponse
+Les nouveaux machines n'obtiennent plus leur configuration IP automatiquement
+[route]
+Une passerelle par défaut est mal configurée
+La table de routage n'a pas d'itinéraire pour le réseau
+Comment choisir le prochain saut
+Pourquoi un paquet retourne par un chemin différent
+Ajouter une route statique vers un réseau distant
+Le routeur ne connaît pas la destination
+Interpréter ip route get et route print
+La route la plus spécifique est sélectionnée
+Le trafic retour emprunte un autre routeur
+Expliquer les métriques et préfixes des routes
+--
+Comment un paquet choisit le prochain équipement
+Le chemin retour manque malgré le chemin aller
+--
+Le trafic part par la mauvaise interface pour atteindre un réseau distant
+Comment choisir entre deux itinéraires vers la même destination
+[nat]
+Différence SNAT DNAT et PAT
+Traduire une adresse privée en publique
+Rediriger un port WAN vers une machine interne
+Le masquerade remplace l'adresse source
+Comment partager une IP publique pour plusieurs machines
+La translation de destination ne fonctionne plus
+Expliquer le suivi d'état des translations
+Publier un serveur derrière un routeur avec redirection
+Changer l'adresse IP d'origine à la sortie
+Pourquoi le port redirigé vers le LAN ne répond pas
+--
+Comment des centaines de postes partagent une IP Internet
+Transformer l'adresse de destination à l'entrée du pare-feu
+--
+Les adresses privées sont remplacées par une adresse publique à la sortie
+Comment publier un service interne derrière une unique adresse publique
+[linux]
+Le service systemd ne démarre plus
+Comment consulter journalctl pour une unité
+Un daemon se termine au démarrage
+Vérifier systemctl status et les logs
+Pourquoi un service Debian est failed
+Démarrer un service au boot et vérifier son état
+Le processus se relance en boucle
+Le journal système signale une erreur d'unité
+Analyser une unité Linux qui échoue
+Lire les dernières lignes du journal d'un service
+--
+Un processus géré par le système tombe immédiatement
+L'unité ne parvient pas à démarrer au boot
+--
+Comment trouver la raison d'un échec du démarrage d'un démon sur Debian
+Le processus d'arrière-plan s'arrête dès son lancement sous Linux
+[disk]
+Le disque semble plein malgré peu de fichiers
+Vérifier les partitions et points de montage
+Comment interpréter df et lsblk
+Le système de fichiers manque d'inodes
+Une partition ext4 n'est pas montée
+Un disque est détecté mais pas accessible
+Comparer taille du disque et espace disponible
+Le stockage du système affiche 100 pour cent
+Comment lister les volumes et leurs fichiers
+Monter une partition et inspecter les erreurs
+--
+Mon serveur n'a plus de place pour écrire
+Le volume de données n'apparaît plus dans le système de fichiers
+--
+Pourquoi un volume refuse les créations malgré des gigaoctets libres
+Le second disque n'est plus visible au chemin habituel
+[permissions]
+Permission denied sur un fichier Linux
+Modifier le propriétaire via chown
+Expliquer chmod 640 et les groupes
+Quel est le rôle de umask
+Un utilisateur ne peut pas traverser un répertoire
+Comment vérifier les bits rwx
+Droits Linux lecture écriture exécution
+Différence entre permissions de fichier et dossier
+Pourquoi un script ne peut pas être exécuté
+Le groupe doit pouvoir lire un dossier
+--
+Donner un accès en lecture sans autoriser la modification sous Linux
+Le propriétaire d'un fichier n'est pas le bon utilisateur
+--
+Un utilisateur peut lire un document mais pas le modifier sur Linux
+Je cherche à comprendre les trois groupes de bits de droits sur les fichiers
+[ssh]
+Impossible de se connecter en SSH
+Le serveur sshd refuse la clé publique
+Changer la clé autorisée et contrôler les logs
+Une empreinte de serveur a changé dans known_hosts
+Diagnostiquer la commande ssh verbose
+Le port 22 est ouvert mais authentification échoue
+Connexion distante refusée depuis un terminal
+Pourquoi la clé publique n'est pas acceptée
+Analyser les permissions de authorized_keys
+Vérifier l'identité d'un hôte en connexion distante
+--
+Mon accès shell distant échoue après changement de clé
+Le client refuse l'empreinte du serveur distant
+--
+Le terminal distant demande toujours un mot de passe malgré ma clé
+Le serveur d'administration distante rejette mon authentification par clé
+[docker]
+Conteneur web répond en interne mais pas depuis hôte
+Différence entre EXPOSE et publication de port
+Vérifier docker ps et docker inspect
+Mon image tourne mais le service ne répond pas
+Comment lire les journaux d'un conteneur
+Le port mappé ne répond pas depuis le navigateur
+Limiter un port publié à localhost
+Un conteneur quitte immédiatement après démarrage
+Configurer les ports dans docker compose
+Le réseau bridge empêche l'accès au service
+--
+Mon application isolée ne répond pas sur le port de la machine hôte
+Le service fonctionne dans le conteneur mais pas depuis le navigateur
+--
+Pourquoi déclarer un port dans une image ne suffit pas pour l'ouvrir sur l'hôte
+Comment retrouver la correspondance des ports d'une application conteneurisée
+[dockerdata]
+Mon volume Docker contient les données de la base
+Différence bind mount et volume nommé
+Conserver les fichiers après recréation de conteneur
+Le docker compose down ne doit pas effacer les données
+Sauvegarder un volume Docker
+Un conteneur neuf ne retrouve pas les données
+La persistance d'une application conteneurisée
+Partager un répertoire hôte avec un conteneur
+Les données disparaissent quand le conteneur est supprimé
+Inspecter les montages d'un conteneur
+--
+Les documents de mon application disparaissent après redéploiement
+Comment conserver la base lorsque je remplace un conteneur
+--
+Je veux que les fichiers survivent à la reconstruction de mon image
+Quel stockage utiliser pour garder les données d'une application isolée
+[proxmox]
+Créer une VM dans Proxmox
+Différence machine virtuelle et conteneur LXC
+Diagnostiquer un stockage PVE avec pvesm
+Lister qm et les conteneurs pct
+Backup vzdump de machines virtuelles
+Le serveur de virtualisation n'a plus de stockage
+Relier une VM à vmbr0
+Déplacer un disque virtuel vers un datastore
+Le cluster Proxmox ne voit plus un nœud
+Vérifier l'état d'une VM QEMU
+--
+Je veux inspecter un hyperviseur PVE
+Une machine virtuelle ne démarre plus sur mon hôte Proxmox
+--
+Comment lister les invités de mon hyperviseur avec qm
+Le conteneur système de mon serveur de virtualisation refuse de démarrer
+[ad]
+Impossible de rejoindre le domaine Active Directory
+Le poste ne localise plus le contrôleur de domaine
+Enregistrements SRV et Kerberos dans un domaine
+Comment diagnostiquer un DC avec dcdiag et nltest
+Le compte ordinateur ne rejoint plus le domaine
+Authentification domaine Windows après changement de réseau
+Le client trouve le DC mais la jonction échoue
+Différence ticket Kerberos et localisation LDAP
+La réplication des contrôleurs de domaine échoue
+Vérifier l'heure pour l'authentification de domaine
+--
+Mon ordinateur Windows ne parvient plus à rejoindre le domaine
+Les postes ne parviennent plus à trouver le serveur d'annuaire
+--
+Une nouvelle machine ne peut pas intégrer l'annuaire de l'entreprise
+Les utilisateurs du domaine n'obtiennent plus leurs tickets d'authentification
+[gpo]
+Une GPO ne s'applique pas au poste
+Vérifier gpresult et rsop
+Filtrage de sécurité des stratégies de groupe
+L'OU ne reçoit pas la politique de mot de passe
+Comment contrôler les paramètres effectifs du domaine
+La stratégie liée n'applique pas la configuration
+Pourquoi un paramètre centralisé ne descend pas au client
+Actualisation de politique Windows
+Expliquer l'ordre des stratégies et héritage
+Le filtrage WMI ne correspond pas au poste
+--
+Un réglage centralisé de l'entreprise ne s'applique plus aux PC
+L'héritage des politiques Windows est bloqué
+--
+Comment savoir quelle politique du domaine a configuré mon poste
+Les paramètres de stratégie de groupe n'arrivent pas sur une unité organisationnelle
+[ntfs]
+Différence droits de partage et permissions NTFS
+Un utilisateur ne peut pas ouvrir son partage Windows
+Get-Acl pour vérifier les droits sur un dossier
+Comment calculer les droits effectifs sur un fichier SMB
+Un groupe doit avoir accès à un dossier réseau
+Les autorisations héritées bloquent un utilisateur
+Le serveur de fichiers refuse l'écriture
+Configurer un partage sans donner accès à tout le monde
+Les droits du dossier sont différents des droits du partage
+Un utilisateur accède à un dossier réseau en lecture seule
+--
+Le lecteur réseau de Windows refuse la modification des fichiers
+Je dois comparer deux niveaux d'autorisation sur un dossier partagé
+--
+Les salariés peuvent ouvrir le lecteur réseau mais pas enregistrer un document
+Pourquoi le droit de lecture seul reste malgré autorisation de modification du partage
+[monitor]
+Supervision réseau avec Zabbix et SNMP
+Comment choisir les métriques pour Grafana
+Définir un seuil et une alerte
+Prometheus récupère les valeurs d'un exporter
+Surveiller disponibilité CPU RAM et interfaces
+Éviter des alertes répétées
+Détecter une panne avant les utilisateurs
+Configurer les sondes d'un serveur
+Comparer supervision et journalisation
+Collecter les temps de réponse et les compteurs réseau
+--
+Je veux être alerté si un équipement devient indisponible
+Comment suivre la charge des machines avec des graphiques
+--
+Prévenir l'équipe quand un serveur ne répond plus
+Collecter les valeurs de disponibilité et consommation des ressources en continu
+[backup]
+RAID 1 ne remplace pas une copie indépendante
+Différence RPO et RTO
+Plan de reprise et sauvegarde hors site
+Comment tester une restauration
+Pourquoi les snapshots ne suffisent pas
+Conserver une copie isolée contre la corruption
+Stratégie de sauvegarde 3-2-1
+Le miroir disque a répliqué la suppression
+Perte acceptable de données et délai de reprise
+Restaurer un service après sinistre
+--
+L'entreprise doit pouvoir revenir à un état avant suppression
+Définir combien de données on accepte de perdre après incident
+--
+Pourquoi doubler les disques ne protège pas contre une suppression accidentelle
+Combien de temps peut-on tolérer avant de rétablir les applications
+[python]
+Écris une fonction Python qui valide des IPv4
+Utiliser ipaddress pour manipuler les adresses
+Comment capturer une exception ValueError
+Vérifier le type d'une variable en Python
+Script Python bibliothèque standard
+Le programme lève une erreur de syntaxe
+Analyser un AST sans utiliser eval
+Tester une fonction avec des assertions
+Le code retourne une valeur incorrecte
+Écrire un algorithme utilisant une boucle et des tests
+--
+Une fonction doit retourner un booléen valide
+Comment éviter les erreurs dans un script de validation écrit en Python
+--
+Mon programme doit traiter les exceptions sur les entrées invalides
+Comment vérifier qu'une fonction renvoie le bon type de résultat
+[http]
+Pourquoi le serveur web renvoie 502
+Différence code HTTP 401 et 403
+Le certificat TLS est expiré
+Comment diagnostiquer une erreur HTTPS
+Le navigateur dit certificat non fiable
+Un reverse proxy renvoie Bad Gateway
+Expliquer le handshake TLS
+Erreur 503 depuis le serveur web
+L'application renvoie un statut 404
+Le certificat ne correspond pas au nom demandé
+--
+Une page web retourne une erreur 502 via le proxy
+Le navigateur affiche une erreur de confiance du certificat
+--
+Le site est accessible mais l'identité présentée au navigateur est invalide
+Mon proxy web atteint mal le service derrière lui et retourne Bad Gateway
+[git]
+Créer une branche Git et faire un commit
+Différence merge et rebase
+Résoudre un conflit de fusion
+Comment envoyer une pull request
+Vérifier git status avant changement
+Conserver le travail local lors d'une mise à jour
+Le dépôt a divergé de la branche distante
+Annuler un commit sans perdre mes fichiers
+Comparer les changements de deux branches
+Le push est rejeté parce que le distant a changé
+--
+Deux développeurs modifient le même fichier dans le dépôt
+Comment intégrer mes modifications dans la branche principale
+--
+Mon historique de versions a divergé de celui du serveur
+Je veux proposer mes changements sans écraser le travail des autres développeurs
+[llm]
+Ollama génère trop lentement
+Comment augmenter tokens/s sur ma GTX
+Le modèle de langage dépasse la VRAM
+Choisir quantification Q4 ou Q8
+Le thinking prend trop longtemps
+Comparer inference CPU et GPU
+Le contexte du modèle occupe trop de mémoire
+Mesurer temps jusqu'au premier token
+Un LLM local répond sans fin
+Optimiser le débit de génération des réponses
+--
+Mon assistant local reste longtemps à réfléchir
+Comment réduire la mémoire vidéo prise par mon modèle
+--
+Je veux accélérer la génération de texte sur ma carte graphique
+Pourquoi charger un modèle réduit la mémoire graphique disponible
+[other]
+Bonjour comment vas tu
+Écris une histoire sur un robot
+Donne une recette simple
+Rédige un message pour mon ami
+Combien font douze fois sept
+Quel film regarder ce soir
+Traduis cette phrase en anglais
+Je voudrais une idée de cadeau
+Merci pour ton aide
+Explique la théorie musicale
+Rédige une lettre de motivation
+Quelle couleur choisir pour mon salon
+Fais une phrase drôle
+Quel temps fait-il dehors
+Raconte une anecdote
+Comment apprendre une langue
+Donne trois noms de villes
+Écris un poème
+Donne une idée de promenade
+Aide moi avec une multiplication
+--
+Je cherche une recette de pâtes
+Donne un nom à mon chat
+Écris une introduction pour mon rapport
+--
+Raconte une histoire courte sur un dragon
+Traduis bonjour en espagnol
+Aide moi à faire une addition
+Quelle musique écouter

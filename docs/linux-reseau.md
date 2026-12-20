@@ -1,0 +1,2 @@
+# Diagnostic Linux réseau
+ip -br a ; ip route ; ip neigh ; ss -lntup ; getent hosts example.org ; resolvectl status (si systemd-resolved) ; dig @SERVEUR example.org (si installé). systemctl status SERVICE ; journalctl -u SERVICE --no-pager -n 50. Vérifier interface, route, DNS, écoute et pare-feu avant toute modification. Docker : docker ps ; docker logs CONTENEUR ; docker inspect CONTENEUR. Proxmox : pveversion ; qm list ; pct list ; ip -br a. Ne pas exécuter automatiquement les commandes générées.

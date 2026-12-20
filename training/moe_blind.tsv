@@ -1,0 +1,30 @@
+tcp	Un échange de données peut-il rester ordonné lorsque des segments arrivent en désordre ?
+tcpdiag	Un poste parvient à joindre une machine mais aucune session ne s'établit ; quels signaux distinguent absence de réponse et rejet actif ?
+vlan	Chaque groupe de travail doit conserver son propre réseau logique quand plusieurs commutateurs sont reliés entre eux.
+ipv4	À partir d'une adresse accompagnée d'un slash, déterminer à quel bloc elle appartient et sa capacité en postes.
+dhcp	Les machines ont toutes une adresse de secours non routable parce que le service d'attribution automatique ne leur répond pas.
+route	Une machine dispose de deux chemins possibles vers le serveur ; expliquer la sélection par longueur de préfixe et métrique.
+nat	Le serveur privé doit être accessible par une adresse différente depuis l'extérieur, mais l'adresse interne ne change pas.
+linux	Une tâche système échoue à chaque lancement automatique ; retrouver son état et ses événements plutôt que la réinstaller.
+disk	Je ne sais pas si la saturation provient du nombre de fichiers ou du nombre d'octets disponibles sur le volume.
+permissions	Pour permettre la traversée d'un dossier sans autoriser la modification de son contenu, quels droits faut-il comprendre ?
+ssh	Avant d'accepter un changement d'empreinte lors d'une connexion distante, quelles vérifications effectuer auprès de l'administrateur ?
+docker	Une application écoute dans son environnement isolé, mais l'adresse du serveur hôte n'expose aucun port correspondant.
+dockerdata	Après remplacement d'une instance d'application isolée, comment éviter que son répertoire de données disparaisse ?
+proxmox	Sur le serveur de virtualisation, distinguer un invité doté de son propre noyau et celui qui partage le noyau de l'hôte.
+dns	La demande de nom reçoit une réponse négative immédiate plutôt qu'une absence de réponse ; comment interpréter cela ?
+ad	Une station professionnelle ne localise plus le service d'annuaire pour l'authentification ; vérifier les cibles de service et l'heure.
+gpo	Une consigne paramétrée dans la console centrale n'arrive jamais sur l'ordinateur ciblé ; afficher la configuration résultante.
+ntfs	Le compte appartient au groupe autorisé sur le dossier mais le partage accessible à distance refuse l'accès.
+monitor	Je veux être informé quand l'interface d'un routeur tombe, et suivre le trafic historique par série temporelle.
+backup	Deux disques contiennent exactement les mêmes données, mais une effacement accidentel est reproduit sur les deux.
+python	Quelle méthode permet de tester un programme de validation des adresses en couvrant les cas limites sans dépendance externe ?
+http	Le certificat est accepté mais le proxy retourne une réponse de passerelle invalide après avoir contacté son amont.
+git	Je dois intégrer les travaux d'un collègue dans mon historique tout en préservant ses modifications distantes.
+llm	Le traitement initial du texte est lent mais les mots suivants apparaissent très vite dans mon assistant local.
+other	Donne le nom de cinq instruments de musique à cordes.
+other	Comment préparer une valise pour un séjour de trois jours ?
+other	Écris une courte description d'une montagne sous la neige.
+other	Quelle est la différence entre une comète et un astéroïde ?
+other	Traduis en espagnol : je voudrais un verre d'eau.
+other	Propose une idée de jeu de société coopératif pour quatre personnes.
