@@ -1,0 +1,44 @@
+{"prompt": "What is 262+247-243? Answer with the number only.", "answer": "266", "skill": "math", "split": "test"}
+{"prompt": "Un prix de 254 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "127", "skill": "math", "split": "test"}
+{"prompt": "Résous 13x + 380 = 510. Donne x uniquement.", "answer": "10", "skill": "logic", "split": "test"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: opal, violet, blue, echo", "answer": "blue, echo, opal, violet", "skill": "instructions", "split": "test"}
+{"prompt": "Quel est le résultat de Python : len(set([301, 309, 308, 314, 312, 301])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "test"}
+{"prompt": "Python: what does sum(x for x in [215, 222, 207, 220, 225, 206] if x % 2 == 0) return? Integer only.", "answer": "648", "skill": "code", "split": "test"}
+{"prompt": "Une voiture roule à 324 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "162", "skill": "science", "split": "test"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-314-300-260", "answer": "ref-314-300-260", "skill": "instructions", "split": "test"}
+{"prompt": "If all 245 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "5", "skill": "logic", "split": "test"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 221, 360, 206", "answer": "206, 221, 360", "skill": "instructions", "split": "test"}
+{"prompt": "What is 212+254-286? Answer with the number only.", "answer": "180", "skill": "math", "split": "test"}
+{"prompt": "Un prix de 296 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "59.2", "skill": "math", "split": "test"}
+{"prompt": "Résous 10x + 279 = 349. Donne x uniquement.", "answer": "7", "skill": "logic", "split": "test"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: lime, amber, ivory, jade", "answer": "amber, ivory, jade, lime", "skill": "instructions", "split": "test"}
+{"prompt": "Quel est le résultat de Python : len(set([354, 350, 340, 348, 359, 354])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "test"}
+{"prompt": "Python: what does sum(x for x in [224, 234, 216, 212, 225, 228] if x % 2 == 0) return? Integer only.", "answer": "1114", "skill": "code", "split": "test"}
+{"prompt": "Une voiture roule à 315 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "157.5", "skill": "science", "split": "test"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-378-273-330", "answer": "ref-378-273-330", "skill": "instructions", "split": "test"}
+{"prompt": "If all 338 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "test"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 276, 253, 351", "answer": "253, 276, 351", "skill": "instructions", "split": "test"}
+{"prompt": "What is 298+274-230? Answer with the number only.", "answer": "342", "skill": "math", "split": "test"}
+{"prompt": "Un prix de 315 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "63", "skill": "math", "split": "test"}
+{"prompt": "Résous 6x + 361 = 427. Donne x uniquement.", "answer": "11", "skill": "logic", "split": "test"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: opal, cloud, stone, tiger", "answer": "cloud, opal, stone, tiger", "skill": "instructions", "split": "test"}
+{"prompt": "Quel est le résultat de Python : len(set([388, 389, 387, 378, 386, 388])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "test"}
+{"prompt": "Python: what does sum(x for x in [381, 372, 369, 378, 385, 386] if x % 2 == 0) return? Integer only.", "answer": "1136", "skill": "code", "split": "test"}
+{"prompt": "Une voiture roule à 263 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "131.5", "skill": "science", "split": "test"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-270-214-385", "answer": "ref-270-214-385", "skill": "instructions", "split": "test"}
+{"prompt": "If all 390 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "test"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 291, 373, 394", "answer": "291, 373, 394", "skill": "instructions", "split": "test"}
+{"prompt": "What is 324+350-336? Answer with the number only.", "answer": "338", "skill": "math", "split": "test"}
+{"prompt": "Un prix de 299 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "14.95", "skill": "math", "split": "test"}
+{"prompt": "Résous 14x + 358 = 456. Donne x uniquement.", "answer": "7", "skill": "logic", "split": "test"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: delta, cloud, green, moon", "answer": "cloud, delta, green, moon", "skill": "instructions", "split": "test"}
+{"prompt": "Quel est le résultat de Python : len(set([390, 376, 373, 378, 377, 390])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "test"}
+{"prompt": "Python: what does sum(x for x in [322, 329, 326, 310, 316, 325] if x % 2 == 0) return? Integer only.", "answer": "1274", "skill": "code", "split": "test"}
+{"prompt": "Une voiture roule à 394 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "197", "skill": "science", "split": "test"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-261-390-255", "answer": "ref-261-390-255", "skill": "instructions", "split": "test"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 269, 343, 235", "answer": "235, 269, 343", "skill": "instructions", "split": "test"}
+{"prompt": "Why is a checksum useful?", "answer": "It helps detect accidental data corruption.", "skill": "knowledge", "split": "test"}
+{"prompt": "Quel est le rôle du noyau d'un système d'exploitation ?", "answer": "Il gère les ressources matérielles et fournit des mécanismes de gestion des processus, de la mémoire et des entrées-sorties.", "skill": "knowledge", "split": "test"}
+{"prompt": "Who wrote Frankenstein?", "answer": "Mary Shelley.", "skill": "knowledge", "split": "test"}
+{"prompt": "Quelle est la formule de la vitesse moyenne ?", "answer": "La distance parcourue divisée par la durée écoulée.", "skill": "knowledge", "split": "test"}
+{"prompt": "Translate into English: La réunion commence demain.", "answer": "The meeting starts tomorrow.", "skill": "knowledge", "split": "test"}

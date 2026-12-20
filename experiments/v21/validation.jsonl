@@ -1,0 +1,45 @@
+{"prompt": "What is 222+352-245? Answer with the number only.", "answer": "329", "skill": "math", "split": "validation"}
+{"prompt": "Un prix de 376 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "94", "skill": "math", "split": "validation"}
+{"prompt": "Résous 9x + 391 = 472. Donne x uniquement.", "answer": "9", "skill": "logic", "split": "validation"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: tiger, lime, pearl, green", "answer": "green, lime, pearl, tiger", "skill": "instructions", "split": "validation"}
+{"prompt": "Quel est le résultat de Python : len(set([258, 275, 270, 265, 268, 258])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "validation"}
+{"prompt": "Python: what does sum(x for x in [366, 363, 365, 360, 356, 348] if x % 2 == 0) return? Integer only.", "answer": "1430", "skill": "code", "split": "validation"}
+{"prompt": "Une voiture roule à 287 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "143.5", "skill": "science", "split": "validation"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-372-296-390", "answer": "ref-372-296-390", "skill": "instructions", "split": "validation"}
+{"prompt": "If all 344 items are distributed equally among 8 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "validation"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 212, 334, 216", "answer": "212, 216, 334", "skill": "instructions", "split": "validation"}
+{"prompt": "What is 301+310-248? Answer with the number only.", "answer": "363", "skill": "math", "split": "validation"}
+{"prompt": "Un prix de 338 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "169", "skill": "math", "split": "validation"}
+{"prompt": "Résous 13x + 307 = 502. Donne x uniquement.", "answer": "15", "skill": "logic", "split": "validation"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: echo, tiger, stone, opal", "answer": "echo, opal, stone, tiger", "skill": "instructions", "split": "validation"}
+{"prompt": "Quel est le résultat de Python : len(set([391, 379, 384, 387, 390, 391])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "validation"}
+{"prompt": "Python: what does sum(x for x in [221, 239, 238, 232, 225, 222] if x % 2 == 0) return? Integer only.", "answer": "692", "skill": "code", "split": "validation"}
+{"prompt": "Une voiture roule à 334 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "167", "skill": "science", "split": "validation"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-238-354-226", "answer": "ref-238-354-226", "skill": "instructions", "split": "validation"}
+{"prompt": "If all 305 items are distributed equally among 8 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "validation"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 284, 339, 241", "answer": "241, 284, 339", "skill": "instructions", "split": "validation"}
+{"prompt": "What is 205+377-353? Answer with the number only.", "answer": "229", "skill": "math", "split": "validation"}
+{"prompt": "Un prix de 307 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "153.5", "skill": "math", "split": "validation"}
+{"prompt": "Résous 7x + 254 = 275. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "validation"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: harbor, stone, quartz, north", "answer": "harbor, north, quartz, stone", "skill": "instructions", "split": "validation"}
+{"prompt": "Quel est le résultat de Python : len(set([358, 365, 368, 357, 354, 358])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "validation"}
+{"prompt": "Python: what does sum(x for x in [233, 238, 237, 227, 219, 217] if x % 2 == 0) return? Integer only.", "answer": "238", "skill": "code", "split": "validation"}
+{"prompt": "Une voiture roule à 317 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "158.5", "skill": "science", "split": "validation"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-319-362-285", "answer": "ref-319-362-285", "skill": "instructions", "split": "validation"}
+{"prompt": "If all 324 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "validation"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 260, 362, 268", "answer": "260, 268, 362", "skill": "instructions", "split": "validation"}
+{"prompt": "What is 354+388-248? Answer with the number only.", "answer": "494", "skill": "math", "split": "validation"}
+{"prompt": "Un prix de 368 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "184", "skill": "math", "split": "validation"}
+{"prompt": "Résous 13x + 301 = 353. Donne x uniquement.", "answer": "4", "skill": "logic", "split": "validation"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: lime, kite, pearl, ruby", "answer": "kite, lime, pearl, ruby", "skill": "instructions", "split": "validation"}
+{"prompt": "Quel est le résultat de Python : len(set([240, 233, 238, 234, 247, 240])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "validation"}
+{"prompt": "Python: what does sum(x for x in [368, 348, 366, 354, 344, 367] if x % 2 == 0) return? Integer only.", "answer": "1780", "skill": "code", "split": "validation"}
+{"prompt": "Une voiture roule à 330 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "165", "skill": "science", "split": "validation"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-227-338-288", "answer": "ref-227-338-288", "skill": "instructions", "split": "validation"}
+{"prompt": "If all 330 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "validation"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 284, 272, 281", "answer": "272, 281, 284", "skill": "instructions", "split": "validation"}
+{"prompt": "Quelle est la différence entre une éclipse lunaire et une éclipse solaire ?", "answer": "Une éclipse lunaire survient lorsque la Terre masque la lumière solaire atteignant la Lune ; une éclipse solaire lorsque la Lune masque le Soleil vu depuis la Terre.", "skill": "knowledge", "split": "validation"}
+{"prompt": "What is the capital of Australia?", "answer": "Canberra.", "skill": "knowledge", "split": "validation"}
+{"prompt": "Pourquoi un objet tombe-t-il dans le vide ?", "answer": "La gravitation lui impose une accélération vers la masse qui l'attire.", "skill": "knowledge", "split": "validation"}
+{"prompt": "What is a mutex used for?", "answer": "Mutual exclusion protects a shared resource from concurrent access by multiple threads.", "skill": "knowledge", "split": "validation"}
+{"prompt": "Donne la différence entre TCP et UDP.", "answer": "TCP assure un flux ordonné et fiable par retransmission ; UDP transmet des datagrammes sans garantie de livraison ni d'ordre.", "skill": "knowledge", "split": "validation"}

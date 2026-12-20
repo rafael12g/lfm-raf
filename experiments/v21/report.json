@@ -1,0 +1,283 @@
+{
+  "total_parameters": 1728801536,
+  "selected_parameters": 307374592,
+  "changed_parameters_fp32": 307349011,
+  "changed_parameters_deployment": 37012617,
+  "parameter_tensors_with_nonzero_grad": 54,
+  "selected_tensors": 54,
+  "steps": 40,
+  "corpus_size": 1000,
+  "used_training_examples": 40,
+  "validation_before": {
+    "loss": 2.8549541058018804,
+    "teacher_forced_accuracy": 0.6,
+    "tokens": 40,
+    "examples": 8
+  },
+  "validation_after": {
+    "loss": 2.094156165097229,
+    "teacher_forced_accuracy": 0.7,
+    "tokens": 40,
+    "examples": 8
+  },
+  "test_before": {
+    "loss": 2.36810838290163,
+    "teacher_forced_accuracy": 0.6756756756756757,
+    "tokens": 37,
+    "examples": 8
+  },
+  "test_after": {
+    "loss": 1.8739597994387402,
+    "teacher_forced_accuracy": 0.8108108108108109,
+    "tokens": 37,
+    "examples": 8
+  },
+  "seconds": 180.36,
+  "checkpoint_sha256": "6cd7efa450fc2f55c45b1b145131c8d255df3abac459dd57b1455fb3d779f400",
+  "history": [
+    {
+      "step": 1,
+      "loss": 2.9895834922790527,
+      "tokens": 16,
+      "teacher_forced_accuracy": 0.375
+    },
+    {
+      "step": 2,
+      "loss": 8.677088737487793,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.0
+    },
+    {
+      "step": 3,
+      "loss": 2.17663836479187,
+      "tokens": 7,
+      "teacher_forced_accuracy": 0.7142857142857143
+    },
+    {
+      "step": 4,
+      "loss": 0.5161994695663452,
+      "tokens": 5,
+      "teacher_forced_accuracy": 0.8
+    },
+    {
+      "step": 5,
+      "loss": 1.0238510370254517,
+      "tokens": 8,
+      "teacher_forced_accuracy": 0.625
+    },
+    {
+      "step": 6,
+      "loss": 7.676727771759033,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.0
+    },
+    {
+      "step": 7,
+      "loss": 2.4697988033294678,
+      "tokens": 15,
+      "teacher_forced_accuracy": 0.6
+    },
+    {
+      "step": 8,
+      "loss": 7.30784273147583,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.0
+    },
+    {
+      "step": 9,
+      "loss": 2.676539897918701,
+      "tokens": 21,
+      "teacher_forced_accuracy": 0.42857142857142855
+    },
+    {
+      "step": 10,
+      "loss": 0.20813719928264618,
+      "tokens": 10,
+      "teacher_forced_accuracy": 0.8
+    },
+    {
+      "step": 11,
+      "loss": 3.3721203804016113,
+      "tokens": 18,
+      "teacher_forced_accuracy": 0.4444444444444444
+    },
+    {
+      "step": 12,
+      "loss": 6.362461566925049,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.0
+    },
+    {
+      "step": 13,
+      "loss": 0.2677951455116272,
+      "tokens": 8,
+      "teacher_forced_accuracy": 0.875
+    },
+    {
+      "step": 14,
+      "loss": 0.1078350767493248,
+      "tokens": 10,
+      "teacher_forced_accuracy": 0.9
+    },
+    {
+      "step": 15,
+      "loss": 2.4877331256866455,
+      "tokens": 6,
+      "teacher_forced_accuracy": 0.5
+    },
+    {
+      "step": 16,
+      "loss": 5.835275173187256,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.3333333333333333
+    },
+    {
+      "step": 17,
+      "loss": 1.8663686513900757,
+      "tokens": 23,
+      "teacher_forced_accuracy": 0.6086956521739131
+    },
+    {
+      "step": 18,
+      "loss": 5.43867826461792,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.3333333333333333
+    },
+    {
+      "step": 19,
+      "loss": 3.547245979309082,
+      "tokens": 22,
+      "teacher_forced_accuracy": 0.5
+    },
+    {
+      "step": 20,
+      "loss": 5.975622177124023,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.0
+    },
+    {
+      "step": 21,
+      "loss": 1.9711499214172363,
+      "tokens": 29,
+      "teacher_forced_accuracy": 0.5172413793103449
+    },
+    {
+      "step": 22,
+      "loss": 7.082037448883057,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.3333333333333333
+    },
+    {
+      "step": 23,
+      "loss": 2.8596603870391846,
+      "tokens": 22,
+      "teacher_forced_accuracy": 0.5454545454545454
+    },
+    {
+      "step": 24,
+      "loss": 5.526313781738281,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.3333333333333333
+    },
+    {
+      "step": 25,
+      "loss": 2.165341854095459,
+      "tokens": 18,
+      "teacher_forced_accuracy": 0.6111111111111112
+    },
+    {
+      "step": 26,
+      "loss": 0.03174454718828201,
+      "tokens": 9,
+      "teacher_forced_accuracy": 1.0
+    },
+    {
+      "step": 27,
+      "loss": 3.263573408126831,
+      "tokens": 22,
+      "teacher_forced_accuracy": 0.4090909090909091
+    },
+    {
+      "step": 28,
+      "loss": 0.07098640501499176,
+      "tokens": 10,
+      "teacher_forced_accuracy": 1.0
+    },
+    {
+      "step": 29,
+      "loss": 4.359495162963867,
+      "tokens": 19,
+      "teacher_forced_accuracy": 0.2631578947368421
+    },
+    {
+      "step": 30,
+      "loss": 7.362203121185303,
+      "tokens": 4,
+      "teacher_forced_accuracy": 0.25
+    },
+    {
+      "step": 31,
+      "loss": 3.097898483276367,
+      "tokens": 23,
+      "teacher_forced_accuracy": 0.4782608695652174
+    },
+    {
+      "step": 32,
+      "loss": 3.8077847957611084,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.6666666666666666
+    },
+    {
+      "step": 33,
+      "loss": 2.0810084342956543,
+      "tokens": 6,
+      "teacher_forced_accuracy": 0.6666666666666666
+    },
+    {
+      "step": 34,
+      "loss": 1.1736012697219849,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.6666666666666666
+    },
+    {
+      "step": 35,
+      "loss": 2.6416335105895996,
+      "tokens": 28,
+      "teacher_forced_accuracy": 0.5714285714285714
+    },
+    {
+      "step": 36,
+      "loss": 1.1587589979171753,
+      "tokens": 5,
+      "teacher_forced_accuracy": 0.8
+    },
+    {
+      "step": 37,
+      "loss": 3.836994171142578,
+      "tokens": 14,
+      "teacher_forced_accuracy": 0.42857142857142855
+    },
+    {
+      "step": 38,
+      "loss": 0.8398623466491699,
+      "tokens": 9,
+      "teacher_forced_accuracy": 0.8888888888888888
+    },
+    {
+      "step": 39,
+      "loss": 2.7311997413635254,
+      "tokens": 11,
+      "teacher_forced_accuracy": 0.45454545454545453
+    },
+    {
+      "step": 40,
+      "loss": 3.2628965377807617,
+      "tokens": 3,
+      "teacher_forced_accuracy": 0.6666666666666666
+    }
+  ],
+  "pinned_base_revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+  "note": "Teacher-forced token metrics on a small synthetic seed corpus; no proof of broad generation gains, no GPU performance measured.",
+  "base_sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+  "runtime": "PyTorch 2.8.0 CPU, Transformers 5.12.1, BF16 autocast with FP32 trainable weights; eager no-cache single unpadded sequences; compatibility shims for unavailable fused helpers. No attention sliding beyond 256 tokens."
+}
