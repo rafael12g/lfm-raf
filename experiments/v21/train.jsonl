@@ -1,0 +1,1000 @@
+{"prompt": "What is 32+154-51? Answer with the number only.", "answer": "135", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 151 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "30.2", "skill": "math", "split": "train"}
+{"prompt": "Résous 4x + 95 = 139. Donne x uniquement.", "answer": "11", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: kite, ivory, delta, jade", "answer": "delta, ivory, jade, kite", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([32, 28, 45, 29, 40, 32])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [133, 120, 123, 138, 144, 132] if x % 2 == 0) return? Integer only.", "answer": "534", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 133 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "66.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-167-149-61", "answer": "ref-167-149-61", "skill": "instructions", "split": "train"}
+{"prompt": "If all 184 items are distributed equally among 8 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 160, 168, 48", "answer": "48, 160, 168", "skill": "instructions", "split": "train"}
+{"prompt": "What is 74+120-70? Answer with the number only.", "answer": "124", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 56 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "14", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 161 = 179. Donne x uniquement.", "answer": "9", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: quartz, pearl, lime, north", "answer": "lime, north, pearl, quartz", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([166, 161, 159, 173, 171, 166])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [144, 140, 151, 145, 150, 148] if x % 2 == 0) return? Integer only.", "answer": "582", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 96 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "48", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-133-98-99", "answer": "ref-133-98-99", "skill": "instructions", "split": "train"}
+{"prompt": "If all 32 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 128, 46, 139", "answer": "46, 128, 139", "skill": "instructions", "split": "train"}
+{"prompt": "What is 38+140-150? Answer with the number only.", "answer": "28", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 136 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "13.6", "skill": "math", "split": "train"}
+{"prompt": "Résous 3x + 187 = 196. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: jade, opal, delta, green", "answer": "delta, green, jade, opal", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([192, 183, 179, 191, 188, 192])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [201, 202, 195, 192, 190, 205] if x % 2 == 0) return? Integer only.", "answer": "584", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 151 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "75.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-27-92-188", "answer": "ref-27-92-188", "skill": "instructions", "split": "train"}
+{"prompt": "If all 74 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 155, 140, 149", "answer": "140, 149, 155", "skill": "instructions", "split": "train"}
+{"prompt": "What is 55+103-152? Answer with the number only.", "answer": "6", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 87 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "43.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 11x + 186 = 274. Donne x uniquement.", "answer": "8", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: echo, blue, opal, delta", "answer": "blue, delta, echo, opal", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([160, 166, 164, 162, 168, 160])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [125, 138, 118, 135, 131, 129] if x % 2 == 0) return? Integer only.", "answer": "256", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 126 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "63", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-113-44-102", "answer": "ref-113-44-102", "skill": "instructions", "split": "train"}
+{"prompt": "If all 132 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 114, 32, 96", "answer": "32, 96, 114", "skill": "instructions", "split": "train"}
+{"prompt": "What is 88+91-43? Answer with the number only.", "answer": "136", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 78 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "7.8", "skill": "math", "split": "train"}
+{"prompt": "Résous 3x + 141 = 180. Donne x uniquement.", "answer": "13", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: blue, stone, north, wind", "answer": "blue, north, stone, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([63, 73, 74, 57, 64, 63])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [78, 72, 87, 83, 73, 71] if x % 2 == 0) return? Integer only.", "answer": "150", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 136 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "68", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-124-169-78", "answer": "ref-124-169-78", "skill": "instructions", "split": "train"}
+{"prompt": "If all 111 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 56, 109, 138", "answer": "56, 109, 138", "skill": "instructions", "split": "train"}
+{"prompt": "What is 164+77-163? Answer with the number only.", "answer": "78", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 135 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "67.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 11x + 52 = 85. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: quartz, ivory, pearl, lime", "answer": "ivory, lime, pearl, quartz", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([149, 136, 143, 145, 153, 149])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [67, 51, 69, 64, 54, 70] if x % 2 == 0) return? Integer only.", "answer": "188", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 138 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "69", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-143-43-92", "answer": "ref-143-43-92", "skill": "instructions", "split": "train"}
+{"prompt": "If all 123 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 168, 21, 82", "answer": "21, 82, 168", "skill": "instructions", "split": "train"}
+{"prompt": "What is 42+90-84? Answer with the number only.", "answer": "48", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 145 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "36.25", "skill": "math", "split": "train"}
+{"prompt": "Résous 14x + 139 = 167. Donne x uniquement.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: north, amber, ivory, tiger", "answer": "amber, ivory, north, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([153, 155, 151, 148, 164, 153])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [28, 48, 29, 44, 41, 49] if x % 2 == 0) return? Integer only.", "answer": "120", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 30 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "15", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-146-100-116", "answer": "ref-146-100-116", "skill": "instructions", "split": "train"}
+{"prompt": "If all 107 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 176, 35, 32", "answer": "32, 35, 176", "skill": "instructions", "split": "train"}
+{"prompt": "What is 113+67-50? Answer with the number only.", "answer": "130", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 184 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "36.8", "skill": "math", "split": "train"}
+{"prompt": "Résous 3x + 181 = 211. Donne x uniquement.", "answer": "10", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: blue, tiger, fern, ivory", "answer": "blue, fern, ivory, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([168, 174, 185, 183, 170, 168])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [48, 46, 32, 49, 51, 39] if x % 2 == 0) return? Integer only.", "answer": "126", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 64 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "32", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-69-85-47", "answer": "ref-69-85-47", "skill": "instructions", "split": "train"}
+{"prompt": "If all 63 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 150, 127, 74", "answer": "74, 127, 150", "skill": "instructions", "split": "train"}
+{"prompt": "What is 158+39-173? Answer with the number only.", "answer": "24", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 155 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "77.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 4x + 102 = 150. Donne x uniquement.", "answer": "12", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: amber, blue, ivory, jade", "answer": "amber, blue, ivory, jade", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([146, 131, 141, 145, 129, 146])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [187, 180, 184, 174, 182, 188] if x % 2 == 0) return? Integer only.", "answer": "908", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 92 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "46", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-167-101-45", "answer": "ref-167-101-45", "skill": "instructions", "split": "train"}
+{"prompt": "If all 144 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 122, 59, 33", "answer": "33, 59, 122", "skill": "instructions", "split": "train"}
+{"prompt": "What is 121+173-76? Answer with the number only.", "answer": "218", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 81 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "16.2", "skill": "math", "split": "train"}
+{"prompt": "Résous 7x + 143 = 227. Donne x uniquement.", "answer": "12", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: pearl, blue, echo, ruby", "answer": "blue, echo, pearl, ruby", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([31, 36, 41, 40, 30, 31])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [101, 100, 107, 106, 103, 114] if x % 2 == 0) return? Integer only.", "answer": "320", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 178 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "89", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-26-79-162", "answer": "ref-26-79-162", "skill": "instructions", "split": "train"}
+{"prompt": "If all 72 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 24, 54, 177", "answer": "24, 54, 177", "skill": "instructions", "split": "train"}
+{"prompt": "What is 29+95-40? Answer with the number only.", "answer": "84", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 110 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "27.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 8x + 115 = 179. Donne x uniquement.", "answer": "8", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: cloud, stone, lime, echo", "answer": "cloud, echo, lime, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([82, 79, 87, 83, 86, 82])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [118, 125, 123, 108, 120, 121] if x % 2 == 0) return? Integer only.", "answer": "346", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 91 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "45.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-187-42-134", "answer": "ref-187-42-134", "skill": "instructions", "split": "train"}
+{"prompt": "If all 41 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 154, 55, 179", "answer": "55, 154, 179", "skill": "instructions", "split": "train"}
+{"prompt": "What is 169+75-114? Answer with the number only.", "answer": "130", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 55 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "13.75", "skill": "math", "split": "train"}
+{"prompt": "Résous 4x + 88 = 128. Donne x uniquement.", "answer": "10", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: wind, amber, fern, opal", "answer": "amber, fern, opal, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([178, 179, 170, 181, 183, 178])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [57, 74, 58, 70, 56, 67] if x % 2 == 0) return? Integer only.", "answer": "258", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 29 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "14.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-86-170-97", "answer": "ref-86-170-97", "skill": "instructions", "split": "train"}
+{"prompt": "If all 91 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 162, 39, 114", "answer": "39, 114, 162", "skill": "instructions", "split": "train"}
+{"prompt": "What is 179+150-114? Answer with the number only.", "answer": "215", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 23 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "4.6", "skill": "math", "split": "train"}
+{"prompt": "Résous 9x + 67 = 112. Donne x uniquement.", "answer": "5", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: blue, quartz, harbor, lime", "answer": "blue, harbor, lime, quartz", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([53, 58, 65, 68, 55, 53])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [58, 67, 59, 64, 51, 49] if x % 2 == 0) return? Integer only.", "answer": "122", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 49 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "24.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-74-108-155", "answer": "ref-74-108-155", "skill": "instructions", "split": "train"}
+{"prompt": "If all 60 items are distributed equally among 8 boxes, how many items remain? Integer only.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 120, 157, 147", "answer": "120, 147, 157", "skill": "instructions", "split": "train"}
+{"prompt": "What is 97+107-82? Answer with the number only.", "answer": "122", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 60 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "15", "skill": "math", "split": "train"}
+{"prompt": "Résous 14x + 24 = 66. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: north, violet, quartz, blue", "answer": "blue, north, quartz, violet", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([158, 173, 162, 166, 172, 158])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [185, 179, 178, 193, 177, 184] if x % 2 == 0) return? Integer only.", "answer": "362", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 159 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "79.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-180-143-133", "answer": "ref-180-143-133", "skill": "instructions", "split": "train"}
+{"prompt": "If all 40 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 170, 179, 78", "answer": "78, 170, 179", "skill": "instructions", "split": "train"}
+{"prompt": "What is 135+48-185? Answer with the number only.", "answer": "-2", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 27 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "13.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 7x + 189 = 238. Donne x uniquement.", "answer": "7", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: fern, pearl, tiger, kite", "answer": "fern, kite, pearl, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([141, 145, 152, 153, 151, 141])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [128, 114, 126, 113, 129, 125] if x % 2 == 0) return? Integer only.", "answer": "368", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 77 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "38.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-26-63-167", "answer": "ref-26-63-167", "skill": "instructions", "split": "train"}
+{"prompt": "If all 70 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 127, 22, 112", "answer": "22, 112, 127", "skill": "instructions", "split": "train"}
+{"prompt": "What is 68+43-189? Answer with the number only.", "answer": "-78", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 34 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "17", "skill": "math", "split": "train"}
+{"prompt": "Résous 10x + 123 = 273. Donne x uniquement.", "answer": "15", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: kite, cloud, amber, wind", "answer": "amber, cloud, kite, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([137, 153, 144, 143, 138, 137])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [52, 66, 46, 60, 65, 64] if x % 2 == 0) return? Integer only.", "answer": "288", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 148 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "74", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-156-43-161", "answer": "ref-156-43-161", "skill": "instructions", "split": "train"}
+{"prompt": "If all 144 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 24, 174, 93", "answer": "24, 93, 174", "skill": "instructions", "split": "train"}
+{"prompt": "What is 49+72-173? Answer with the number only.", "answer": "-52", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 182 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "45.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 15x + 34 = 64. Donne x uniquement.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: echo, jade, opal, lime", "answer": "echo, jade, lime, opal", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([169, 167, 163, 173, 175, 169])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [137, 150, 144, 151, 155, 145] if x % 2 == 0) return? Integer only.", "answer": "294", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 141 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "70.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-114-21-126", "answer": "ref-114-21-126", "skill": "instructions", "split": "train"}
+{"prompt": "If all 119 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "5", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 98, 66, 51", "answer": "51, 66, 98", "skill": "instructions", "split": "train"}
+{"prompt": "What is 104+59-149? Answer with the number only.", "answer": "14", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 93 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "9.3", "skill": "math", "split": "train"}
+{"prompt": "Résous 9x + 71 = 134. Donne x uniquement.", "answer": "7", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: wind, lime, harbor, quartz", "answer": "harbor, lime, quartz, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([84, 96, 87, 82, 94, 84])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [197, 203, 198, 191, 208, 188] if x % 2 == 0) return? Integer only.", "answer": "594", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 186 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "93", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-97-102-107", "answer": "ref-97-102-107", "skill": "instructions", "split": "train"}
+{"prompt": "If all 64 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 74, 84, 158", "answer": "74, 84, 158", "skill": "instructions", "split": "train"}
+{"prompt": "What is 132+171-73? Answer with the number only.", "answer": "230", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 172 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "86", "skill": "math", "split": "train"}
+{"prompt": "Résous 15x + 187 = 337. Donne x uniquement.", "answer": "10", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: jade, green, pearl, fern", "answer": "fern, green, jade, pearl", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([69, 62, 65, 59, 64, 69])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [122, 130, 131, 126, 118, 139] if x % 2 == 0) return? Integer only.", "answer": "496", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-156-165-50", "answer": "ref-156-165-50", "skill": "instructions", "split": "train"}
+{"prompt": "If all 42 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 159, 137, 158", "answer": "137, 158, 159", "skill": "instructions", "split": "train"}
+{"prompt": "What is 107+124-183? Answer with the number only.", "answer": "48", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 181 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "36.2", "skill": "math", "split": "train"}
+{"prompt": "Résous 8x + 65 = 153. Donne x uniquement.", "answer": "11", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: quartz, cloud, harbor, amber", "answer": "amber, cloud, harbor, quartz", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([159, 149, 158, 162, 161, 159])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [169, 163, 173, 168, 162, 172] if x % 2 == 0) return? Integer only.", "answer": "502", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 74 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "37", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-77-68-187", "answer": "ref-77-68-187", "skill": "instructions", "split": "train"}
+{"prompt": "If all 76 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 23, 90, 153", "answer": "23, 90, 153", "skill": "instructions", "split": "train"}
+{"prompt": "What is 55+142-92? Answer with the number only.", "answer": "105", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 43 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "10.75", "skill": "math", "split": "train"}
+{"prompt": "Résous 14x + 110 = 250. Donne x uniquement.", "answer": "10", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: ruby, stone, green, harbor", "answer": "green, harbor, ruby, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([162, 155, 157, 168, 166, 162])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [83, 79, 86, 96, 84, 77] if x % 2 == 0) return? Integer only.", "answer": "266", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 156 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "78", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-133-66-61", "answer": "ref-133-66-61", "skill": "instructions", "split": "train"}
+{"prompt": "If all 151 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 132, 73, 71", "answer": "71, 73, 132", "skill": "instructions", "split": "train"}
+{"prompt": "What is 159+83-156? Answer with the number only.", "answer": "86", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 176 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "8.8", "skill": "math", "split": "train"}
+{"prompt": "Résous 4x + 43 = 67. Donne x uniquement.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: echo, ivory, wind, north", "answer": "echo, ivory, north, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([61, 58, 64, 59, 51, 61])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [47, 28, 32, 31, 35, 33] if x % 2 == 0) return? Integer only.", "answer": "60", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-45-138-64", "answer": "ref-45-138-64", "skill": "instructions", "split": "train"}
+{"prompt": "If all 181 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 157, 78, 156", "answer": "78, 156, 157", "skill": "instructions", "split": "train"}
+{"prompt": "What is 85+75-127? Answer with the number only.", "answer": "33", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 48 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "12", "skill": "math", "split": "train"}
+{"prompt": "Résous 3x + 117 = 135. Donne x uniquement.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: cloud, opal, kite, jade", "answer": "cloud, jade, kite, opal", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([139, 152, 148, 140, 150, 139])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [30, 48, 37, 50, 33, 41] if x % 2 == 0) return? Integer only.", "answer": "128", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 135 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "67.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-98-131-166", "answer": "ref-98-131-166", "skill": "instructions", "split": "train"}
+{"prompt": "If all 73 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 160, 117, 162", "answer": "117, 160, 162", "skill": "instructions", "split": "train"}
+{"prompt": "What is 102+156-128? Answer with the number only.", "answer": "130", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 51 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "25.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 8x + 107 = 227. Donne x uniquement.", "answer": "15", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: pearl, amber, tiger, north", "answer": "amber, north, pearl, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([57, 49, 41, 52, 58, 57])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [102, 104, 108, 109, 105, 98] if x % 2 == 0) return? Integer only.", "answer": "412", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 97 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "48.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-179-105-83", "answer": "ref-179-105-83", "skill": "instructions", "split": "train"}
+{"prompt": "If all 101 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 142, 51, 107", "answer": "51, 107, 142", "skill": "instructions", "split": "train"}
+{"prompt": "What is 149+96-77? Answer with the number only.", "answer": "168", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 25 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "1.25", "skill": "math", "split": "train"}
+{"prompt": "Résous 6x + 146 = 158. Donne x uniquement.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: fern, echo, moon, tiger", "answer": "echo, fern, moon, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([174, 168, 165, 164, 179, 174])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [168, 167, 150, 149, 158, 169] if x % 2 == 0) return? Integer only.", "answer": "476", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 111 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "55.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-168-80-179", "answer": "ref-168-80-179", "skill": "instructions", "split": "train"}
+{"prompt": "If all 127 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 186, 68, 93", "answer": "68, 93, 186", "skill": "instructions", "split": "train"}
+{"prompt": "What is 92+68-175? Answer with the number only.", "answer": "-15", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 75 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "18.75", "skill": "math", "split": "train"}
+{"prompt": "Résous 5x + 88 = 108. Donne x uniquement.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: harbor, quartz, pearl, ivory", "answer": "harbor, ivory, pearl, quartz", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([144, 145, 146, 142, 153, 144])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [207, 189, 208, 201, 191, 197] if x % 2 == 0) return? Integer only.", "answer": "208", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 103 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "51.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-95-121-108", "answer": "ref-95-121-108", "skill": "instructions", "split": "train"}
+{"prompt": "If all 189 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 160, 116, 123", "answer": "116, 123, 160", "skill": "instructions", "split": "train"}
+{"prompt": "What is 167+128-27? Answer with the number only.", "answer": "268", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 131 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "65.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 7x + 50 = 134. Donne x uniquement.", "answer": "12", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: opal, kite, delta, amber", "answer": "amber, delta, kite, opal", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([157, 155, 146, 154, 142, 157])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [155, 165, 168, 162, 152, 163] if x % 2 == 0) return? Integer only.", "answer": "482", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 170 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "85", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-128-186-185", "answer": "ref-128-186-185", "skill": "instructions", "split": "train"}
+{"prompt": "If all 70 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 93, 48, 128", "answer": "48, 93, 128", "skill": "instructions", "split": "train"}
+{"prompt": "What is 181+137-80? Answer with the number only.", "answer": "238", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 165 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "33", "skill": "math", "split": "train"}
+{"prompt": "Résous 8x + 176 = 208. Donne x uniquement.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: ruby, amber, green, stone", "answer": "amber, green, ruby, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([69, 58, 70, 61, 59, 69])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [197, 187, 183, 201, 199, 196] if x % 2 == 0) return? Integer only.", "answer": "196", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 112 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "56", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-49-149-140", "answer": "ref-49-149-140", "skill": "instructions", "split": "train"}
+{"prompt": "If all 89 items are distributed equally among 8 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 107, 122, 156", "answer": "107, 122, 156", "skill": "instructions", "split": "train"}
+{"prompt": "What is 126+88-127? Answer with the number only.", "answer": "87", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 166 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "41.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 10x + 38 = 128. Donne x uniquement.", "answer": "9", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: north, tiger, stone, amber", "answer": "amber, north, stone, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([128, 138, 124, 133, 127, 128])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [122, 128, 116, 113, 112, 115] if x % 2 == 0) return? Integer only.", "answer": "478", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 45 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "22.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-183-169-144", "answer": "ref-183-169-144", "skill": "instructions", "split": "train"}
+{"prompt": "If all 28 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 67, 72, 28", "answer": "28, 67, 72", "skill": "instructions", "split": "train"}
+{"prompt": "What is 98+175-148? Answer with the number only.", "answer": "125", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 95 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "9.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 11x + 151 = 283. Donne x uniquement.", "answer": "12", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: north, violet, echo, blue", "answer": "blue, echo, north, violet", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([38, 29, 35, 25, 28, 38])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [189, 179, 188, 173, 171, 190] if x % 2 == 0) return? Integer only.", "answer": "378", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 24 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "12", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-130-181-55", "answer": "ref-130-181-55", "skill": "instructions", "split": "train"}
+{"prompt": "If all 182 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 161, 83, 172", "answer": "83, 161, 172", "skill": "instructions", "split": "train"}
+{"prompt": "What is 155+188-161? Answer with the number only.", "answer": "182", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 32 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "3.2", "skill": "math", "split": "train"}
+{"prompt": "Résous 11x + 100 = 221. Donne x uniquement.", "answer": "11", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: north, opal, wind, echo", "answer": "echo, north, opal, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([89, 87, 85, 81, 92, 89])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [163, 160, 159, 162, 158, 176] if x % 2 == 0) return? Integer only.", "answer": "656", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 169 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "84.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-129-131-115", "answer": "ref-129-131-115", "skill": "instructions", "split": "train"}
+{"prompt": "If all 86 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 57, 99, 130", "answer": "57, 99, 130", "skill": "instructions", "split": "train"}
+{"prompt": "What is 176+167-82? Answer with the number only.", "answer": "261", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 70 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "7", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 189 = 195. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: harbor, kite, delta, jade", "answer": "delta, harbor, jade, kite", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([186, 180, 176, 169, 175, 186])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [116, 106, 107, 99, 104, 113] if x % 2 == 0) return? Integer only.", "answer": "326", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 131 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "65.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-24-25-91", "answer": "ref-24-25-91", "skill": "instructions", "split": "train"}
+{"prompt": "If all 67 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 103, 53, 163", "answer": "53, 103, 163", "skill": "instructions", "split": "train"}
+{"prompt": "What is 25+91-136? Answer with the number only.", "answer": "-20", "skill": "math", "split": "train"}
+{"prompt": "Résous 14x + 65 = 135. Donne x uniquement.", "answer": "5", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: kite, fern, ruby, wind", "answer": "fern, kite, ruby, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([163, 180, 165, 174, 167, 163])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [127, 132, 138, 120, 136, 128] if x % 2 == 0) return? Integer only.", "answer": "654", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 142 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "71", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-185-121-189", "answer": "ref-185-121-189", "skill": "instructions", "split": "train"}
+{"prompt": "If all 133 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 133, 140, 189", "answer": "133, 140, 189", "skill": "instructions", "split": "train"}
+{"prompt": "What is 94+83-21? Answer with the number only.", "answer": "156", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 87 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "21.75", "skill": "math", "split": "train"}
+{"prompt": "Résous 4x + 29 = 45. Donne x uniquement.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: ivory, lime, north, blue", "answer": "blue, ivory, lime, north", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([106, 101, 103, 104, 108, 106])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [44, 38, 32, 54, 50, 34] if x % 2 == 0) return? Integer only.", "answer": "252", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 70 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "35", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-182-166-181", "answer": "ref-182-166-181", "skill": "instructions", "split": "train"}
+{"prompt": "If all 30 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 187, 134, 39", "answer": "39, 134, 187", "skill": "instructions", "split": "train"}
+{"prompt": "What is 47+135-34? Answer with the number only.", "answer": "148", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 108 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "21.6", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 28 = 42. Donne x uniquement.", "answer": "7", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: cloud, opal, north, echo", "answer": "cloud, echo, north, opal", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([68, 55, 67, 57, 72, 68])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [146, 143, 133, 137, 138, 149] if x % 2 == 0) return? Integer only.", "answer": "284", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-177-171-76", "answer": "ref-177-171-76", "skill": "instructions", "split": "train"}
+{"prompt": "If all 147 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 145, 186, 64", "answer": "64, 145, 186", "skill": "instructions", "split": "train"}
+{"prompt": "What is 98+60-64? Answer with the number only.", "answer": "94", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 35 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "17.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 15x + 188 = 233. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: ivory, wind, echo, cloud", "answer": "cloud, echo, ivory, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([113, 116, 102, 105, 104, 113])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [160, 154, 147, 152, 149, 155] if x % 2 == 0) return? Integer only.", "answer": "466", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 55 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "27.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-137-160-22", "answer": "ref-137-160-22", "skill": "instructions", "split": "train"}
+{"prompt": "If all 72 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 186, 140, 138", "answer": "138, 140, 186", "skill": "instructions", "split": "train"}
+{"prompt": "What is 51+110-24? Answer with the number only.", "answer": "137", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 168 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "84", "skill": "math", "split": "train"}
+{"prompt": "Résous 9x + 45 = 72. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: cloud, north, opal, fern", "answer": "cloud, fern, north, opal", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([169, 165, 162, 164, 178, 169])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [157, 171, 162, 166, 159, 177] if x % 2 == 0) return? Integer only.", "answer": "328", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 56 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "28", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-131-110-84", "answer": "ref-131-110-84", "skill": "instructions", "split": "train"}
+{"prompt": "If all 162 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 156, 67, 62", "answer": "62, 67, 156", "skill": "instructions", "split": "train"}
+{"prompt": "What is 44+53-75? Answer with the number only.", "answer": "22", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 54 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "13.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 6x + 168 = 234. Donne x uniquement.", "answer": "11", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: violet, opal, blue, stone", "answer": "blue, opal, stone, violet", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([192, 180, 186, 188, 184, 192])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [180, 190, 197, 193, 200, 183] if x % 2 == 0) return? Integer only.", "answer": "570", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 158 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "79", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-151-31-139", "answer": "ref-151-31-139", "skill": "instructions", "split": "train"}
+{"prompt": "If all 125 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 182, 63, 61", "answer": "61, 63, 182", "skill": "instructions", "split": "train"}
+{"prompt": "What is 139+177-59? Answer with the number only.", "answer": "257", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 38 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "1.9", "skill": "math", "split": "train"}
+{"prompt": "Résous 12x + 62 = 158. Donne x uniquement.", "answer": "8", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: quartz, jade, ivory, harbor", "answer": "harbor, ivory, jade, quartz", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([56, 46, 58, 43, 44, 56])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [171, 185, 165, 168, 163, 181] if x % 2 == 0) return? Integer only.", "answer": "168", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-158-64-183", "answer": "ref-158-64-183", "skill": "instructions", "split": "train"}
+{"prompt": "If all 84 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 173, 86, 69", "answer": "69, 86, 173", "skill": "instructions", "split": "train"}
+{"prompt": "What is 136+62-54? Answer with the number only.", "answer": "144", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 97 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "19.4", "skill": "math", "split": "train"}
+{"prompt": "Résous 5x + 23 = 53. Donne x uniquement.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: opal, pearl, cloud, moon", "answer": "cloud, moon, opal, pearl", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([155, 154, 145, 141, 143, 155])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [103, 98, 84, 92, 85, 83] if x % 2 == 0) return? Integer only.", "answer": "274", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 167 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "83.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-142-89-58", "answer": "ref-142-89-58", "skill": "instructions", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 176, 144, 115", "answer": "115, 144, 176", "skill": "instructions", "split": "train"}
+{"prompt": "What is 151+78-76? Answer with the number only.", "answer": "153", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 58 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "5.8", "skill": "math", "split": "train"}
+{"prompt": "Résous 9x + 170 = 233. Donne x uniquement.", "answer": "7", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: tiger, moon, opal, echo", "answer": "echo, moon, opal, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([138, 147, 134, 143, 136, 138])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [92, 91, 81, 72, 78, 74] if x % 2 == 0) return? Integer only.", "answer": "316", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 57 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "28.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-105-188-187", "answer": "ref-105-188-187", "skill": "instructions", "split": "train"}
+{"prompt": "If all 70 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 98, 109, 84", "answer": "84, 98, 109", "skill": "instructions", "split": "train"}
+{"prompt": "What is 176+89-75? Answer with the number only.", "answer": "190", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 175 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "87.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 11x + 59 = 125. Donne x uniquement.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: amber, delta, tiger, fern", "answer": "amber, delta, fern, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([169, 175, 173, 167, 177, 169])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [84, 103, 97, 104, 102, 86] if x % 2 == 0) return? Integer only.", "answer": "376", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 27 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "13.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-130-186-170", "answer": "ref-130-186-170", "skill": "instructions", "split": "train"}
+{"prompt": "If all 57 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 123, 105, 82", "answer": "82, 105, 123", "skill": "instructions", "split": "train"}
+{"prompt": "What is 107+138-164? Answer with the number only.", "answer": "81", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 101 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "25.25", "skill": "math", "split": "train"}
+{"prompt": "Résous 6x + 58 = 142. Donne x uniquement.", "answer": "14", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: green, jade, kite, ruby", "answer": "green, jade, kite, ruby", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([66, 80, 82, 69, 75, 66])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [78, 63, 73, 65, 83, 77] if x % 2 == 0) return? Integer only.", "answer": "78", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 185 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "92.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-182-34-86", "answer": "ref-182-34-86", "skill": "instructions", "split": "train"}
+{"prompt": "If all 159 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 52, 79, 98", "answer": "52, 79, 98", "skill": "instructions", "split": "train"}
+{"prompt": "What is 181+71-65? Answer with the number only.", "answer": "187", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 88 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "22", "skill": "math", "split": "train"}
+{"prompt": "Résous 12x + 85 = 229. Donne x uniquement.", "answer": "12", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: echo, harbor, amber, lime", "answer": "amber, echo, harbor, lime", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([136, 138, 141, 130, 144, 136])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [111, 101, 113, 103, 94, 109] if x % 2 == 0) return? Integer only.", "answer": "94", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 104 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "52", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-54-158-108", "answer": "ref-54-158-108", "skill": "instructions", "split": "train"}
+{"prompt": "If all 86 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 61, 141, 169", "answer": "61, 141, 169", "skill": "instructions", "split": "train"}
+{"prompt": "What is 116+148-103? Answer with the number only.", "answer": "161", "skill": "math", "split": "train"}
+{"prompt": "Résous 11x + 151 = 305. Donne x uniquement.", "answer": "14", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: moon, blue, lime, delta", "answer": "blue, delta, lime, moon", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([158, 145, 142, 144, 154, 158])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [61, 53, 54, 56, 47, 48] if x % 2 == 0) return? Integer only.", "answer": "158", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 155 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "77.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-164-175-145", "answer": "ref-164-175-145", "skill": "instructions", "split": "train"}
+{"prompt": "If all 51 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 143, 168, 127", "answer": "127, 143, 168", "skill": "instructions", "split": "train"}
+{"prompt": "What is 49+92-116? Answer with the number only.", "answer": "25", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 109 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "5.45", "skill": "math", "split": "train"}
+{"prompt": "Résous 7x + 72 = 177. Donne x uniquement.", "answer": "15", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: harbor, fern, tiger, kite", "answer": "fern, harbor, kite, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([108, 105, 113, 115, 109, 108])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [99, 95, 110, 109, 106, 107] if x % 2 == 0) return? Integer only.", "answer": "216", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 76 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "38", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-167-94-110", "answer": "ref-167-94-110", "skill": "instructions", "split": "train"}
+{"prompt": "If all 174 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 67, 60, 24", "answer": "24, 60, 67", "skill": "instructions", "split": "train"}
+{"prompt": "What is 122+66-94? Answer with the number only.", "answer": "94", "skill": "math", "split": "train"}
+{"prompt": "Résous 14x + 137 = 305. Donne x uniquement.", "answer": "12", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: stone, opal, jade, moon", "answer": "jade, moon, opal, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([124, 129, 139, 128, 130, 124])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [167, 172, 149, 164, 166, 153] if x % 2 == 0) return? Integer only.", "answer": "502", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-132-186-118", "answer": "ref-132-186-118", "skill": "instructions", "split": "train"}
+{"prompt": "If all 95 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "5", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 79, 142, 167", "answer": "79, 142, 167", "skill": "instructions", "split": "train"}
+{"prompt": "What is 177+55-163? Answer with the number only.", "answer": "69", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 144 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "7.2", "skill": "math", "split": "train"}
+{"prompt": "Résous 15x + 147 = 327. Donne x uniquement.", "answer": "12", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: north, amber, fern, cloud", "answer": "amber, cloud, fern, north", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([37, 43, 29, 38, 28, 37])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [81, 84, 64, 62, 67, 65] if x % 2 == 0) return? Integer only.", "answer": "210", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-50-129-42", "answer": "ref-50-129-42", "skill": "instructions", "split": "train"}
+{"prompt": "If all 150 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 125, 65, 172", "answer": "65, 125, 172", "skill": "instructions", "split": "train"}
+{"prompt": "What is 143+62-29? Answer with the number only.", "answer": "176", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 96 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "9.6", "skill": "math", "split": "train"}
+{"prompt": "Résous 11x + 113 = 212. Donne x uniquement.", "answer": "9", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: stone, delta, ruby, north", "answer": "delta, north, ruby, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([199, 188, 198, 195, 193, 199])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [57, 51, 64, 70, 71, 53] if x % 2 == 0) return? Integer only.", "answer": "134", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 127 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "63.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-78-186-72", "answer": "ref-78-186-72", "skill": "instructions", "split": "train"}
+{"prompt": "If all 70 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 105, 24, 113", "answer": "24, 105, 113", "skill": "instructions", "split": "train"}
+{"prompt": "What is 60+128-75? Answer with the number only.", "answer": "113", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 90 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "4.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 75 = 89. Donne x uniquement.", "answer": "7", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: harbor, kite, fern, tiger", "answer": "fern, harbor, kite, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([77, 84, 86, 83, 81, 77])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [126, 125, 130, 113, 122, 116] if x % 2 == 0) return? Integer only.", "answer": "494", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 171 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "85.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-187-23-72", "answer": "ref-187-23-72", "skill": "instructions", "split": "train"}
+{"prompt": "If all 97 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 84, 72, 124", "answer": "72, 84, 124", "skill": "instructions", "split": "train"}
+{"prompt": "What is 62+34-55? Answer with the number only.", "answer": "41", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 130 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "26", "skill": "math", "split": "train"}
+{"prompt": "Résous 10x + 124 = 244. Donne x uniquement.", "answer": "12", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: amber, ruby, blue, violet", "answer": "amber, blue, ruby, violet", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([60, 64, 57, 61, 71, 60])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [111, 103, 104, 99, 116, 93] if x % 2 == 0) return? Integer only.", "answer": "220", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 149 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "74.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-133-116-182", "answer": "ref-133-116-182", "skill": "instructions", "split": "train"}
+{"prompt": "If all 186 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 80, 32, 35", "answer": "32, 35, 80", "skill": "instructions", "split": "train"}
+{"prompt": "What is 83+60-92? Answer with the number only.", "answer": "51", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 170 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "42.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 12x + 155 = 191. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: opal, green, ruby, moon", "answer": "green, moon, opal, ruby", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([118, 117, 113, 115, 111, 118])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [80, 76, 78, 91, 89, 86] if x % 2 == 0) return? Integer only.", "answer": "320", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-63-85-152", "answer": "ref-63-85-152", "skill": "instructions", "split": "train"}
+{"prompt": "If all 107 items are distributed equally among 8 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 89, 39, 79", "answer": "39, 79, 89", "skill": "instructions", "split": "train"}
+{"prompt": "What is 109+51-124? Answer with the number only.", "answer": "36", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 120 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "6", "skill": "math", "split": "train"}
+{"prompt": "Résous 12x + 120 = 192. Donne x uniquement.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: stone, harbor, fern, wind", "answer": "fern, harbor, stone, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([85, 83, 86, 82, 92, 85])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [104, 106, 103, 85, 91, 101] if x % 2 == 0) return? Integer only.", "answer": "210", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 71 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "35.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-116-41-81", "answer": "ref-116-41-81", "skill": "instructions", "split": "train"}
+{"prompt": "If all 168 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 150, 175, 24", "answer": "24, 150, 175", "skill": "instructions", "split": "train"}
+{"prompt": "What is 189+103-117? Answer with the number only.", "answer": "175", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 135 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "27", "skill": "math", "split": "train"}
+{"prompt": "Résous 9x + 91 = 208. Donne x uniquement.", "answer": "13", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: moon, stone, cloud, fern", "answer": "cloud, fern, moon, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([65, 80, 68, 77, 64, 65])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [68, 64, 48, 63, 66, 69] if x % 2 == 0) return? Integer only.", "answer": "246", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 63 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "31.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-123-139-92", "answer": "ref-123-139-92", "skill": "instructions", "split": "train"}
+{"prompt": "If all 122 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 168, 88, 85", "answer": "85, 88, 168", "skill": "instructions", "split": "train"}
+{"prompt": "What is 50+129-158? Answer with the number only.", "answer": "21", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 24 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "1.2", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 23 = 31. Donne x uniquement.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: moon, green, pearl, blue", "answer": "blue, green, moon, pearl", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([45, 36, 38, 33, 30, 45])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [117, 96, 109, 115, 97, 116] if x % 2 == 0) return? Integer only.", "answer": "212", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-127-43-31", "answer": "ref-127-43-31", "skill": "instructions", "split": "train"}
+{"prompt": "If all 127 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 27, 188, 61", "answer": "27, 61, 188", "skill": "instructions", "split": "train"}
+{"prompt": "What is 54+51-80? Answer with the number only.", "answer": "25", "skill": "math", "split": "train"}
+{"prompt": "Résous 4x + 106 = 130. Donne x uniquement.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: pearl, amber, cloud, quartz", "answer": "amber, cloud, pearl, quartz", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([161, 165, 158, 159, 148, 161])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [95, 116, 102, 96, 104, 94] if x % 2 == 0) return? Integer only.", "answer": "512", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 60 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "30", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-104-38-64", "answer": "ref-104-38-64", "skill": "instructions", "split": "train"}
+{"prompt": "If all 174 items are distributed equally among 8 boxes, how many items remain? Integer only.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 144, 111, 81", "answer": "81, 111, 144", "skill": "instructions", "split": "train"}
+{"prompt": "What is 130+27-136? Answer with the number only.", "answer": "21", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 87 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "4.35", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 72 = 76. Donne x uniquement.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: tiger, cloud, green, violet", "answer": "cloud, green, tiger, violet", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([91, 89, 99, 103, 101, 91])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [70, 73, 64, 71, 68, 83] if x % 2 == 0) return? Integer only.", "answer": "202", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 114 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "57", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-144-34-170", "answer": "ref-144-34-170", "skill": "instructions", "split": "train"}
+{"prompt": "If all 44 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 100, 102, 68", "answer": "68, 100, 102", "skill": "instructions", "split": "train"}
+{"prompt": "What is 170+93-151? Answer with the number only.", "answer": "112", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 182 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "9.1", "skill": "math", "split": "train"}
+{"prompt": "Résous 11x + 103 = 213. Donne x uniquement.", "answer": "10", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: stone, tiger, north, echo", "answer": "echo, north, stone, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([106, 113, 107, 120, 122, 106])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [41, 45, 46, 23, 32, 33] if x % 2 == 0) return? Integer only.", "answer": "78", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 179 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "89.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-148-25-90", "answer": "ref-148-25-90", "skill": "instructions", "split": "train"}
+{"prompt": "If all 111 items are distributed equally among 8 boxes, how many items remain? Integer only.", "answer": "7", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 117, 100, 168", "answer": "100, 117, 168", "skill": "instructions", "split": "train"}
+{"prompt": "What is 49+139-22? Answer with the number only.", "answer": "166", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 129 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "64.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 7x + 30 = 93. Donne x uniquement.", "answer": "9", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: echo, amber, moon, north", "answer": "amber, echo, moon, north", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([36, 52, 40, 50, 39, 36])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [84, 73, 65, 80, 87, 71] if x % 2 == 0) return? Integer only.", "answer": "164", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 37 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "18.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-108-124-129", "answer": "ref-108-124-129", "skill": "instructions", "split": "train"}
+{"prompt": "If all 150 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 94, 74, 166", "answer": "74, 94, 166", "skill": "instructions", "split": "train"}
+{"prompt": "What is 148+44-24? Answer with the number only.", "answer": "168", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 124 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "24.8", "skill": "math", "split": "train"}
+{"prompt": "Résous 9x + 176 = 275. Donne x uniquement.", "answer": "11", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: wind, kite, quartz, jade", "answer": "jade, kite, quartz, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([106, 103, 104, 95, 109, 106])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [45, 31, 32, 27, 50, 44] if x % 2 == 0) return? Integer only.", "answer": "126", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 52 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "26", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-39-187-61", "answer": "ref-39-187-61", "skill": "instructions", "split": "train"}
+{"prompt": "If all 152 items are distributed equally among 8 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 125, 162, 37", "answer": "37, 125, 162", "skill": "instructions", "split": "train"}
+{"prompt": "What is 63+67-100? Answer with the number only.", "answer": "30", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 140 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "70", "skill": "math", "split": "train"}
+{"prompt": "Résous 8x + 79 = 199. Donne x uniquement.", "answer": "15", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: stone, kite, ruby, echo", "answer": "echo, kite, ruby, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([114, 115, 106, 101, 108, 114])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [61, 54, 69, 66, 57, 67] if x % 2 == 0) return? Integer only.", "answer": "120", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-109-155-154", "answer": "ref-109-155-154", "skill": "instructions", "split": "train"}
+{"prompt": "If all 81 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 177, 164, 88", "answer": "88, 164, 177", "skill": "instructions", "split": "train"}
+{"prompt": "What is 159+66-120? Answer with the number only.", "answer": "105", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 110 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "55", "skill": "math", "split": "train"}
+{"prompt": "Résous 3x + 102 = 114. Donne x uniquement.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: harbor, fern, jade, blue", "answer": "blue, fern, harbor, jade", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([180, 193, 192, 185, 179, 180])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [135, 155, 148, 151, 137, 142] if x % 2 == 0) return? Integer only.", "answer": "290", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 43 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "21.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-141-65-70", "answer": "ref-141-65-70", "skill": "instructions", "split": "train"}
+{"prompt": "If all 87 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 24, 108, 36", "answer": "24, 36, 108", "skill": "instructions", "split": "train"}
+{"prompt": "What is 74+154-162? Answer with the number only.", "answer": "66", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 184 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "46", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 142 = 170. Donne x uniquement.", "answer": "14", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: tiger, fern, echo, stone", "answer": "echo, fern, stone, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([71, 67, 70, 66, 73, 71])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [106, 114, 104, 109, 117, 112] if x % 2 == 0) return? Integer only.", "answer": "436", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-164-161-21", "answer": "ref-164-161-21", "skill": "instructions", "split": "train"}
+{"prompt": "If all 111 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 188, 27, 113", "answer": "27, 113, 188", "skill": "instructions", "split": "train"}
+{"prompt": "What is 90+49-177? Answer with the number only.", "answer": "-38", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 80 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "4", "skill": "math", "split": "train"}
+{"prompt": "Résous 7x + 165 = 221. Donne x uniquement.", "answer": "8", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: delta, amber, lime, tiger", "answer": "amber, delta, lime, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([100, 110, 114, 113, 101, 100])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [156, 153, 151, 161, 144, 150] if x % 2 == 0) return? Integer only.", "answer": "450", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 68 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "34", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-104-178-34", "answer": "ref-104-178-34", "skill": "instructions", "split": "train"}
+{"prompt": "If all 186 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 63, 24, 27", "answer": "24, 27, 63", "skill": "instructions", "split": "train"}
+{"prompt": "What is 105+42-80? Answer with the number only.", "answer": "67", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 35 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "3.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 73 = 79. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: lime, blue, opal, harbor", "answer": "blue, harbor, lime, opal", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([112, 124, 109, 116, 120, 112])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [73, 91, 74, 85, 81, 83] if x % 2 == 0) return? Integer only.", "answer": "74", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-174-170-38", "answer": "ref-174-170-38", "skill": "instructions", "split": "train"}
+{"prompt": "If all 93 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 89, 86, 96", "answer": "86, 89, 96", "skill": "instructions", "split": "train"}
+{"prompt": "What is 59+34-144? Answer with the number only.", "answer": "-51", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 141 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "35.25", "skill": "math", "split": "train"}
+{"prompt": "Résous 10x + 63 = 163. Donne x uniquement.", "answer": "10", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: wind, fern, north, opal", "answer": "fern, north, opal, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([205, 200, 195, 197, 201, 205])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [77, 68, 73, 72, 79, 83] if x % 2 == 0) return? Integer only.", "answer": "140", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-46-97-110", "answer": "ref-46-97-110", "skill": "instructions", "split": "train"}
+{"prompt": "If all 56 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 183, 59, 105", "answer": "59, 105, 183", "skill": "instructions", "split": "train"}
+{"prompt": "What is 133+136-117? Answer with the number only.", "answer": "152", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 71 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "7.1", "skill": "math", "split": "train"}
+{"prompt": "Résous 14x + 183 = 225. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: stone, jade, ivory, blue", "answer": "blue, ivory, jade, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([113, 122, 119, 129, 114, 113])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [190, 177, 191, 194, 178, 184] if x % 2 == 0) return? Integer only.", "answer": "746", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-56-176-100", "answer": "ref-56-176-100", "skill": "instructions", "split": "train"}
+{"prompt": "If all 77 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 157, 131, 111", "answer": "111, 131, 157", "skill": "instructions", "split": "train"}
+{"prompt": "What is 44+143-177? Answer with the number only.", "answer": "10", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 171 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "42.75", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 103 = 107. Donne x uniquement.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: kite, wind, ruby, green", "answer": "green, kite, ruby, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([52, 50, 51, 66, 67, 52])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [177, 192, 190, 194, 186, 175] if x % 2 == 0) return? Integer only.", "answer": "762", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 123 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "61.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-150-44-189", "answer": "ref-150-44-189", "skill": "instructions", "split": "train"}
+{"prompt": "If all 49 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 85, 62, 36", "answer": "36, 62, 85", "skill": "instructions", "split": "train"}
+{"prompt": "What is 78+57-146? Answer with the number only.", "answer": "-11", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 69 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "3.45", "skill": "math", "split": "train"}
+{"prompt": "Résous 12x + 127 = 259. Donne x uniquement.", "answer": "11", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: north, quartz, kite, jade", "answer": "jade, kite, north, quartz", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([53, 48, 64, 47, 52, 53])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [91, 109, 96, 107, 94, 106] if x % 2 == 0) return? Integer only.", "answer": "296", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-50-112-75", "answer": "ref-50-112-75", "skill": "instructions", "split": "train"}
+{"prompt": "If all 72 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 94, 118, 157", "answer": "94, 118, 157", "skill": "instructions", "split": "train"}
+{"prompt": "What is 81+64-114? Answer with the number only.", "answer": "31", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 120 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "30", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 153 = 159. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: stone, cloud, jade, north", "answer": "cloud, jade, north, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([134, 125, 122, 138, 124, 134])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [72, 58, 57, 69, 62, 80] if x % 2 == 0) return? Integer only.", "answer": "272", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-135-89-115", "answer": "ref-135-89-115", "skill": "instructions", "split": "train"}
+{"prompt": "If all 144 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 48, 43, 31", "answer": "31, 43, 48", "skill": "instructions", "split": "train"}
+{"prompt": "What is 68+182-167? Answer with the number only.", "answer": "83", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 113 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "22.6", "skill": "math", "split": "train"}
+{"prompt": "Résous 11x + 56 = 221. Donne x uniquement.", "answer": "15", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: ruby, jade, harbor, echo", "answer": "echo, harbor, jade, ruby", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([86, 97, 80, 90, 83, 86])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [66, 72, 63, 69, 61, 74] if x % 2 == 0) return? Integer only.", "answer": "212", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 175 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "87.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-118-86-66", "answer": "ref-118-86-66", "skill": "instructions", "split": "train"}
+{"prompt": "If all 67 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 119, 25, 46", "answer": "25, 46, 119", "skill": "instructions", "split": "train"}
+{"prompt": "What is 94+104-66? Answer with the number only.", "answer": "132", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 132 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "66", "skill": "math", "split": "train"}
+{"prompt": "Résous 10x + 72 = 182. Donne x uniquement.", "answer": "11", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: delta, ivory, stone, green", "answer": "delta, green, ivory, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([164, 165, 173, 175, 174, 164])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [69, 85, 84, 81, 70, 64] if x % 2 == 0) return? Integer only.", "answer": "218", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-165-53-65", "answer": "ref-165-53-65", "skill": "instructions", "split": "train"}
+{"prompt": "If all 120 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 84, 75, 189", "answer": "75, 84, 189", "skill": "instructions", "split": "train"}
+{"prompt": "What is 134+51-77? Answer with the number only.", "answer": "108", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 83 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "8.3", "skill": "math", "split": "train"}
+{"prompt": "Résous 15x + 42 = 192. Donne x uniquement.", "answer": "10", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: lime, harbor, wind, amber", "answer": "amber, harbor, lime, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([117, 136, 125, 122, 119, 117])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [185, 197, 184, 183, 195, 182] if x % 2 == 0) return? Integer only.", "answer": "366", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 172 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "86", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-106-27-36", "answer": "ref-106-27-36", "skill": "instructions", "split": "train"}
+{"prompt": "If all 148 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 156, 155, 45", "answer": "45, 155, 156", "skill": "instructions", "split": "train"}
+{"prompt": "What is 58+161-56? Answer with the number only.", "answer": "163", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 60 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "6", "skill": "math", "split": "train"}
+{"prompt": "Résous 8x + 79 = 183. Donne x uniquement.", "answer": "13", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: blue, ivory, fern, jade", "answer": "blue, fern, ivory, jade", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([189, 177, 175, 180, 193, 189])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [113, 119, 128, 114, 118, 131] if x % 2 == 0) return? Integer only.", "answer": "360", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 81 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "40.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-144-152-70", "answer": "ref-144-152-70", "skill": "instructions", "split": "train"}
+{"prompt": "If all 54 items are distributed equally among 8 boxes, how many items remain? Integer only.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 42, 50, 65", "answer": "42, 50, 65", "skill": "instructions", "split": "train"}
+{"prompt": "What is 130+119-139? Answer with the number only.", "answer": "110", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 51 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "10.2", "skill": "math", "split": "train"}
+{"prompt": "Résous 6x + 122 = 158. Donne x uniquement.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: north, kite, ivory, cloud", "answer": "cloud, ivory, kite, north", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([180, 184, 181, 186, 194, 180])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [203, 190, 194, 196, 205, 199] if x % 2 == 0) return? Integer only.", "answer": "580", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 72 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "36", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-123-25-105", "answer": "ref-123-25-105", "skill": "instructions", "split": "train"}
+{"prompt": "If all 143 items are distributed equally among 8 boxes, how many items remain? Integer only.", "answer": "7", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 60, 142, 178", "answer": "60, 142, 178", "skill": "instructions", "split": "train"}
+{"prompt": "What is 75+32-84? Answer with the number only.", "answer": "23", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 126 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "63", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 31 = 61. Donne x uniquement.", "answer": "15", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: harbor, quartz, wind, kite", "answer": "harbor, kite, quartz, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([82, 80, 79, 76, 74, 82])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [76, 67, 62, 59, 78, 66] if x % 2 == 0) return? Integer only.", "answer": "282", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 94 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "47", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-104-43-143", "answer": "ref-104-43-143", "skill": "instructions", "split": "train"}
+{"prompt": "If all 99 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 93, 123, 27", "answer": "27, 93, 123", "skill": "instructions", "split": "train"}
+{"prompt": "What is 139+104-76? Answer with the number only.", "answer": "167", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 124 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "31", "skill": "math", "split": "train"}
+{"prompt": "Résous 10x + 26 = 176. Donne x uniquement.", "answer": "15", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: wind, moon, ivory, north", "answer": "ivory, moon, north, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([183, 195, 178, 186, 194, 183])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [66, 59, 53, 65, 50, 55] if x % 2 == 0) return? Integer only.", "answer": "116", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-62-184-122", "answer": "ref-62-184-122", "skill": "instructions", "split": "train"}
+{"prompt": "If all 44 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 60, 103, 83", "answer": "60, 83, 103", "skill": "instructions", "split": "train"}
+{"prompt": "What is 49+183-98? Answer with the number only.", "answer": "134", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 132 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "33", "skill": "math", "split": "train"}
+{"prompt": "Résous 15x + 31 = 91. Donne x uniquement.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: green, moon, amber, opal", "answer": "amber, green, moon, opal", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([50, 55, 54, 47, 51, 50])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [105, 111, 109, 104, 100, 93] if x % 2 == 0) return? Integer only.", "answer": "204", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-86-29-88", "answer": "ref-86-29-88", "skill": "instructions", "split": "train"}
+{"prompt": "If all 23 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "5", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 124, 44, 49", "answer": "44, 49, 124", "skill": "instructions", "split": "train"}
+{"prompt": "What is 37+152-98? Answer with the number only.", "answer": "91", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 79 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "15.8", "skill": "math", "split": "train"}
+{"prompt": "Résous 15x + 144 = 174. Donne x uniquement.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: wind, kite, fern, pearl", "answer": "fern, kite, pearl, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([145, 141, 159, 144, 153, 145])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [97, 106, 102, 107, 114, 99] if x % 2 == 0) return? Integer only.", "answer": "322", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 166 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "83", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-23-74-151", "answer": "ref-23-74-151", "skill": "instructions", "split": "train"}
+{"prompt": "If all 179 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 42, 94, 161", "answer": "42, 94, 161", "skill": "instructions", "split": "train"}
+{"prompt": "What is 172+183-47? Answer with the number only.", "answer": "308", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 114 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "22.8", "skill": "math", "split": "train"}
+{"prompt": "Résous 7x + 133 = 154. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: tiger, echo, moon, kite", "answer": "echo, kite, moon, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([194, 178, 187, 176, 179, 194])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [123, 131, 142, 133, 137, 143] if x % 2 == 0) return? Integer only.", "answer": "142", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-158-133-161", "answer": "ref-158-133-161", "skill": "instructions", "split": "train"}
+{"prompt": "If all 148 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 154, 125, 136", "answer": "125, 136, 154", "skill": "instructions", "split": "train"}
+{"prompt": "What is 76+139-37? Answer with the number only.", "answer": "178", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 66 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "16.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 9x + 33 = 150. Donne x uniquement.", "answer": "13", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: blue, green, cloud, delta", "answer": "blue, cloud, delta, green", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([174, 188, 189, 173, 186, 174])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [118, 108, 124, 106, 114, 126] if x % 2 == 0) return? Integer only.", "answer": "696", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 108 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "54", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-42-121-172", "answer": "ref-42-121-172", "skill": "instructions", "split": "train"}
+{"prompt": "If all 87 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 133, 173, 63", "answer": "63, 133, 173", "skill": "instructions", "split": "train"}
+{"prompt": "What is 76+88-42? Answer with the number only.", "answer": "122", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 100 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "10", "skill": "math", "split": "train"}
+{"prompt": "Résous 3x + 146 = 170. Donne x uniquement.", "answer": "8", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: echo, cloud, ivory, opal", "answer": "cloud, echo, ivory, opal", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([181, 175, 188, 186, 191, 181])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [49, 61, 47, 42, 64, 41] if x % 2 == 0) return? Integer only.", "answer": "106", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 153 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "76.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-148-72-163", "answer": "ref-148-72-163", "skill": "instructions", "split": "train"}
+{"prompt": "If all 181 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 71, 132, 104", "answer": "71, 104, 132", "skill": "instructions", "split": "train"}
+{"prompt": "What is 33+112-27? Answer with the number only.", "answer": "118", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 72 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "7.2", "skill": "math", "split": "train"}
+{"prompt": "Résous 9x + 151 = 250. Donne x uniquement.", "answer": "11", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: jade, ruby, moon, pearl", "answer": "jade, moon, pearl, ruby", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([126, 131, 141, 127, 142, 126])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [152, 148, 153, 155, 139, 157] if x % 2 == 0) return? Integer only.", "answer": "300", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 121 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "60.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-130-102-22", "answer": "ref-130-102-22", "skill": "instructions", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 183, 34, 77", "answer": "34, 77, 183", "skill": "instructions", "split": "train"}
+{"prompt": "What is 83+65-86? Answer with the number only.", "answer": "62", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 70 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "3.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 5x + 73 = 108. Donne x uniquement.", "answer": "7", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: echo, ivory, cloud, blue", "answer": "blue, cloud, echo, ivory", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([95, 100, 105, 101, 99, 95])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [123, 112, 120, 103, 119, 107] if x % 2 == 0) return? Integer only.", "answer": "232", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-145-134-109", "answer": "ref-145-134-109", "skill": "instructions", "split": "train"}
+{"prompt": "If all 39 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 80, 91, 49", "answer": "49, 80, 91", "skill": "instructions", "split": "train"}
+{"prompt": "What is 115+164-48? Answer with the number only.", "answer": "231", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 148 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "29.6", "skill": "math", "split": "train"}
+{"prompt": "Résous 4x + 85 = 113. Donne x uniquement.", "answer": "7", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: kite, tiger, harbor, ruby", "answer": "harbor, kite, ruby, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([103, 97, 108, 107, 105, 103])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [136, 132, 121, 125, 120, 133] if x % 2 == 0) return? Integer only.", "answer": "388", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 84 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "42", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-127-97-67", "answer": "ref-127-97-67", "skill": "instructions", "split": "train"}
+{"prompt": "If all 110 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "5", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 58, 149, 27", "answer": "27, 58, 149", "skill": "instructions", "split": "train"}
+{"prompt": "What is 37+169-175? Answer with the number only.", "answer": "31", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 84 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "4.2", "skill": "math", "split": "train"}
+{"prompt": "Résous 3x + 133 = 175. Donne x uniquement.", "answer": "14", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: north, ruby, pearl, echo", "answer": "echo, north, pearl, ruby", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([176, 181, 182, 171, 175, 176])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [95, 97, 113, 101, 100, 115] if x % 2 == 0) return? Integer only.", "answer": "100", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 120 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "60", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-91-62-47", "answer": "ref-91-62-47", "skill": "instructions", "split": "train"}
+{"prompt": "If all 75 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 136, 186, 152", "answer": "136, 152, 186", "skill": "instructions", "split": "train"}
+{"prompt": "What is 108+63-139? Answer with the number only.", "answer": "32", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 147 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "14.7", "skill": "math", "split": "train"}
+{"prompt": "Résous 8x + 100 = 132. Donne x uniquement.", "answer": "4", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: violet, ruby, opal, ivory", "answer": "ivory, opal, ruby, violet", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([105, 110, 116, 98, 115, 105])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [118, 132, 129, 130, 114, 110] if x % 2 == 0) return? Integer only.", "answer": "604", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-127-96-61", "answer": "ref-127-96-61", "skill": "instructions", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 147, 69, 117", "answer": "69, 117, 147", "skill": "instructions", "split": "train"}
+{"prompt": "What is 96+46-85? Answer with the number only.", "answer": "57", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 23 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "11.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 29 = 41. Donne x uniquement.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: moon, harbor, lime, tiger", "answer": "harbor, lime, moon, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([66, 68, 80, 71, 84, 66])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [50, 42, 46, 41, 59, 53] if x % 2 == 0) return? Integer only.", "answer": "138", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 86 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "43", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-159-86-181", "answer": "ref-159-86-181", "skill": "instructions", "split": "train"}
+{"prompt": "If all 118 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 113, 44, 91", "answer": "44, 91, 113", "skill": "instructions", "split": "train"}
+{"prompt": "What is 78+74-187? Answer with the number only.", "answer": "-35", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 167 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "41.75", "skill": "math", "split": "train"}
+{"prompt": "Résous 4x + 120 = 168. Donne x uniquement.", "answer": "12", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: opal, fern, cloud, harbor", "answer": "cloud, fern, harbor, opal", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([116, 108, 110, 111, 109, 116])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [87, 100, 77, 92, 83, 81] if x % 2 == 0) return? Integer only.", "answer": "192", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 152 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "76", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-81-186-143", "answer": "ref-81-186-143", "skill": "instructions", "split": "train"}
+{"prompt": "If all 85 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 143, 144, 90", "answer": "90, 143, 144", "skill": "instructions", "split": "train"}
+{"prompt": "What is 178+61-24? Answer with the number only.", "answer": "215", "skill": "math", "split": "train"}
+{"prompt": "Résous 13x + 140 = 231. Donne x uniquement.", "answer": "7", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: fern, jade, lime, tiger", "answer": "fern, jade, lime, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([153, 163, 164, 148, 149, 153])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [82, 84, 80, 89, 88, 79] if x % 2 == 0) return? Integer only.", "answer": "334", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 150 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "75", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-169-123-29", "answer": "ref-169-123-29", "skill": "instructions", "split": "train"}
+{"prompt": "If all 149 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 82, 33, 22", "answer": "22, 33, 82", "skill": "instructions", "split": "train"}
+{"prompt": "What is 169+64-177? Answer with the number only.", "answer": "56", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 101 euros baisse de 5 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "5.05", "skill": "math", "split": "train"}
+{"prompt": "Résous 14x + 92 = 204. Donne x uniquement.", "answer": "8", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: ruby, amber, fern, lime", "answer": "amber, fern, lime, ruby", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([65, 71, 63, 61, 70, 65])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [46, 51, 58, 54, 56, 68] if x % 2 == 0) return? Integer only.", "answer": "282", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 79 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "39.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-80-49-82", "answer": "ref-80-49-82", "skill": "instructions", "split": "train"}
+{"prompt": "If all 110 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 125, 98, 64", "answer": "64, 98, 125", "skill": "instructions", "split": "train"}
+{"prompt": "What is 93+61-107? Answer with the number only.", "answer": "47", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 42 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "21", "skill": "math", "split": "train"}
+{"prompt": "Résous 3x + 165 = 195. Donne x uniquement.", "answer": "10", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: ivory, stone, kite, blue", "answer": "blue, ivory, kite, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([63, 51, 61, 52, 66, 63])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [181, 172, 177, 164, 174, 178] if x % 2 == 0) return? Integer only.", "answer": "688", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 22 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "11", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-156-49-27", "answer": "ref-156-49-27", "skill": "instructions", "split": "train"}
+{"prompt": "If all 149 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 99, 42, 72", "answer": "42, 72, 99", "skill": "instructions", "split": "train"}
+{"prompt": "What is 45+141-162? Answer with the number only.", "answer": "24", "skill": "math", "split": "train"}
+{"prompt": "Résous 5x + 178 = 243. Donne x uniquement.", "answer": "13", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: blue, kite, tiger, north", "answer": "blue, kite, north, tiger", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([167, 169, 173, 172, 170, 167])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [59, 44, 53, 45, 61, 56] if x % 2 == 0) return? Integer only.", "answer": "100", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-54-80-42", "answer": "ref-54-80-42", "skill": "instructions", "split": "train"}
+{"prompt": "If all 178 items are distributed equally among 7 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 25, 33, 150", "answer": "25, 33, 150", "skill": "instructions", "split": "train"}
+{"prompt": "What is 50+44-140? Answer with the number only.", "answer": "-46", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 62 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "6.2", "skill": "math", "split": "train"}
+{"prompt": "Résous 8x + 109 = 133. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: pearl, kite, jade, ivory", "answer": "ivory, jade, kite, pearl", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([79, 74, 70, 71, 66, 79])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [122, 125, 108, 107, 111, 114] if x % 2 == 0) return? Integer only.", "answer": "344", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 180 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "90", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-158-82-39", "answer": "ref-158-82-39", "skill": "instructions", "split": "train"}
+{"prompt": "If all 111 items are distributed equally among 6 boxes, how many items remain? Integer only.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 183, 82, 53", "answer": "53, 82, 183", "skill": "instructions", "split": "train"}
+{"prompt": "What is 126+139-168? Answer with the number only.", "answer": "97", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 52 euros baisse de 25 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "13", "skill": "math", "split": "train"}
+{"prompt": "Résous 5x + 91 = 106. Donne x uniquement.", "answer": "3", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: wind, blue, ruby, tiger", "answer": "blue, ruby, tiger, wind", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([34, 39, 44, 41, 36, 34])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [169, 161, 170, 160, 164, 173] if x % 2 == 0) return? Integer only.", "answer": "494", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-170-142-152", "answer": "ref-170-142-152", "skill": "instructions", "split": "train"}
+{"prompt": "If all 126 items are distributed equally among 3 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 185, 51, 76", "answer": "51, 76, 185", "skill": "instructions", "split": "train"}
+{"prompt": "What is 70+77-160? Answer with the number only.", "answer": "-13", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 147 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "73.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 2x + 77 = 93. Donne x uniquement.", "answer": "8", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: ivory, stone, north, amber", "answer": "amber, ivory, north, stone", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([135, 132, 142, 131, 145, 135])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [164, 162, 145, 151, 163, 168] if x % 2 == 0) return? Integer only.", "answer": "494", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-150-68-35", "answer": "ref-150-68-35", "skill": "instructions", "split": "train"}
+{"prompt": "If all 24 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "0", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 158, 169, 84", "answer": "84, 158, 169", "skill": "instructions", "split": "train"}
+{"prompt": "What is 91+94-93? Answer with the number only.", "answer": "92", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 35 euros baisse de 20 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "7", "skill": "math", "split": "train"}
+{"prompt": "Résous 9x + 86 = 221. Donne x uniquement.", "answer": "15", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: green, stone, amber, violet", "answer": "amber, green, stone, violet", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([118, 124, 130, 126, 120, 118])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [65, 55, 62, 45, 50, 58] if x % 2 == 0) return? Integer only.", "answer": "170", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-97-104-154", "answer": "ref-97-104-154", "skill": "instructions", "split": "train"}
+{"prompt": "If all 183 items are distributed equally among 2 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 52, 142, 98", "answer": "52, 98, 142", "skill": "instructions", "split": "train"}
+{"prompt": "What is 54+87-68? Answer with the number only.", "answer": "73", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 151 euros baisse de 10 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "15.1", "skill": "math", "split": "train"}
+{"prompt": "Résous 7x + 167 = 209. Donne x uniquement.", "answer": "6", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: moon, kite, jade, delta", "answer": "delta, jade, kite, moon", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([68, 60, 61, 64, 67, 68])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [80, 76, 79, 69, 75, 77] if x % 2 == 0) return? Integer only.", "answer": "156", "skill": "code", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-151-26-72", "answer": "ref-151-26-72", "skill": "instructions", "split": "train"}
+{"prompt": "If all 45 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "1", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 168, 124, 112", "answer": "112, 124, 168", "skill": "instructions", "split": "train"}
+{"prompt": "What is 121+62-94? Answer with the number only.", "answer": "89", "skill": "math", "split": "train"}
+{"prompt": "Résous 13x + 35 = 230. Donne x uniquement.", "answer": "15", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: delta, violet, harbor, pearl", "answer": "delta, harbor, pearl, violet", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([65, 59, 62, 53, 52, 65])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [186, 178, 176, 193, 197, 194] if x % 2 == 0) return? Integer only.", "answer": "734", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 134 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "67", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-119-45-48", "answer": "ref-119-45-48", "skill": "instructions", "split": "train"}
+{"prompt": "If all 22 items are distributed equally among 4 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 96, 158, 37", "answer": "37, 96, 158", "skill": "instructions", "split": "train"}
+{"prompt": "What is 151+26-29? Answer with the number only.", "answer": "148", "skill": "math", "split": "train"}
+{"prompt": "Un prix de 123 euros baisse de 50 %. Quel est le montant de la remise ? Donne uniquement le nombre.", "answer": "61.5", "skill": "math", "split": "train"}
+{"prompt": "Résous 3x + 40 = 64. Donne x uniquement.", "answer": "8", "skill": "logic", "split": "train"}
+{"prompt": "Sort these words alphabetically and output only the comma-separated list: delta, north, tiger, violet", "answer": "delta, north, tiger, violet", "skill": "instructions", "split": "train"}
+{"prompt": "Quel est le résultat de Python : len(set([150, 160, 156, 154, 152, 150])) ? Réponds par un entier.", "answer": "5", "skill": "code", "split": "train"}
+{"prompt": "Python: what does sum(x for x in [51, 71, 52, 70, 68, 49] if x % 2 == 0) return? Integer only.", "answer": "190", "skill": "code", "split": "train"}
+{"prompt": "Une voiture roule à 177 km/h pendant 30 minutes à vitesse constante. Distance en km, nombre seul ?", "answer": "88.5", "skill": "science", "split": "train"}
+{"prompt": "Reply with exactly this string, no quotes or explanation: ref-151-59-112", "answer": "ref-151-59-112", "skill": "instructions", "split": "train"}
+{"prompt": "If all 107 items are distributed equally among 5 boxes, how many items remain? Integer only.", "answer": "2", "skill": "logic", "split": "train"}
+{"prompt": "Réécris les nombres suivants dans l’ordre croissant, séparés par des virgules : 104, 186, 172", "answer": "104, 172, 186", "skill": "instructions", "split": "train"}
+{"prompt": "Pourquoi les saisons existent-elles ?", "answer": "L'inclinaison de l'axe terrestre fait varier l'angle et la durée de l'ensoleillement au cours de l'année.", "skill": "knowledge", "split": "train"}
+{"prompt": "Quelle différence entre masse et poids ?", "answer": "La masse mesure la quantité de matière ; le poids est la force gravitationnelle exercée sur elle.", "skill": "knowledge", "split": "train"}
+{"prompt": "Why is the sky blue?", "answer": "Air molecules scatter shorter visible wavelengths more strongly than longer ones.", "skill": "knowledge", "split": "train"}
+{"prompt": "What is the difference between a virus and a bacterium?", "answer": "A bacterium is a cellular organism; a virus requires a host cell to replicate.", "skill": "knowledge", "split": "train"}
+{"prompt": "Quelle est la fonction du coeur ?", "answer": "Il pompe le sang dans les circulations pulmonaire et systémique.", "skill": "knowledge", "split": "train"}
+{"prompt": "What is photosynthesis?", "answer": "Organisms use light energy to convert carbon dioxide and water into chemical energy, releasing oxygen in oxygenic photosynthesis.", "skill": "knowledge", "split": "train"}
+{"prompt": "Quelle est la différence entre un atome et une molécule ?", "answer": "Un atome est une unité d'un élément ; une molécule est composée d'atomes liés.", "skill": "knowledge", "split": "train"}
+{"prompt": "Why does ice float on water?", "answer": "Solid ice has lower density than liquid water.", "skill": "knowledge", "split": "train"}
+{"prompt": "Quelle est la capitale du Canada ?", "answer": "Ottawa.", "skill": "knowledge", "split": "train"}
+{"prompt": "Who wrote Pride and Prejudice?", "answer": "Jane Austen.", "skill": "knowledge", "split": "train"}
+{"prompt": "Quelle est la planète la plus proche du Soleil ?", "answer": "Mercure.", "skill": "knowledge", "split": "train"}
+{"prompt": "Who painted Guernica?", "answer": "Pablo Picasso.", "skill": "knowledge", "split": "train"}
+{"prompt": "Comment fonctionne un référendum ?", "answer": "Les électeurs votent directement sur une question ou une proposition soumise au vote.", "skill": "knowledge", "split": "train"}
+{"prompt": "What does a control group do in an experiment?", "answer": "It provides a comparison baseline to help isolate the effect of the intervention.", "skill": "knowledge", "split": "train"}
+{"prompt": "Quelle différence entre corrélation et causalité ?", "answer": "Une corrélation est une association statistique ; elle ne suffit pas à démontrer qu'une variable cause l'autre.", "skill": "knowledge", "split": "train"}
+{"prompt": "What is semantic versioning?", "answer": "A convention using MAJOR.MINOR.PATCH: incompatible changes, backward-compatible features, and backward-compatible fixes.", "skill": "knowledge", "split": "train"}
+{"prompt": "Qu'est-ce qu'une fonction pure ?", "answer": "Elle renvoie le même résultat pour les mêmes arguments et ne produit pas d'effet de bord.", "skill": "knowledge", "split": "train"}
+{"prompt": "Why use a hash map?", "answer": "It provides efficient key-based lookup, commonly expected constant time under suitable hashing assumptions.", "skill": "knowledge", "split": "train"}
+{"prompt": "Qu'est-ce que le DNS ?", "answer": "Il permet notamment de résoudre les noms de domaine en adresses IP grâce à un système distribué.", "skill": "knowledge", "split": "train"}
+{"prompt": "Why does ping not prove HTTPS works?", "answer": "Ping tests ICMP reachability, not the TCP port, TLS handshake or HTTP application.", "skill": "knowledge", "split": "train"}
+{"prompt": "Quelle différence entre RAID 1 et sauvegarde ?", "answer": "RAID 1 duplique les données pour la disponibilité ; une sauvegarde indépendante permet de restaurer des versions perdues.", "skill": "knowledge", "split": "train"}
+{"prompt": "What is a transaction in a database?", "answer": "A unit of work that can be committed or rolled back, subject to the database's transaction guarantees.", "skill": "knowledge", "split": "train"}
+{"prompt": "Écris une fonction Python qui vérifie exclusivement une adresse IPv4.", "answer": "import ipaddress\n\ndef is_ipv4(s):\n    if not isinstance(s, str):\n        return False\n    try:\n        ipaddress.IPv4Address(s)\n        return True\n    except ValueError:\n        return False", "skill": "knowledge", "split": "train"}
+{"prompt": "Write a Python function that returns the median of a nonempty list.", "answer": "from statistics import median\n\ndef get_median(values):\n    return median(values)", "skill": "knowledge", "split": "train"}
+{"prompt": "Écris une fonction Python qui renvoie les éléments uniques dans leur ordre d'apparition.", "answer": "def unique(items):\n    return list(dict.fromkeys(items))", "skill": "knowledge", "split": "train"}
+{"prompt": "What distinguishes a list from a tuple in Python?", "answer": "A list is mutable; a tuple is immutable as a sequence.", "skill": "knowledge", "split": "train"}
+{"prompt": "Quel est le rôle de Kerberos ?", "answer": "Il authentifie les identités grâce à des tickets délivrés par un centre de distribution de clés.", "skill": "knowledge", "split": "train"}
+{"prompt": "Why is a backup restore test necessary?", "answer": "A successful backup job does not prove that the data can be restored completely and within the required time.", "skill": "knowledge", "split": "train"}
+{"prompt": "Si A implique B et A est vrai, que conclure ?", "answer": "B est vrai (modus ponens).", "skill": "knowledge", "split": "train"}
+{"prompt": "If all squares are rectangles, are all rectangles squares?", "answer": "No; a rectangle can have unequal adjacent sides.", "skill": "knowledge", "split": "train"}
+{"prompt": "Traduis en anglais : Je vais au travail.", "answer": "I am going to work.", "skill": "knowledge", "split": "train"}
+{"prompt": "Translate into French: The door is closed.", "answer": "La porte est fermée.", "skill": "knowledge", "split": "train"}
+{"prompt": "Quelle est la différence entre une hypothèse et une théorie scientifique ?", "answer": "Une hypothèse est une proposition testable ; une théorie scientifique est un cadre explicatif étayé par des observations et des tests.", "skill": "knowledge", "split": "train"}
+{"prompt": "What is the purpose of version control?", "answer": "It records changes and supports comparing, restoring and collaborating on versions of files.", "skill": "knowledge", "split": "train"}
+{"prompt": "Un utilisateur demande un chiffre exact mais les données nécessaires manquent. Que faire ?", "answer": "Signaler ce qui manque et demander les données, plutôt que d'inventer une valeur.", "skill": "knowledge", "split": "train"}
+{"prompt": "What is a leap year in the Gregorian calendar?", "answer": "A year divisible by four, except century years not divisible by 400.", "skill": "knowledge", "split": "train"}
