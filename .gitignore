@@ -18,3 +18,7 @@ moe-benchmark-results.json
 *.npy
 *.log
 training/**/tokenizer.json
+
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lfm-raf"
+version = "0.20.0"
+description = "Local Ollama orchestration, deterministic tools and technical retrieval"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+[project.urls]
+Repository = "https://github.com/rafael12g/lfm-raf"
+Issues = "https://github.com/rafael12g/lfm-raf/issues"
+[project.scripts]
+lfm-raf = "lfm_raf:main"
+[tool.setuptools]
+packages = ["lfm_raf"]
+package-dir = {lfm_raf = "."}
+include-package-data = false
+[tool.setuptools.package-data]
+lfm_raf = ["*.json", "prompt.txt", "docs/*.md", "training/*.json", "training/*.md", "training/*/*.json", "training/*/*.txt"]

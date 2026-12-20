@@ -1,0 +1,82 @@
+name: Release HELIOS
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: helios-release
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python free.py --self-test
+        env:
+          LFM_RAF_SOURCE_ONLY: "1"
+      - run: python benchmarks/report.py
+      - run: python -m pip wheel --no-deps . -w dist
+      - run: python packaging/build_portable.py
+      - name: Test installed wheel
+        run: |
+          python -m venv /tmp/lfm-test
+          /tmp/lfm-test/bin/pip install --no-deps dist/*.whl
+          cd /tmp
+          /tmp/lfm-test/bin/lfm-raf --self-test
+          printf '/calc 12*7\n/quit\n' | /tmp/lfm-test/bin/lfm-raf --no-deep-router | grep -w 84
+      - name: Write checksums
+        run: cd dist && sha256sum *.whl *.zip > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: helios-distribution
+          path: dist/
+          if-no-files-found: error
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: helios-distribution
+          path: dist
+      - name: Publish new release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if gh release view v0.20.0 >/dev/null 2>&1; then
+            echo "Release already exists; immutable assets preserved."
+          else
+            gh release create v0.20.0 dist/* --target "$GITHUB_SHA" --title "HELIOS v0.20.0 — Source edition" --notes "Portable source archive, installable Python wheel and SHA-256 checksums. Includes the lightweight router, deterministic tools and benchmarks. Optional ONNX/model weights are not bundled. V21 is experimental."
+          fi
+  container:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: helios-distribution
+          path: dist
+      - name: Build and verify container
+        run: |
+          docker build --label "org.opencontainers.image.source=https://github.com/${{ github.repository }}" -t ghcr.io/rafael12g/lfm-raf:0.20.0 .
+          docker run --rm ghcr.io/rafael12g/lfm-raf:0.20.0 --self-test
+      - name: Publish container
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker push ghcr.io/rafael12g/lfm-raf:0.20.0

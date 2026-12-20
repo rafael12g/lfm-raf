@@ -1,0 +1,322 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "torch": "2.8.0+cpu",
+  "transformers": "5.12.1",
+  "correct": 11,
+  "count": 24,
+  "rows": [
+    {
+      "question": "What is the chemical symbol for sodium?",
+      "domain": "science",
+      "answer": "B",
+      "pred": "B",
+      "correct": true,
+      "probabilities": [
+        0.008577045984566212,
+        0.991371750831604,
+        4.5008207962382585e-05,
+        6.091198429203359e-06
+      ]
+    },
+    {
+      "question": "Which gas is most abundant in Earth's atmosphere?",
+      "domain": "science",
+      "answer": "B",
+      "pred": "D",
+      "correct": false,
+      "probabilities": [
+        0.0007448521791957319,
+        0.18225933611392975,
+        0.00016619899543002248,
+        0.8168296217918396
+      ]
+    },
+    {
+      "question": "Quelle cellule transporte principalement l'oxygène dans le sang ?",
+      "domain": "science",
+      "answer": "C",
+      "pred": "C",
+      "correct": true,
+      "probabilities": [
+        0.004248604644089937,
+        0.18065528571605682,
+        0.8096407651901245,
+        0.005455316510051489
+      ]
+    },
+    {
+      "question": "Which process turns a liquid into gas at its surface?",
+      "domain": "science",
+      "answer": "D",
+      "pred": "D",
+      "correct": true,
+      "probabilities": [
+        0.002471010433509946,
+        0.0006247692508623004,
+        2.745044548646547e-05,
+        0.9968767166137695
+      ]
+    },
+    {
+      "question": "Quelle est la capitale de la Nouvelle-Zélande ?",
+      "domain": "knowledge",
+      "answer": "D",
+      "pred": "A",
+      "correct": false,
+      "probabilities": [
+        0.7054724097251892,
+        9.86544182524085e-05,
+        0.00034433772088959813,
+        0.2940846383571625
+      ]
+    },
+    {
+      "question": "Who wrote The Little Prince?",
+      "domain": "knowledge",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "probabilities": [
+        0.9999536275863647,
+        4.5397824578685686e-05,
+        8.314901833728072e-07,
+        1.444913095838274e-07
+      ]
+    },
+    {
+      "question": "Quel pays est traversé par le fleuve Pô ?",
+      "domain": "knowledge",
+      "answer": "B",
+      "pred": "A",
+      "correct": false,
+      "probabilities": [
+        0.6791015863418579,
+        0.0631662905216217,
+        0.0631662905216217,
+        0.19456586241722107
+      ]
+    },
+    {
+      "question": "In which century was the printing press with movable metal type developed in Europe?",
+      "domain": "knowledge",
+      "answer": "B",
+      "pred": "D",
+      "correct": false,
+      "probabilities": [
+        0.3989984393119812,
+        0.14678332209587097,
+        0.0020937516819685698,
+        0.4521244764328003
+      ]
+    },
+    {
+      "question": "If 7 machines each make 9 parts, how many parts do they make together?",
+      "domain": "math",
+      "answer": "D",
+      "pred": "A",
+      "correct": false,
+      "probabilities": [
+        0.5943494439125061,
+        0.21864894032478333,
+        0.14117036759853363,
+        0.045831307768821716
+      ]
+    },
+    {
+      "question": "Quel est le résultat de 3/4 + 1/8 ?",
+      "domain": "math",
+      "answer": "D",
+      "pred": "D",
+      "correct": true,
+      "probabilities": [
+        0.4177913963794708,
+        0.049898069351911545,
+        0.0875738337635994,
+        0.44473662972450256
+      ]
+    },
+    {
+      "question": "Un carré a un périmètre de 36 cm. Quelle est son aire ?",
+      "domain": "math",
+      "answer": "D",
+      "pred": "A",
+      "correct": false,
+      "probabilities": [
+        0.6718868613243103,
+        0.022990703582763672,
+        0.18083590269088745,
+        0.12428657710552216
+      ]
+    },
+    {
+      "question": "What is the next term: 2, 6, 12, 20, 30?",
+      "domain": "math",
+      "answer": "D",
+      "pred": "D",
+      "correct": true,
+      "probabilities": [
+        0.3075684905052185,
+        0.0391029454767704,
+        0.002206037286669016,
+        0.651122510433197
+      ]
+    },
+    {
+      "question": "Tous les A sont B. Aucun B n'est C. Un A peut-il être C ?",
+      "domain": "logic",
+      "answer": "D",
+      "pred": "A",
+      "correct": false,
+      "probabilities": [
+        0.9423086643218994,
+        0.0021942337043583393,
+        0.053161416202783585,
+        0.002335749799385667
+      ]
+    },
+    {
+      "question": "Alice is older than Bob; Bob is older than Carla. Who is youngest?",
+      "domain": "logic",
+      "answer": "C",
+      "pred": "A",
+      "correct": false,
+      "probabilities": [
+        0.938283383846283,
+        0.052934326231479645,
+        0.006729844491928816,
+        0.002052486641332507
+      ]
+    },
+    {
+      "question": "If a light is on exactly when a switch is closed, and the light is off, what follows?",
+      "domain": "logic",
+      "answer": "B",
+      "pred": "C",
+      "correct": false,
+      "probabilities": [
+        0.2172740399837494,
+        0.04278379678726196,
+        0.5906120538711548,
+        0.14933010935783386
+      ]
+    },
+    {
+      "question": "Le texte dit : « Paul a pris le train malgré la pluie. » Pourquoi sait-on qu'il a pris le train ?",
+      "domain": "reading",
+      "answer": "D",
+      "pred": "D",
+      "correct": true,
+      "probabilities": [
+        0.13249120116233826,
+        0.0016678179381415248,
+        0.0018898854032158852,
+        0.8639510869979858
+      ]
+    },
+    {
+      "question": "In Python, what is the result of bool([])?",
+      "domain": "code",
+      "answer": "D",
+      "pred": "B",
+      "correct": false,
+      "probabilities": [
+        0.36547479033470154,
+        0.6025660634040833,
+        0.008595142513513565,
+        0.023364020511507988
+      ]
+    },
+    {
+      "question": "En Python, quelle expression construit une liste vide ?",
+      "domain": "code",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "probabilities": [
+        0.9993972778320312,
+        9.605372179066762e-05,
+        0.00048780106590129435,
+        1.8914099200628698e-05
+      ]
+    },
+    {
+      "question": "In SQL, which clause filters rows before grouping?",
+      "domain": "code",
+      "answer": "C",
+      "pred": "D",
+      "correct": false,
+      "probabilities": [
+        0.001340959221124649,
+        0.0002056427620118484,
+        0.10652559250593185,
+        0.8919278383255005
+      ]
+    },
+    {
+      "question": "Quelle commande Linux affiche le répertoire courant ?",
+      "domain": "code",
+      "answer": "A",
+      "pred": "A",
+      "correct": true,
+      "probabilities": [
+        0.9995618462562561,
+        0.00029591500060632825,
+        0.00013978035713080317,
+        2.5601664219720988e-06
+      ]
+    },
+    {
+      "question": "Choose the grammatically correct sentence.",
+      "domain": "language",
+      "answer": "D",
+      "pred": "D",
+      "correct": true,
+      "probabilities": [
+        6.143660357338376e-06,
+        7.484509842470288e-05,
+        8.938972314354032e-06,
+        0.9999101161956787
+      ]
+    },
+    {
+      "question": "Quel est le pluriel correct de « un cheval » ?",
+      "domain": "language",
+      "answer": "D",
+      "pred": "D",
+      "correct": true,
+      "probabilities": [
+        0.003171356860548258,
+        0.00012296684144530445,
+        0.0002949821064248681,
+        0.9964106678962708
+      ]
+    },
+    {
+      "question": "Which word is closest in meaning to 'scarce'?",
+      "domain": "language",
+      "answer": "B",
+      "pred": "C",
+      "correct": false,
+      "probabilities": [
+        0.11496483534574509,
+        0.029067663475871086,
+        0.8494816422462463,
+        0.006485872436314821
+      ]
+    },
+    {
+      "question": "Quelle phrase traduit « I have been waiting for an hour » ?",
+      "domain": "language",
+      "answer": "C",
+      "pred": "B",
+      "correct": false,
+      "probabilities": [
+        0.001596362330019474,
+        0.7297685742378235,
+        0.26846686005592346,
+        0.00016825534112285823
+      ]
+    }
+  ]
+}

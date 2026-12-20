@@ -6,7 +6,10 @@ import contracts
 import astra
 
 ROOT = Path(__file__).resolve().parent
-URL = 'http://127.0.0.1:11434/api/chat'
+HOST = os.environ.get('OLLAMA_HOST', 'http://127.0.0.1:11434').rstrip('/')
+if '://' not in HOST:
+    HOST = 'http://' + HOST
+URL = HOST + '/api/chat'
 
 def vlsm(network, needs):
     parent = ipaddress.IPv4Network(network, strict=False)
@@ -322,14 +325,14 @@ def main():
         if q=='/benchmark' or q=='py -3 benchmark.py --prompt-file prompt.txt':
             try:
                 from benchmark import run_benchmark
-                run_benchmark(a.model,(ROOT/'prompt.txt').read_text(encoding='utf-8-sig'),['turbo'],ROOT/'benchmark-results.json',model_only=a.model_only)
+                run_benchmark(a.model,(ROOT/'prompt.txt').read_text(encoding='utf-8-sig'),['turbo'],Path.cwd()/'benchmark-results.json',model_only=a.model_only)
             except (ValueError,RuntimeError,OSError) as e:print(f'[Erreur] {e}')
             except KeyboardInterrupt:print('[Interrompu]')
             continue
         if q=='/suite':
             try:
                 from suite import run_suite
-                run_suite(a.model,ROOT/'suite-results.json',model_only=a.model_only)
+                run_suite(a.model,Path.cwd()/'suite-results.json',model_only=a.model_only)
             except (ValueError,RuntimeError,OSError) as e:print(f'[Erreur] {e}')
             except KeyboardInterrupt:print('[Interrompu]')
             continue

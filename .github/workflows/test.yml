@@ -1,13 +1,22 @@
 name: Source tests
 on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.10', '3.12']
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: ${{ matrix.python }}
       - run: python free.py --self-test
         env:
           LFM_RAF_SOURCE_ONLY: "1"
+      - run: python benchmarks/report.py
+      - run: python -m pip wheel --no-deps . -w dist
+      - run: python packaging/build_portable.py
