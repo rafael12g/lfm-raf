@@ -53,7 +53,7 @@ You can also install from a source checkout with `python -m pip install .`.
 
 ### Container
 
-Build the wheel first with `python -m pip wheel --no-deps . -w dist`, then build and run:
+Download the optional Docker archive from the release and load it with `docker load -i LFM-RAF-0.20.0-docker-amd64.tar.gz` (Linux amd64 image), or build locally. Build the wheel first with `python -m pip wheel --no-deps . -w dist`, then build and run:
 
 ```bash
 docker build -t lfm-raf:0.20.0 .

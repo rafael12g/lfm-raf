@@ -59,11 +59,10 @@ jobs:
             gh release create v0.20.0 dist/* --target "$GITHUB_SHA" --title "HELIOS v0.20.0 — Source edition" --notes "Portable source archive, installable Python wheel and SHA-256 checksums. Includes the lightweight router, deterministic tools and benchmarks. Optional ONNX/model weights are not bundled. V21 is experimental."
           fi
   container:
-    needs: build
+    needs: [build, release]
     runs-on: ubuntu-latest
     permissions:
-      contents: read
-      packages: write
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -72,11 +71,17 @@ jobs:
           path: dist
       - name: Build and verify container
         run: |
-          docker build --label "org.opencontainers.image.source=https://github.com/${{ github.repository }}" -t ghcr.io/rafael12g/lfm-raf:0.20.0 .
-          docker run --rm ghcr.io/rafael12g/lfm-raf:0.20.0 --self-test
-      - name: Publish container
+          docker build --label "org.opencontainers.image.source=https://github.com/${{ github.repository }}" -t lfm-raf:0.20.0 .
+          docker run --rm lfm-raf:0.20.0 --self-test
+      - name: Export container archive
+        run: |
+          docker save lfm-raf:0.20.0 | gzip > LFM-RAF-0.20.0-docker-amd64.tar.gz
+          sha256sum LFM-RAF-0.20.0-docker-amd64.tar.gz > Docker-SHA256SUMS.txt
+      - name: Publish container archive
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
-          echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
-          docker push ghcr.io/rafael12g/lfm-raf:0.20.0
+          if ! gh release view v0.20.0 --json assets --jq '.assets[].name' | grep -Fxq LFM-RAF-0.20.0-docker-amd64.tar.gz; then
+            gh release upload v0.20.0 LFM-RAF-0.20.0-docker-amd64.tar.gz Docker-SHA256SUMS.txt
+          fi
